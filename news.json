@@ -1,6 +1,69 @@
 {
-  "updated": "2026-11-29T17:14:05.431062+00:00",
+  "updated": "2026-11-29T23:12:21.902709+00:00",
   "news": [
+    {
+      "h": "SpaceX says Washington Post reporting Iran used Starlink to attack US forces is ’patently false’",
+      "es": "SpaceX dice que el informe del Washington Post que Irán utilizó Starlink para atacar a las fuerzas estadounidenses es “evidentemente falso”",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-5054432",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMAR0J8_L.jpg",
+      "published": "2026-11-29T22:42:18+00:00"
+    },
+    {
+      "h": "Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
+      "es": "Por qué el repunte del mercado del viernes, que incluso impulsó a Nvidia, parece un punto de inflexión",
+      "d": "Sucedieron un par de cosas que deberían hacerte pensar dos veces sobre el pesimismo que nos trajo a este lugar.",
+      "u": "https://www.cnbc.com/investingclub/2026/11/29/jim-cramer-why-fridays-market-rally-which-even-lifted-nvidia-looks-like-a-turning-point.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-11-29T21:37:56+00:00"
+    },
+    {
+      "h": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
+      "es": "Las bolsas de Rusia cierran a la baja; Índice MOEX Rusia sin cambios",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5054715",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/MoscowExchange_800x533_L_1523197750.jpg",
+      "published": "2026-11-29T21:20:03+00:00"
+    },
+    {
+      "h": "Which strategies performed best and worst in Q3 2026?",
+      "es": "¿Qué estrategias tuvieron mejores y peores resultados en el tercer trimestre de 2026?",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/which-strategies-performed-best-and-worst-in-q3-2026-5054618",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/LYNXMPEB1A16P_M.jpg",
+      "published": "2026-11-29T20:50:33+00:00"
+    },
+    {
+      "h": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+      "es": "SpaceX de Musk niega el informe del Post que Irán utilizó Starlink contra las fuerzas estadounidenses y exige que se retracte",
+      "d": "SpaceX de Elon Musk exige una retractación del Washington Post sobre el presunto uso de Starlink por parte de Irán contra las fuerzas estadounidenses a medida que aumenta el escrutinio de sus contratos.",
+      "u": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-11-29T20:10:34+00:00"
+    },
+    {
+      "h": "'Hunger Games' feasts at lackluster Thanksgiving box office",
+      "es": "'Los juegos del hambre' se deleitan en la mediocre taquilla del Día de Acción de Gracias",
+      "d": "La festividad de Acción de Gracias generó aproximadamente 217 millones de dólares en ventas de entradas, una de las ganancias más bajas en la historia del cine moderno, según Rentrak.",
+      "u": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-11-29T19:55:37+00:00"
+    },
+    {
+      "h": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
+      "es": "He estado casado durante 58 años. Es \"nuestro\" dinero, no \"de él\" y \"de ella\". ¿Por qué tantas parejas mantienen sus finanzas separadas?",
+      "d": "“Mi esposa dejó de trabajar fuera de casa en 1970”.",
+      "u": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-86538053",
+      "published": "2026-11-29T19:15:00+00:00"
+    },
     {
       "h": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
       "es": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
@@ -18,6 +81,15 @@
       "s": "CNBC",
       "img": "",
       "published": "2026-11-29T15:49:19+00:00"
+    },
+    {
+      "h": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
+      "es": "Una enfermera de 66 años se enfrenta a la jubilación con sólo 500 dólares ahorrados. ¿Quién tiene la culpa?",
+      "d": "\"La jubilación es una situación financiera, no una edad\".",
+      "u": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-83830528",
+      "published": "2026-11-29T15:45:00+00:00"
     },
     {
       "h": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
@@ -198,78 +270,6 @@
       "s": "Investing.com",
       "img": "https://content-media.investing.com/news/moved_LYNXMPEH1L0L7_L.jpg",
       "published": "2026-11-29T07:31:36+00:00"
-    },
-    {
-      "h": "How to cut the cost of Christmas, from dinners to days out",
-      "es": "How to cut the cost of Christmas, from dinners to days out",
-      "d": "Three content creators from the West Midlands who post about budgeting online share their top tips.",
-      "u": "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo?at_medium=RSS&at_campaign=rss",
-      "s": "BBC Business",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16ec/live/300faf20-e991-11f1-9d1c-4dcc8fcde666.jpg",
-      "published": "2026-11-29T07:08:06+00:00"
-    },
-    {
-      "h": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-      "es": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-      "d": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
-      "u": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
-      "s": "BBC Business",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f571/live/48c622e0-eb7d-11f1-8cf6-ff91d893adb6.jpg",
-      "published": "2026-11-29T06:55:43+00:00"
-    },
-    {
-      "h": "What do people think of Translink's off-peak discount ending?",
-      "es": "What do people think of Translink's off-peak discount ending?",
-      "d": "There will no longer be a 25% discount on fares after 09:30 due to financial pressures, Translink says.",
-      "u": "https://www.bbc.co.uk/news/videos/cqly4vxekgpdo?at_medium=RSS&at_campaign=rss",
-      "s": "BBC Business",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b4e/live/1cd3fdb0-ea7e-11f1-99b6-a35a62fa4264.jpg",
-      "published": "2026-11-29T06:50:21+00:00"
-    },
-    {
-      "h": "Swiss vote on easing weapons exports in test of neutrality",
-      "es": "Swiss vote on easing weapons exports in test of neutrality",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/swiss-vote-on-easing-weapons-exports-in-test-of-neutrality-5054490",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMAS04I_L.jpg",
-      "published": "2026-11-29T06:06:20+00:00"
-    },
-    {
-      "h": "K-beauty’s global boom draws investors — but can the growth last?",
-      "es": "K-beauty’s global boom draws investors — but can the growth last?",
-      "d": "From snail mucin to salmon DNA, K-beauty has become a global superstar, and U.S. investors are testing whether the viral boom is worth cashing in on.",
-      "u": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-11-29T06:00:02+00:00"
-    },
-    {
-      "h": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
-      "es": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
-      "d": "Health-tech companies and hospitals are using AI to build staff schedules and cut the time clinicians spend on paperwork.",
-      "u": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-11-29T06:00:02+00:00"
-    },
-    {
-      "h": "U.S. Black Friday online spending jumps 11% to record $13.1 billion",
-      "es": "U.S. Black Friday online spending jumps 11% to record $13.1 billion",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/us-black-friday-online-spending-jumps-11-to-record-131-billion-5054489",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/moved_LYNXMPEH8T05M_L.jpg",
-      "published": "2026-11-29T05:54:56+00:00"
-    },
-    {
-      "h": "THE CLOCK IS TICKING: Cyber Monday is your LAST chance to get 60% off InvestingPro",
-      "es": "THE CLOCK IS TICKING: Cyber Monday is your LAST chance to get 60% off InvestingPro",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/the-clock-is-ticking-cyber-monday-is-your-last-chance-to-get-60-off-investingpro-5054315",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/LYNXMPEM3S10Z_1200_L.jpg",
-      "published": "2026-11-29T04:56:10+00:00"
     }
   ],
   "sources": [
