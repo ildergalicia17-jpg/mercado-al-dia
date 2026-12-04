@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:40:12.513039+00:00",
+ "updated": "2026-12-04T11:09:08.417166+00:00",
  "indices": [
   {
    "n": "S&P 500",
@@ -402,8 +402,8 @@
   },
   {
    "n": "Russell 2000",
-   "p": 2778.696533203125,
-   "c": -0.09145046958122238,
+   "p": 2778.699951171875,
+   "c": -0.09132757588049545,
    "h": [
     2833.5,
     2855.42,
@@ -1664,8 +1664,8 @@
     "p": 1095.260009765625,
     "c": 0.4558393202783506,
     "px": 1095.260009765625,
-    "tp": 1095.5,
-    "up": 0.021911713404598743,
+    "tp": 1095.5834,
+    "up": 0.029526343652785947,
     "mom": 21.858705957914303,
     "rec": "N/D",
     "score": null,
@@ -1804,15 +1804,15 @@
     "p": 94.8499984741211,
     "c": 0.2854690609423782,
     "px": 94.8499984741211,
-    "tp": 99.84,
-    "up": 5.260940017031612,
+    "tp": 99.76,
+    "up": 5.1765963150948835,
     "mom": 8.035146024360396,
     "rec": "Compra fuerte",
-    "score": 42,
+    "score": 41,
     "h": [
      78.07,
      78.13,
-     79.9,
+     79.89,
      82.11,
      81.06,
      81.15,
@@ -2226,11 +2226,11 @@
     "p": 47.4900016784668,
     "c": -2.082470766047839,
     "px": 47.4900016784668,
-    "tp": 62.1087,
-    "up": 30.782686470532816,
+    "tp": 61.84783,
+    "up": 30.233370844548556,
     "mom": -24.282519702529015,
     "rec": "Compra fuerte",
-    "score": 61,
+    "score": 60,
     "h": [
      53.56,
      53.36,
@@ -2784,44 +2784,44 @@
  },
  "news": [
   {
-   "h": "Does value investing have a future without Warren Buffett?",
-   "u": "https://finance.yahoo.com/video/does-value-investing-future-without-133000573.html",
-   "s": "Yahoo Finance Video"
+   "h": "Stock market today: Dow, S&P 500, Nasdaq fall as OpenAI report revives AI fears, with jobs report on deck",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+   "s": "Yahoo Finance"
   },
   {
-   "h": "How major US stock indexes fared Thursday 12/3/2026",
-   "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212014343.html",
-   "s": "Associated Press"
+   "h": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
+   "u": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-ceo-jensen-huang-crowdstrike-palo-alto-anthropic-jobs-report/?src=A00220&yptr=yahoo",
+   "s": "Investor's Business Daily"
   },
   {
-   "h": "Wall Street ends mixed after US senators grill Nvidia CEO",
-   "u": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html",
+   "h": "Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms",
+   "u": "https://stocktwits.com/news-articles/markets/equity/stock-futures-slide-as-ai-fears-rattle-tech-stocks-nvda-s-amzn-in-focus-while-jobs-data-looms/cN54txXR9rp",
+   "s": "Stocktwits"
+  },
+  {
+   "h": "Sterling today: Pound at 19-month low as risk-off lifts dollar, U.S. payrolls loom",
+   "u": "https://finance.yahoo.com/markets/currencies/articles/sterling-today-pound-19-month-100809265.html",
+   "s": "Investing.com"
+  },
+  {
+   "h": "Fed interest rate outlook set to test US stock market's rebound ",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/fed-interest-rate-outlook-set-100149694.html",
    "s": "Reuters"
   },
   {
-   "h": "Nvidia's Huang Faced a Grilling in Congress. Stocks Were Mixed.",
-   "u": "https://www.ibtimes.com/stocks-mixed-nvidia-testimony-tesla-spacex-merger-3810499",
-   "s": "International Business Times"
+   "h": "Lululemon Looks Tempting Ahead of Earnings. Don’t Fall for the Trap.",
+   "u": "https://www.barrons.com/articles/lululemon-tempting-earnings-stock-trap-6ad487d3?siteid=yhoof2&yptr=yahoo",
+   "s": "Barrons.com"
   },
   {
-   "h": "Update: US Equity Indexes Mixed Amid Huang's Senate Hearing; Bitcoin Sinks Amid Cryptography Warning",
-   "u": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-amid-205257406.html",
-   "s": "MT Newswires"
+   "h": "Stocks Falls as OpenAI Revenue Fears Spark Another Tech Rout",
+   "u": "https://www.barrons.com/livecoverage/stock-market-news-today-120426/card/stocks-falls-as-openai-revenue-fears-spark-another-tech-rout-sUZxeySPmILBZt5N2v26?siteid=yhoof2&yptr=yahoo",
+   "s": "Barrons.com"
   },
   {
-   "h": "Why Netskope Stock Is Rocketing Higher Today",
-   "u": "https://www.fool.com/investing/2026/12/03/why-netskope-stock-is-rocketing-higher-today/",
+   "h": "Warren Buffett Made His First Investment in 1942 While 'Bad News Arrived Daily.' He Says $114.75 in an S&P 500 Index Fund Would Have Grown to $606,811.",
+   "u": "https://www.fool.com/investing/2026/12/04/warren-buffett-made-his-first-investment-in-1942-while-bad-news-arrived-daily-he-says-11475-in-an-sp-500-index-fund-would-have-grown-to-606811/",
    "s": "Motley Fool"
-  },
-  {
-   "h": "4 High-Yield Dividend Stocks Wall Street Gave Up On That Kept Raising Their Payouts",
-   "u": "https://247wallst.com/investing/2026/12/03/4-high-yield-dividend-stocks-wall-street-gave-up-on-that-kept-raising-their-payouts/",
-   "s": "24/7 Wall St."
-  },
-  {
-   "h": "Stock Market Today: Dow Slips As Nasdaq Rebounds; Encryption Fears Spread To Big Banks (Live Coverage)",
-   "u": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-bitcoin-dives-cybersecurity-nvidia-jensen-huang-senate-hearing/?src=A00220&yptr=yahoo",
-   "s": "Investor's Business Daily"
   }
  ]
 }
