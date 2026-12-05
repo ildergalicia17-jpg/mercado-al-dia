@@ -1,6 +1,78 @@
 {
-  "updated": "2026-12-05T03:09:33.704484+00:00",
+  "updated": "2026-12-05T11:56:56.828559+00:00",
   "news": [
+    {
+      "h": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports",
+      "es": "Hackers vinculados a China detrás de infracciones impulsadas por IA en agencias estadounidenses, informa el NYT",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports-5067924",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMB31PX_L.jpg",
+      "published": "2026-12-05T11:18:22+00:00"
+    },
+    {
+      "h": "Italy urges encryption overhaul as AI and quantum security threats mount",
+      "es": "Italia insta a revisar el cifrado a medida que aumentan las amenazas a la seguridad cuántica e IA",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/italy-urges-encryption-overhaul-as-ai-and-quantum-security-threats-mount-5068831",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/moved_LYNXMPEMB21AW_1200_L.jpg",
+      "published": "2026-12-05T10:56:13+00:00"
+    },
+    {
+      "h": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
+      "es": "Google y Mozilla deciden deshacerse del estándar criptográfico ampliamente utilizado tras la advertencia de la NSA",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning-5068358",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMB4002_L.jpg",
+      "published": "2026-12-05T10:48:17+00:00"
+    },
+    {
+      "h": "Luigi Mangione suggests 25-year sentence for health insurance CEO killing",
+      "es": "Luigi Mangione sugiere una sentencia de 25 años por el asesinato del director ejecutivo de seguros médicos",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/luigi-mangione-suggests-25year-sentence-for-health-insurance-ceo-killing-5068817",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMB406V_L.jpg",
+      "published": "2026-12-05T10:36:23+00:00"
+    },
+    {
+      "h": "Thousands of toys on offer from £1 at charity sale",
+      "es": "Miles de juguetes en oferta desde £1 en una venta benéfica",
+      "d": "Jacob's Well Appeal dice que quiere ayudar a las familias que tienen dificultades financieras durante la Navidad.",
+      "u": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo?at_medium=RSS&at_campaign=rss",
+      "s": "BBC Business",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a4b8/live/0d08b410-ee4e-11f1-b874-cd6f22e3a956.jpg",
+      "published": "2026-12-05T07:16:33+00:00"
+    },
+    {
+      "h": "Trump names Michael Waltz as White House press secretary",
+      "es": "Trump nombra a Michael Waltz secretario de prensa de la Casa Blanca",
+      "d": "Michael Waltz, actual embajador de Estados Unidos ante la ONU, fue nombrado por el presidente Donald Trump como próximo secretario de prensa de la Casa Blanca.",
+      "u": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-05T06:23:33+00:00"
+    },
+    {
+      "h": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
+      "es": "China tiene las mayores emisiones de carbono del mundo. También es el mayor exportador mundial de tecnología verde, por millas.",
+      "d": "Las enormes emisiones de carbono de China y su enorme impulso hacia la tecnología verde pintan un panorama complejo.",
+      "u": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-05T06:00:01+00:00"
+    },
+    {
+      "h": "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
+      "es": "El 'núcleo de la abuela' es la nueva tendencia más candente en la economía del hobby a medida que muerde la 'funflación'",
+      "d": "Algunos consumidores están optando por pasatiempos \"principales de las abuelas\" a cambio de actividades de ocio más caras, como viajar o comer en restaurantes.",
+      "u": "https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-05T06:00:01+00:00"
+    },
     {
       "h": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony",
       "es": "Por qué el director ejecutivo de Nvidia dice que cortó el contacto con Alice Huang y otras conclusiones de su testimonio en la Cámara",
@@ -146,6 +218,15 @@
       "published": "2026-12-04T23:38:00+00:00"
     },
     {
+      "h": "Vanguard developing target-date fund with private assets for 401(k) savers",
+      "es": "Vanguard desarrolla un fondo con fecha objetivo con activos privados para ahorradores 401(k)",
+      "d": "Vanguard está desarrollando inversiones con fecha objetivo con activos privados junto con Blackstone, lo que plantea dudas sobre tarifas, rendimiento y liquidez.",
+      "u": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-04T23:34:48+00:00"
+    },
+    {
       "h": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
       "es": "“Fueron 8 años de tortura”: Mi hermana vació el patrimonio de 1,8 millones de dólares de mis padres. Ella lo hizo tan fácilmente.",
       "d": "\"Tenía acceso no supervisado a todo su patrimonio, pero negó haber tomado nada\".",
@@ -189,87 +270,6 @@
       "s": "MarketWatch",
       "img": "https://images.mktw.net/im-87728424",
       "published": "2026-12-04T23:00:00+00:00"
-    },
-    {
-      "h": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
-      "es": "Jensen Huang testificará en una audiencia a puertas cerradas de Inteligencia de la Cámara el 10 de diciembre, dice el comité",
-      "d": "El director ejecutivo de Nvidia, Jensen Huang, está envuelto en un escándalo por una aventura con un presunto espía chino que era ejecutivo de Megaspeed, un cliente de Nvidia.",
-      "u": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-04T22:49:55+00:00"
-    },
-    {
-      "h": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-      "es": "Warren Buffett encontró 3 'frijoles mágicos' para hacer crecer su riqueza. Los encuentro invaluables.",
-      "d": "Al Oráculo de Omaha le gustaba la comida rápida, pero adoptó un enfoque lento en materia de finanzas.",
-      "u": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-      "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-13795157",
-      "published": "2026-12-04T22:30:00+00:00"
-    },
-    {
-      "h": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
-      "es": "Los rendimientos de los bonos basura superan el 18% a medida que aumenta el estrés de la CCC. Qué significa para los inversores de fondos",
-      "d": "Los bonos CCC y por debajo de los bonos basura están rindiendo más del 18% a medida que se amplían los diferenciales, mientras que la deuda BB de mayor calidad sigue siendo más resistente. Esto es lo que los inversores de fondos deberían tener en cuenta.",
-      "u": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-04T21:40:51+00:00"
-    },
-    {
-      "h": "Bitcoin faces a race against time to prepare for quantum threat",
-      "es": "Bitcoin enfrenta una carrera contra el tiempo para prepararse para la amenaza cuántica",
-      "d": "El desafío para Bitcoin no es sólo resolver el problema cuántico, sino lograr que su comunidad descentralizada se ponga de acuerdo sobre una solución y la ponga en práctica.",
-      "u": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-04T21:28:07+00:00"
-    },
-    {
-      "h": "Colombia stocks lower at close of trade; COLCAP down 0.20%",
-      "es": "Las bolsas de Colombia cierran a la baja; COLCAP cae 0,20%",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/colombia-stocks-lower-at-close-of-trade-colcap-down-020-5068058",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/Colombian_Securities_Exchange_M_1440056295.jpg",
-      "published": "2026-12-04T21:25:06+00:00"
-    },
-    {
-      "h": "Business leaders warn AI boom could be leaving Black Americans behind",
-      "es": "Líderes empresariales advierten que el auge de la IA podría estar dejando atrás a los afroamericanos",
-      "d": "Los líderes empresariales expresaron esta semana su preocupación por el impacto humano de la inteligencia artificial, especialmente en las comunidades minoritarias.",
-      "u": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-04T21:24:04+00:00"
-    },
-    {
-      "h": "Modexus shares surge on rumored $15b takeover by Samsung",
-      "es": "Las acciones de Modexus suben tras los rumores de una adquisición de 15.000 millones de dólares por parte de Samsung",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/modexus-shares-surge-on-rumored-15b-takeover-by-samsung-5068057",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/LYNXMPEA7R04R_M.jpg",
-      "published": "2026-12-04T21:21:58+00:00"
-    },
-    {
-      "h": "The winners and losers of November’s job market, in 3 charts",
-      "es": "Los ganadores y perdedores del mercado laboral de noviembre, en 3 gráficos",
-      "d": "El informe de empleo de la Oficina de Estadísticas Laborales publicado el viernes estima que se perderán 6.000 puestos de trabajo.",
-      "u": "https://www.marketwatch.com/story/the-winners-and-losers-of-novembers-job-market-in-3-charts-e8d929e5?mod=mw_rss_topstories",
-      "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-15380320",
-      "published": "2026-12-04T21:21:00+00:00"
-    },
-    {
-      "h": "Russia stocks lower at close of trade; MOEX Russia Index down 1.58%",
-      "es": "Las bolsas de Rusia cierran a la baja; El índice MOEX Rusia cae un 1,58%",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-down-158-5068036",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/LYNXMPEB4P087_M.jpg",
-      "published": "2026-12-04T21:20:04+00:00"
     }
   ],
   "sources": [
