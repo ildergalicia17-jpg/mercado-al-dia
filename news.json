@@ -1,6 +1,195 @@
 {
-  "updated": "2026-12-06T18:12:33.629115+00:00",
+  "updated": "2026-12-07T00:19:56.514180+00:00",
   "news": [
+    {
+      "h": "Will more budget airlines go bankrupt and ticket prices go up?",
+      "es": "¿Quebrarán más aerolíneas económicas y subirán los precios de los billetes?",
+      "d": "Las aerolíneas están luchando contra un aumento profundo y sostenido de los costos del combustible provocado por el conflicto de Medio Oriente.",
+      "u": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+      "s": "BBC Business",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77df/live/530b81d0-f165-11f1-8477-69f8b8f099c0.jpg",
+      "published": "2026-12-07T00:05:38+00:00"
+    },
+    {
+      "h": "Dodging rounds and ditching impulse buys – three ways to save in December",
+      "es": "Esquivando rondas y abandonando compras impulsivas: tres formas de ahorrar en diciembre",
+      "d": "Cumplir con un presupuesto no significa perderse algo y tres expertos comparten sus consejos sobre cómo mantener sus gastos bajo control.",
+      "u": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+      "s": "BBC Business",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c044/live/59b54cc0-ee34-11f1-9d3a-1beaa81e5006.jpg",
+      "published": "2026-12-07T00:05:33+00:00"
+    },
+    {
+      "h": "DOJ investigates Alice Huang over alleged foreign agent ties, CBS reports",
+      "es": "El Departamento de Justicia investiga a Alice Huang por presuntos vínculos con agentes extranjeros, informa CBS",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/doj-investigates-alice-huang-over-alleged-foreign-agent-ties-cbs-reports-5069808",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/moved_LYNXNPEMA90ZP_L.jpg",
+      "published": "2026-12-07T00:04:28+00:00"
+    },
+    {
+      "h": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus",
+      "es": "Los futuros de los índices bursátiles estadounidenses suben gracias al alivio de Nvidia; La subida de tipos de la Fed, en el punto de mira",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/LYNXMPEM381B2_1200_L.jpg",
+      "published": "2026-12-07T00:00:06+00:00"
+    },
+    {
+      "h": "US stocks step toward era of endless trade",
+      "es": "Las acciones estadounidenses avanzan hacia una era de comercio interminable",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/us-stocks-step-toward-era-of-endless-trade-5069803",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMB50N2_L.jpg",
+      "published": "2026-12-06T23:54:37+00:00"
+    },
+    {
+      "h": "Round-the-clock trading looms, bringing headaches and opportunities",
+      "es": "Se avecina el comercio las 24 horas del día, trayendo dolores de cabeza y oportunidades",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/roundtheclock-trading-looms-bringing-headaches-and-opportunities-5069738",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMB30C5_L.jpg",
+      "published": "2026-12-06T23:54:23+00:00"
+    },
+    {
+      "h": "Taiwan working with US to investigate transshipment of AI servers to China",
+      "es": "Taiwán trabaja con EE. UU. para investigar el transbordo de servidores de inteligencia artificial a China",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china-5069794",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMB50MN_L.jpg",
+      "published": "2026-12-06T23:30:27+00:00"
+    },
+    {
+      "h": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+      "es": "“Vivimos de una pensión y de la Seguridad Social”: Mi esposa y yo estamos financieramente seguros, pero tenemos miedo de tocar nuestros ahorros. ¿Qué nos pasa?",
+      "d": "\"En conjunto, nuestras cuentas generan alrededor de $4,000 al mes en intereses de bonos y del mercado monetario\".",
+      "u": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-67672307",
+      "published": "2026-12-06T23:15:00+00:00"
+    },
+    {
+      "h": "Revenue at China military firms turns the corner after corruption crackdown",
+      "es": "Los ingresos de las empresas militares chinas mejoran tras la lucha contra la corrupción",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/revenue-at-china-military-firms-turns-the-corner-after-corruption-crackdown-5069785",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMB50LH_L.jpg",
+      "published": "2026-12-06T23:06:16+00:00"
+    },
+    {
+      "h": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
+      "es": "Las nuevas restricciones a los chips de EE. UU. provocan un escrutinio bancario más estricto sobre la financiación de los centros de datos de IA de Asia",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5069782",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMB30J5_L.jpg",
+      "published": "2026-12-06T23:00:22+00:00"
+    },
+    {
+      "h": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+      "es": "Tengo una cuenta de inversión de $700.000. Mi asesor quiere que venda mis fondos mutuos y comience a recolectar pérdidas fiscales. ¿Es eso sabio?",
+      "d": "\"He leído que esta estrategia no siempre es tan exitosa como parece\".",
+      "u": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-90868481",
+      "published": "2026-12-06T23:00:00+00:00"
+    },
+    {
+      "h": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+      "es": "La actuación de Jensen Huang en el Senado fue reveladora, pero no por sus respuestas",
+      "d": "El hombre que alguna vez fue considerado un capo de la IA parecía gris, ordinario y humilde.",
+      "u": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-19675710",
+      "published": "2026-12-06T22:46:00+00:00"
+    },
+    {
+      "h": "US lawmakers question Lutnick’s oversight amid Nvidia scandal",
+      "es": "Legisladores estadounidenses cuestionan la supervisión de Lutnick en medio del escándalo de Nvidia",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-5069771",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMB50K3_L.jpg",
+      "published": "2026-12-06T22:30:25+00:00"
+    },
+    {
+      "h": "Israel’s Eisenkot announces new government, set to unseat Netanyahu",
+      "es": "Eisenkot de Israel anuncia un nuevo gobierno que derrocará a Netanyahu",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era-5069441",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMB502B_L.jpg",
+      "published": "2026-12-06T21:06:19+00:00"
+    },
+    {
+      "h": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
+      "es": "El testimonio de Jensen Huang ante el Congreso profundiza el dilema de Nvidia. Este es mi plan para la acción.",
+      "d": "En su columna del domingo, Jim Cramer escribe sobre las consecuencias del testimonio de Jensen Huang ante el Congreso y el camino a seguir para los inversores.",
+      "u": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-06T20:36:32+00:00"
+    },
+    {
+      "h": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+      "es": "No hay pruebas de que Huang, Nvidia haya cometido un delito, pero la investigación continúa, dice el fiscal general Todd Blanche",
+      "d": "Los fiscales están investigando a Nvidia, pero hasta la fecha el fabricante de chips ha sido un buen ciudadano corporativo, dijo Blanche.",
+      "u": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-06T20:23:06+00:00"
+    },
+    {
+      "h": "The powerful figures and detail behind Man City deception - over 958 pages",
+      "es": "Las poderosas figuras y los detalles detrás del engaño del Manchester City: más de 958 páginas",
+      "d": "BBC Sport analiza los puntos clave de la sentencia de 958 páginas de una comisión independiente sobre las violaciones financieras del Man City.",
+      "u": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+      "s": "BBC Business",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1fe/live/03b2f6a0-f1b9-11f1-99b6-a35a62fa4264.jpg",
+      "published": "2026-12-06T18:46:09+00:00"
+    },
+    {
+      "h": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
+      "es": "Los bebedores moderados viven más tiempo, según muestra un nuevo estudio. Pero podría tener más que ver con la riqueza que con el vino.",
+      "d": "Un nuevo estudio que encontró que los bebedores moderados tienen un menor riesgo de muerte no ha puesto fin al debate sobre los supuestos beneficios del alcohol para la salud.",
+      "u": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-61764355",
+      "published": "2026-12-06T18:41:00+00:00"
+    },
+    {
+      "h": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
+      "es": "Estados Unidos propuso la primera definición de alimentos ultraprocesados. Y coloca a la mayoría de los panes integrales en la misma categoría que los refrescos.",
+      "d": "Saber qué alimentos son altamente procesados ​​podría ayudar a los estadounidenses a tomar decisiones más saludables, pero la política propuesta se queda corta",
+      "u": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-09380709",
+      "published": "2026-12-06T18:39:00+00:00"
+    },
+    {
+      "h": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
+      "es": "Mi hermano rico y yo dividimos una factura de 6.000 dólares por los vuelos de Navidad y el hotel de nuestros padres al 50/50. ¿Es eso justo?",
+      "d": "“Mis costos el año pasado ascendieron a $3000 y fueron directamente a mi tarjeta de crédito”.",
+      "u": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-47129320",
+      "published": "2026-12-06T18:30:00+00:00"
+    },
+    {
+      "h": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "es": "“Fueron 8 años de tortura”: Mi hermana vació el patrimonio de 1,8 millones de dólares de mis padres. Ella lo hizo tan fácilmente.",
+      "d": "\"Tenía acceso no supervisado a todo su patrimonio, pero negó haber tomado nada\".",
+      "u": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-88187690",
+      "published": "2026-12-06T18:00:00+00:00"
+    },
     {
       "h": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
       "es": "No duermas en el mercado de valores hoy. El comercio continuará durante 23 horas.",
@@ -81,195 +270,6 @@
       "s": "CNBC",
       "img": "",
       "published": "2026-12-06T15:06:45+00:00"
-    },
-    {
-      "h": "I’ve worked with over 200 families—to raise happy kids, avoid these 6 parenting habits: 'Good intentions can turn into pressure'",
-      "es": "He trabajado con más de 200 familias. Para criar niños felices, evite estos 6 hábitos parentales: 'Las buenas intenciones pueden convertirse en presión'",
-      "d": "\"Su hijo pasa todo el día siendo evaluado. El hogar no debería parecer un lugar más donde debe actuar\", dice la entrenadora de crianza Reem Raouda.",
-      "u": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-06T14:59:59+00:00"
-    },
-    {
-      "h": "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1",
-      "es": "¿Cuántos datos son demasiados? Dentro del enfoque basado en datos de Max Verstappen para la Fórmula 1",
-      "d": "Max Verstappen le dijo a CNBC cómo equilibra datos, experiencia e instinto mientras los equipos de Fórmula 1 procesan cantidades cada vez mayores de información.",
-      "u": "https://www.cnbc.com/2026/12/04/max-verstappen-f1-data-driven-ai.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-06T14:55:04+00:00"
-    },
-    {
-      "h": "Business secretary warns against laws to slow AI development",
-      "es": "El secretario de Empresas advierte contra las leyes que frenan el desarrollo de la IA",
-      "d": "Jonathan Reynolds dice que bloquear el progreso en el sector haría que el Reino Unido perdiera el acceso a nuevos modelos.",
-      "u": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-      "s": "BBC Business",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ade9/live/391968f0-f16a-11f1-99b6-a35a62fa4264.jpg",
-      "published": "2026-12-06T14:43:37+00:00"
-    },
-    {
-      "h": "First student loan bills are coming due for recent college grads. Here are 5 steps to prepare",
-      "es": "Las primeras facturas de préstamos estudiantiles vencen para los recién graduados universitarios. Aquí hay 5 pasos para prepararse",
-      "d": "Los graduados de la primavera de 2026 enfrentarán sus primeras facturas de préstamos estudiantiles, ya que los planes de pago han cambiado y muchos luchan por encontrar trabajo a tiempo completo.",
-      "u": "https://www.cnbc.com/2026/12/06/student-loan-repayment-new-graduates.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-06T14:30:02+00:00"
-    },
-    {
-      "h": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
-      "es": "Las bolsas de valores de EE. UU. comienzan a cotizar las 23 horas del día, 5 días a la semana, acercándose cada vez más al mercado de valores continuo",
-      "d": "Nasdaq y NYSE Arca comienzan a cotizar el 23/5 el domingo a las 9 p.m. ET, agregando sesiones de intercambio nocturnas a medida que crece la competencia por la liquidez.",
-      "u": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-06T14:19:33+00:00"
-    },
-    {
-      "h": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
-      "es": "Las acciones se enfrentan a dos grandes dolores de cabeza: nuevas dudas sobre la IA y la próxima decisión de la Reserva Federal sobre los tipos de interés",
-      "d": "El gigantesco papel de la IA en los mercados y la economía significa que tiene grandes implicaciones en el mercado laboral, la inflación y las tasas de interés.",
-      "u": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
-      "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-95620674",
-      "published": "2026-12-06T14:00:00+00:00"
-    },
-    {
-      "h": "Opportunity Zone tax rules change in 2027: What wealthy investors need to know",
-      "es": "Las normas fiscales de la Zona de Oportunidad cambian en 2027: lo que los inversores ricos deben saber",
-      "d": "Las reglas de la Zona de Oportunidad cambian el 1 de enero de 2027, agregando un aplazamiento de cinco años, un nuevo mapa y un aumento de base mayor para los fondos rurales calificados.",
-      "u": "https://www.cnbc.com/2026/12/06/opportunity-zone-2027-tax-rules.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-06T13:50:35+00:00"
-    },
-    {
-      "h": "30-year-old started a Jane Austen-themed bookstore in a landscaping trailer—now her events draw thousands of readers",
-      "es": "Una mujer de 30 años abrió una librería con el tema de Jane Austen en un tráiler de jardinería; ahora sus eventos atraen a miles de lectores",
-      "d": "Después de un problema de salud, Charity Herndon decidió perseguir el sueño de su vida de abrir una librería, y Jane Austen le dio el coraje para hacerlo.",
-      "u": "https://www.cnbc.com/make-it/2026/12/06/jane-austen-bookstore-charity-herndon.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-06T13:15:01+00:00"
-    },
-    {
-      "h": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
-      "es": "El repunte del dólar estadounidense se enfrenta a una prueba importante a medida que se avecina la Fed y un informe clave sobre la inflación",
-      "d": "El dólar está en su nivel más alto desde marzo de 2025. He aquí por qué es posible que el repunte aún no haya terminado.",
-      "u": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
-      "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-62916738",
-      "published": "2026-12-06T13:00:00+00:00"
-    },
-    {
-      "h": "Burnham's meetings with Man City to be published 'shortly', minister says",
-      "es": "Las reuniones del Burnham con el Manchester City se publicarán \"en breve\", dice el ministro",
-      "d": "Burnham ha enfrentado presión por sus reuniones con el club, ya que fue acusado de infringir las reglas de la Premier League.",
-      "u": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
-      "s": "BBC Business",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b9d/live/32ebeb40-f16c-11f1-99b6-a35a62fa4264.jpg",
-      "published": "2026-12-06T12:58:27+00:00"
-    },
-    {
-      "h": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.33%",
-      "es": "Las bolsas de Arabia Saudí cierran a la baja; Tadawul All Share bajó un 0,33%",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-033-5069620",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/LYNXNPED9015J_M.jpg",
-      "published": "2026-12-06T12:45:03+00:00"
-    },
-    {
-      "h": "Authentic Brands Group lines up banks for $25-$30 bln New York IPO - Sky News",
-      "es": "Authentic Brands Group prepara a los bancos para una oferta pública inicial de entre 25 y 30 mil millones de dólares en Nueva York - Sky News",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/authentic-brands-group-lines-up-banks-for-2530-bln-new-york-ipo--sky-news-5069617",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/LYNXNPEC0Q1B5_M.jpg",
-      "published": "2026-12-06T12:32:49+00:00"
-    },
-    {
-      "h": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
-      "es": "Los analistas prevén ganancias récord para el S&P 500 el próximo año. Pero la historia muestra que tienden a sobreestimar el crecimiento.",
-      "d": "Adobe y Broadcom presentarán sus resultados esta semana.",
-      "u": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
-      "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-744942",
-      "published": "2026-12-06T12:00:00+00:00"
-    },
-    {
-      "h": "Authentic Brands lines up banks for New York IPO, Sky News reports",
-      "es": "Authentic Brands alinea a los bancos para la OPI de Nueva York, informa Sky News",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/authentic-brands-lines-up-banks-for-new-york-ipo-sky-news-reports-5069608",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMB506C_L.jpg",
-      "published": "2026-12-06T11:54:41+00:00"
-    },
-    {
-      "h": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
-      "es": "OpenAI y Anthropic dicen que están acelerando sus esfuerzos para prevenir ataques criptográficos",
-      "d": "Dijeron que sus investigadores encontraron por separado debilidades en algunas de las criptografías que protegen Internet mientras probaban modelos de IA inéditos.",
-      "u": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-06T10:24:14+00:00"
-    },
-    {
-      "h": "Street calls weekly: hottest analyst rating changes, Nov. 30 to Dec. 4, 2026",
-      "es": "Llamadas callejeras semanales: cambios más importantes en las calificaciones de los analistas, del 30 de noviembre al 4 de diciembre de 2026",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/street-calls-weekly-hottest-analyst-rating-changes-nov-30-to-dec-4-2026-93CH-5066672",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/world_news_2_108x81.jpg",
-      "published": "2026-12-06T10:00:02+00:00"
-    },
-    {
-      "h": "Bank of Japan informs government of plans to raise rates to 1.5% - Kyodo",
-      "es": "Bank of Japan informs government of plans to raise rates to 1.5% - Kyodo",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/bank-of-japan-informs-government-of-plans-to-raise-rates-to-15--kyodo-5069555",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/LYNXNPEC1M0AQ_M.jpg",
-      "published": "2026-12-06T09:05:02+00:00"
-    },
-    {
-      "h": "Two British men freed after 18 years in Dubai prison",
-      "es": "Two British men freed after 18 years in Dubai prison",
-      "d": "Ryan Cornelius and Charles Ridley completed their original 10-year prison sentences in 2018, but UAE authorities extended their detention",
-      "u": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
-      "s": "BBC Business",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bfd2/live/38632200-f14e-11f1-9170-c12af563799c.jpg",
-      "published": "2026-12-06T07:34:17+00:00"
-    },
-    {
-      "h": "'Mixed emotions' as bed poverty charity makes 20,000th delivery",
-      "es": "'Mixed emotions' as bed poverty charity makes 20,000th delivery",
-      "d": "Zarach founder Bex Wilson says she's gutted there's still such a need for support.",
-      "u": "https://www.bbc.co.uk/news/articles/cqy0e56j442jo?at_medium=RSS&at_campaign=rss",
-      "s": "BBC Business",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a930/live/69375d50-efd3-11f1-9d75-35c170d1740c.jpg",
-      "published": "2026-12-06T07:30:21+00:00"
-    },
-    {
-      "h": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
-      "es": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
-      "d": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running.",
-      "u": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-06T06:00:01+00:00"
-    },
-    {
-      "h": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
-      "es": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
-      "d": "The increasing use of technologies like AI, drones and digital twins is changing the engineering profession.",
-      "u": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-06T06:00:01+00:00"
     }
   ],
   "sources": [
