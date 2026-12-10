@@ -1,275 +1,275 @@
 {
-  "updated": "2026-12-09T18:13:59.430913+00:00",
+  "updated": "2026-12-10T07:41:57.169435+00:00",
   "news": [
     {
-      "h": "Some students still can’t apply for college financial aid after a cybersecurity incident",
-      "es": "Algunos estudiantes aún no pueden solicitar ayuda financiera universitaria después de un incidente de ciberseguridad",
-      "d": "El perfil CSS del College Board sigue inactivo después de un ciberataque, lo que deja a algunos estudiantes que necesitan subvenciones y becas universitarias sin saber cuánto costará la universidad.",
-      "u": "https://www.cnbc.com/2026/12/09/css-profile-outage-financial-aid.html",
+      "h": "Nvidia slashes Huang’s salary to $1 as chipmaker details mounting legal woes",
+      "es": "Nvidia slashes Huang’s salary to $1 as chipmaker details mounting legal woes",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-quarterly-report-as-governance-china-chip-scrutiny-mounts-5077582",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMB826V_L.jpg",
+      "published": "2026-12-10T07:30:24+00:00"
+    },
+    {
+      "h": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+      "es": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+      "d": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
+      "u": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
       "s": "CNBC",
       "img": "",
-      "published": "2026-12-09T18:09:22+00:00"
+      "published": "2026-12-10T07:24:51+00:00"
     },
     {
-      "h": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
-      "es": "Rivian lanza un nuevo sistema de conducción punto a punto manos libres para competir mejor con Tesla",
-      "d": "Antes de su evento \"Día de la Autonomía y la IA\", el fabricante de vehículos eléctricos también mostró el diseño de un vehículo de viaje compartido sin conductor que espera implementar con Uber en 2028.",
-      "u": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+      "h": "India equity fund flows slump to 42-month low as November rally spurs profit taking",
+      "es": "India equity fund flows slump to 42-month low as November rally spurs profit taking",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/india-equity-fund-investments-hit-42month-low-as-investors-cash-in-on-stock-gains-5078207",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMB90FU_L.jpg",
+      "published": "2026-12-10T07:18:43+00:00"
+    },
+    {
+      "h": "Honda’s new boss wants to restore ’youthfulness’ at struggling automaker",
+      "es": "Honda’s new boss wants to restore ’youthfulness’ at struggling automaker",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/hondas-new-boss-wants-to-restore-youthfulness-at-struggling-automaker-5078127",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMB90C5_L.jpg",
+      "published": "2026-12-10T07:18:24+00:00"
+    },
+    {
+      "h": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+      "es": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+      "d": "A former sales director sued Supermicro and CEO Charles Liang, alleging he was fired after flagging a possible export violation involving Nvidia chips.",
+      "u": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
       "s": "CNBC",
       "img": "",
-      "published": "2026-12-09T18:05:58+00:00"
+      "published": "2026-12-10T07:18:01+00:00"
     },
     {
-      "h": "Nvidia prioritized growth over governance. Now it's paying the price",
-      "es": "Nvidia priorizó el crecimiento sobre la gobernanza. Ahora está pagando el precio",
-      "d": "A medida que Jensen Huang convirtió a Nvidia en la empresa más valiosa del mundo, los controles corporativos del fabricante de chips nunca maduraron.",
-      "u": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html",
+      "h": "Munich Re targets €6.4 bln profit in 2027 as earnings growth continues",
+      "es": "Munich Re targets €6.4 bln profit in 2027 as earnings growth continues",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/munich-re-targets-64-bln-profit-in-2027-as-earnings-growth-continues-5078284",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/LYNXNPEC3Q10V_M.jpg",
+      "published": "2026-12-10T07:16:30+00:00"
+    },
+    {
+      "h": "Neocloud funding risks explained for CoreWeave, Nebius, IREN and Applied Digital",
+      "es": "Neocloud funding risks explained for CoreWeave, Nebius, IREN and Applied Digital",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/neocloud-funding-risks-explained-for-coreweave-nebius-iren-and-applied-digital-93CH-5078267",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/moved_LYNXMPEL5P0XH_L.jpg",
+      "published": "2026-12-10T07:05:47+00:00"
+    },
+    {
+      "h": "Japan stocks higher at close of trade; Nikkei 225 up 0.81%",
+      "es": "Japan stocks higher at close of trade; Nikkei 225 up 0.81%",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-081-5078265",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/LYNXMPEC0301H_M.jpg",
+      "published": "2026-12-10T07:05:04+00:00"
+    },
+    {
+      "h": "New York set to pass Amazon delivery worker bill",
+      "es": "New York set to pass Amazon delivery worker bill",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/new-york-set-to-pass-amazon-delivery-worker-bill-5078259",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMB90K5_L.jpg",
+      "published": "2026-12-10T07:00:27+00:00"
+    },
+    {
+      "h": "Asia stocks rise as tech shares rebound; Fed’s hawkish outlook in focus",
+      "es": "Asia stocks rise as tech shares rebound; Fed’s hawkish outlook in focus",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/asia-stocks-rise-as-tech-shares-rebound-feds-hawkish-outlook-in-focus-5078099",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/LYNXNPEC0B0BR_M.jpg",
+      "published": "2026-12-10T06:54:27+00:00"
+    },
+    {
+      "h": "BofA names top European tech stock picks for 2027",
+      "es": "BofA names top European tech stock picks for 2027",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/bofa-names-top-european-tech-stock-picks-for-2027-5078245",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/moved_LYNXNPEL1H04F_L.jpg",
+      "published": "2026-12-10T06:49:59+00:00"
+    },
+    {
+      "h": "Evergrande’s China unit faces $179.8 billion in creditor claims: Reuters",
+      "es": "Evergrande’s China unit faces $179.8 billion in creditor claims: Reuters",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/evergrandes-china-unit-faces-1798-billion-in-creditor-claims-reuters-93CH-5078235",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/LYNXNPEB6R0AQ_M.jpg",
+      "published": "2026-12-10T06:41:41+00:00"
+    },
+    {
+      "h": "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
+      "es": "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
+      "d": "Hedge funds fell for a third straight month in November as technology volatility and an unwinding AI trade hit several major strategy types.",
+      "u": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html",
       "s": "CNBC",
       "img": "",
-      "published": "2026-12-09T18:00:35+00:00"
+      "published": "2026-12-10T06:34:35+00:00"
     },
     {
-      "h": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
-      "es": "PepsiCo reorganiza el liderazgo de EE. UU. y detiene los cambios en la cadena de suministro en medio de un cambio",
-      "d": "PepsiCo está reestructurando su equipo de liderazgo en Estados Unidos y revirtiendo planes para integrar las cadenas de suministro de América del Norte de sus unidades de alimentos y bebidas.",
-      "u": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-09T17:59:12+00:00"
-    },
-    {
-      "h": "The AI buildout is proving lucrative for SpaceX — and it shows no signs of slowing down",
-      "es": "El desarrollo de la IA está resultando lucrativo para SpaceX y no muestra signos de desaceleración",
-      "d": "SpaceX ha convertido la venta de acceso a infraestructura de inteligencia artificial en el núcleo de su negocio y la demanda no parece estar enfriándose, según un ejecutivo clave.",
-      "u": "https://www.marketwatch.com/story/the-ai-buildout-is-proving-lucrative-for-spacex-and-it-shows-no-signs-of-slowing-down-4d69601f?mod=mw_rss_topstories",
-      "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-41499797",
-      "published": "2026-12-09T17:59:00+00:00"
-    },
-    {
-      "h": "Businesses told to patch systems over vulnerability in Microsoft software",
-      "es": "Se pide a las empresas que parcheen los sistemas por la vulnerabilidad del software de Microsoft",
-      "d": "El NCSC dice que la debilidad podría permitir que actores maliciosos ejecuten código de forma remota en una computadora.",
-      "u": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+      "h": "Can you trim your Christmas food bill?",
+      "es": "Can you trim your Christmas food bill?",
+      "d": "With the cost of living continuing to put pressure on household budgets, families are looking for ways to enjoy Christmas without spending a fortune.",
+      "u": "https://www.bbc.co.uk/news/videos/c9j3kp4x214ro?at_medium=RSS&at_campaign=rss",
       "s": "BBC Business",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/432f/live/05be2300-f3f5-11f1-b8ff-c92a45682c89.jpg",
-      "published": "2026-12-09T17:57:17+00:00"
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6850/live/230e9960-f401-11f1-a177-cdd300155b36.jpg",
+      "published": "2026-12-10T06:19:52+00:00"
     },
     {
-      "h": "NI numbers and account information stolen in Hargreaves Lansdown cyber attack",
-      "es": "Números de NI e información de cuentas robados en el ciberataque de Hargreaves Lansdown",
-      "d": "Otra información personal, incluidos nombres y fechas de nacimiento, se vio comprometida en el incidente.",
-      "u": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+      "h": "TSMC’s November sales jump as AI chip demand stays strong",
+      "es": "TSMC’s November sales jump as AI chip demand stays strong",
+      "d": "TSMC's November sales jump as global demand for AI chips remains strong.",
+      "u": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-10T05:56:26+00:00"
+    },
+    {
+      "h": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
+      "es": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
+      "d": "Amazon said NYC customers may be hit with a $5 surcharge, or it may move its operations out of the city if the Zohran Mamdani-backed bill passes.",
+      "u": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-10T05:47:09+00:00"
+    },
+    {
+      "h": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+      "es": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+      "d": "India is working on trade deals that will open around \"three-fourths of the global GDP\" for Indian businesses.",
+      "u": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-10T05:41:52+00:00"
+    },
+    {
+      "h": "Gold is heading for its worst year since 2013 with market looking for a bottom",
+      "es": "Gold is heading for its worst year since 2013 with market looking for a bottom",
+      "d": "Gold is heading for its worst annual performance in over a decade, but market watchers say the precious metal's bruising sell-off may be nearing its limits.",
+      "u": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-10T05:27:47+00:00"
+    },
+    {
+      "h": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
+      "es": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
+      "d": "Nipah, which partly inspired the fictional \"MEV-1\" virus in the 2011 Hollywood film \"Contagion,\" is among the most dangerous pathogens circulating in the wild.",
+      "u": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-10T05:01:40+00:00"
+    },
+    {
+      "h": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record",
+      "es": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record",
+      "d": "Princess Diana’s black “revenge dress,” worn the night Prince Charles admitted to infidelity on TV, sold for a record $7.2 million at Sotheby's.",
+      "u": "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-10T04:38:54+00:00"
+    },
+    {
+      "h": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "es": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "d": "Huang's conduct has led to several investigations into Nvidia's operations.",
+      "u": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
       "s": "BBC Business",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9bba/live/ba06fef0-f3ef-11f1-b8ff-c92a45682c89.jpg",
-      "published": "2026-12-09T17:56:54+00:00"
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/320f/live/d064dfd0-f432-11f1-a177-cdd300155b36.jpg",
+      "published": "2026-12-10T03:59:52+00:00"
     },
     {
-      "h": "House, Senate tee up dueling proposals to avert government shutdown",
-      "es": "Cámara y Senado preparan propuestas enfrentadas para evitar cierre del gobierno",
-      "d": "La financiación gubernamental expirará al final del día del viernes, mientras el Congreso se apresura a aprobar una extensión para evitar un cierre.",
-      "u": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
+      "h": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
+      "es": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
+      "d": "Trump said \"the Democrats are demanding that we bring home the troops, and quit. But we can't do that because Iran can never have a Nuclear Weapon, and they won't!\"",
+      "u": "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html",
       "s": "CNBC",
       "img": "",
-      "published": "2026-12-09T17:55:15+00:00"
+      "published": "2026-12-10T03:25:23+00:00"
     },
     {
-      "h": "Boeing says layoffs will not impact 737 MAX production",
-      "es": "Boeing dice que los despidos no afectarán la producción del 737 MAX",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/boeing-prepares-to-issue-layoff-notices-amid-737-production-problems-5075561",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMB80LN_L.jpg",
-      "published": "2026-12-09T17:50:07+00:00"
-    },
-    {
-      "h": "Nscale drops $1.65 billion Anyscale deal, plans joint service launch",
-      "es": "Nscale abandona un acuerdo con Anyscale de 1.650 millones de dólares y planea el lanzamiento conjunto de un servicio",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/nscale-drops-165-billion-anyscale-deal-plans-joint-service-launch-5076001",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMB80Y9_L.jpg",
-      "published": "2026-12-09T17:49:38+00:00"
-    },
-    {
-      "h": "Exclusive-Greenland seeks NATO mission as US yet to give timeline for new bases",
-      "es": "EXCLUSIVA-Groenlandia busca misión de la OTAN mientras EE.UU. aún no da cronograma para nuevas bases",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/exclusivegreenland-seeks-nato-mission-as-us-yet-to-give-timeline-for-new-bases-5077077",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMB81PD_L.jpg",
-      "published": "2026-12-09T17:49:23+00:00"
-    },
-    {
-      "h": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
-      "es": "¿Más de 65 años? Le quedan 2 años para convertirse a Roth con esta exención fiscal.",
-      "d": "El caso en contra de la conversión ignora una exención fiscal que vence y cuáles pueden ser las tasas impositivas en el futuro.",
-      "u": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
-      "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-56232384",
-      "published": "2026-12-09T17:47:00+00:00"
-    },
-    {
-      "h": "TD Cowen names its 2027 large-cap top pick in MedTech",
-      "es": "TD Cowen nombra su mejor opción de gran capitalización para 2027 en MedTech",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/td-cowen-names-its-2027-largecap-top-pick-inmedtech-5077070",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/moved_LYNXMPEM5S0TG_1200_L.jpg",
-      "published": "2026-12-09T17:44:28+00:00"
-    },
-    {
-      "h": "US giants eat further into Europe’s investment market",
-      "es": "Los gigantes estadounidenses devoran cada vez más el mercado de inversiones de Europa",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/us-giants-eat-further-into-europes-investment-market-5076832",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMB81DS_L.jpg",
-      "published": "2026-12-09T17:42:39+00:00"
-    },
-    {
-      "h": "Polymarket’s $1 billion fundraising held up as new CFO settles in",
-      "es": "La recaudación de fondos de mil millones de dólares de Polymarket se mantuvo mientras se instala el nuevo director financiero",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/polymarkets-1-billionfundraise-faces-roadblock-ft-reports-5075478",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMB80GY_L.jpg",
-      "published": "2026-12-09T17:42:23+00:00"
-    },
-    {
-      "h": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
-      "es": "La demanda hipotecaria semanal se estanca antes de la decisión sobre las tasas de interés de la Fed",
-      "d": "Las tasas hipotecarias volvieron a subir la semana pasada, pero la demanda se mantuvo estable. La demanda de refinanciamiento aumentó semana tras semana, pero todavía se encuentra en un nivel históricamente bajo.",
-      "u": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
+      "h": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+      "es": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+      "d": "Nvidia CEO Jensen Huang forfeited up to $189 million in unvested stock awards when he resigned. He agreed to a $1 annual salary after returning.",
+      "u": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
       "s": "CNBC",
       "img": "",
-      "published": "2026-12-09T17:40:53+00:00"
+      "published": "2026-12-10T03:13:46+00:00"
     },
     {
-      "h": "European shares climb ahead of Fed dot-plot and ECB’s comments",
-      "es": "Las bolsas europeas suben antes del gráfico de puntos de la Fed y los comentarios del BCE",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/european-shares-tread-water-ahead-of-fed-dotplot-and-ecbs-comments-5075560",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/moved_LYNXMPEM6L1PR_1200_L.jpg",
-      "published": "2026-12-09T17:35:51+00:00"
-    },
-    {
-      "h": "U.S. stocks seesaw as investors await Nvidia filing, Fed rate decision",
-      "es": "Las acciones estadounidenses oscilan mientras los inversores esperan la presentación de Nvidia y la decisión sobre las tasas de la Fed",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/LYNXMPEM18116_1200_L.jpg",
-      "published": "2026-12-09T17:32:51+00:00"
-    },
-    {
-      "h": "London’s FTSE 100 closes below 11,000 ahead of Fed",
-      "es": "El FTSE 100 de Londres cierra por debajo de 11.000 antes de la Fed",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/londons-ftse-100-edges-up-near-record-territory-ahead-of-fed-5075546",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/LYNXMPEA5G0BF_M.jpg",
-      "published": "2026-12-09T17:28:50+00:00"
-    },
-    {
-      "h": "Exclusive-Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says",
-      "es": "Exclusive-Trump Media apunta a medios de comunicación, corredurías minoristas y agentes de inteligencia artificial en su impulso de crecimiento, dice el CEO",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/exclusivetrump-media-targets-news-outlets-retail-brokerages-ai-agents-in-growth-push-ceo-says-5075967",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMB80XM_L.jpg",
-      "published": "2026-12-09T17:24:26+00:00"
-    },
-    {
-      "h": "Planning to pay off debt and save more in 2027? Why Wednesday’s Fed decision is critical for your financial resolutions.",
-      "es": "¿Planea pagar deudas y ahorrar más en 2027? Por qué la decisión de la Reserva Federal del miércoles es fundamental para sus resoluciones financieras.",
-      "d": "Se espera que la Reserva Federal aumente su tasa de interés de referencia por segunda vez en 2026, y los expertos creen que podrían seguir más aumentos el próximo año.",
-      "u": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
-      "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-99053453",
-      "published": "2026-12-09T17:24:00+00:00"
-    },
-    {
-      "h": "Oracle’s stock sentiment is ‘near max negative.’ But that could be a good thing for the bulls, analysts say.",
-      "es": "El sentimiento bursátil de Oracle es “casi negativo al máximo”. Pero eso podría ser algo bueno para los alcistas, dicen los analistas.",
-      "d": "Un analista sostiene que las acciones de Oracle han sido “demasiado castigadas” y que los inversores pasan por alto sus unidades de negocios más allá de los centros de datos.",
-      "u": "https://www.marketwatch.com/story/oracles-stock-sentiment-is-near-max-negative-but-that-could-be-a-good-thing-for-the-bulls-analysts-say-678659eb?mod=mw_rss_topstories",
-      "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-48727439",
-      "published": "2026-12-09T17:23:00+00:00"
-    },
-    {
-      "h": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
-      "es": "Southwest Airlines construirá la sala VIP de aeropuerto más grande de EE. UU. en Denver",
-      "d": "Southwest está planeando una sala VIP de 70.000 pies cuadrados en el aeropuerto de Denver, que sería la más grande de América.",
-      "u": "https://www.cnbc.com/2026/12/09/southwest-airlines-denver-lounge.html",
+      "h": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
+      "es": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
+      "d": "The push to impose new export controls comes on the heels of a ballooning Nvidia scandal, in which CEO Jensen Huang had an affair with an alleged Chinese spy.",
+      "u": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html",
       "s": "CNBC",
       "img": "",
-      "published": "2026-12-09T17:22:45+00:00"
+      "published": "2026-12-10T00:19:35+00:00"
     },
     {
-      "h": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
-      "es": "Spotify recortará el 5% de su plantilla y prevé más reducciones en 2027",
-      "d": "Spotify reducirá su fuerza laboral en aproximadamente un 5%, como parte de una reestructuración más amplia de su organización que podría provocar más recortes el próximo año.",
-      "u": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
+      "h": "More teetotallers, more trade wars - the woes facing California's wine industry",
+      "es": "More teetotallers, more trade wars - the woes facing California's wine industry",
+      "d": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
+      "u": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+      "s": "BBC Business",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f60/live/8a4c1b50-f2d7-11f1-99a1-253766e7ad8b.jpg",
+      "published": "2026-12-10T00:00:10+00:00"
+    },
+    {
+      "h": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+      "es": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+      "d": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
+      "u": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
       "s": "CNBC",
       "img": "",
-      "published": "2026-12-09T17:13:41+00:00"
+      "published": "2026-12-09T23:53:13+00:00"
     },
     {
-      "h": "Broadcom set to report earnings as Wall Street grows more skeptical of AI buildout",
-      "es": "Broadcom se prepara para informar ganancias a medida que Wall Street se vuelve más escéptico sobre el desarrollo de la IA",
-      "d": "El informe de resultados de Broadcom se publica en un momento en el que las preocupaciones sobre el desarrollo de la IA siguen provocando una ola de ventas generalizada.",
-      "u": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-      "s": "CNBC Markets",
-      "img": "",
-      "published": "2026-12-09T17:10:11+00:00"
-    },
-    {
-      "h": "These inflation numbers will be key to the Fed’s interest-rate hikes in 2027. Here’s what to know.",
-      "es": "Estas cifras de inflación serán clave para las subidas de tipos de interés de la Reserva Federal en 2027. Esto es lo que debe saber.",
-      "d": "El índice de precios al consumidor podría bajar debido al petróleo más barato, pero los problemas son más profundos que eso.",
-      "u": "https://www.marketwatch.com/story/these-inflation-numbers-will-be-key-to-the-feds-interest-rate-hikes-in-2027-heres-what-to-know-4b21761c?mod=mw_rss_topstories",
-      "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-90160076",
-      "published": "2026-12-09T16:58:00+00:00"
-    },
-    {
-      "h": "What's behind Wednesday's chip rally — plus, a bad stock, good company debate",
-      "es": "¿Qué hay detrás del repunte de las fichas del miércoles? Además, un debate sobre malas acciones y buenas empresas",
-      "d": "El Club de Inversiones celebra su \"reunión matutina\" todos los días laborables a las 10:20 a. m., hora del Este.",
-      "u": "https://www.cnbc.com/investingclub/2026/12/09/whats-behind-wednesdays-chip-rally-plus-a-bad-stock-good-company-debate.html",
+      "h": "House advances bill to curb congressional stock trading, with few legislative days left",
+      "es": "House advances bill to curb congressional stock trading, with few legislative days left",
+      "d": "Congressional Republicans are racing to advance legislation to curb members of Congress and other government officials from profiting off the stock market.",
+      "u": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
       "s": "CNBC",
       "img": "",
-      "published": "2026-12-09T16:53:48+00:00"
+      "published": "2026-12-09T23:24:29+00:00"
     },
     {
-      "h": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
-      "es": "Las acciones de criptomonedas se recuperan a medida que el informe de Google alivia los temores sobre la computación cuántica, bitcoin recupera $ 50,000",
-      "d": "Los investigadores de Google publicaron un informe que parece haber atenuado las preocupaciones sobre la vulnerabilidad de Bitcoin a la computación cuántica.",
-      "u": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
+      "h": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+      "es": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+      "d": "Legislators and auto executives have said the ban is needed for national security and to protect the U.S. market from unfair business practices by China.",
+      "u": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
       "s": "CNBC",
       "img": "",
-      "published": "2026-12-09T16:52:43+00:00"
+      "published": "2026-12-09T23:24:09+00:00"
     },
     {
-      "h": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
-      "es": "El presidente de Intel de la Cámara de Representantes, Crawford, presionará a Jensen Huang sobre los riesgos de espionaje chino",
-      "d": "El director ejecutivo de Nvidia, Jensen Huang, comparecerá ante el Comité de Inteligencia de la Cámara de Representantes el jueves para una audiencia clasificada a puertas cerradas.",
-      "u": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html",
+      "h": "Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why",
+      "es": "Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why",
+      "d": "CNBC's Jim Cramer said the short-term pain of higher interest rates is worth enduring if it means bringing inflation under control.",
+      "u": "https://www.cnbc.com/2026/12/09/cramer-the-feds-rate-hikes-are-worth-the-short-term-pain-heres-why.html",
       "s": "CNBC",
       "img": "",
-      "published": "2026-12-09T16:34:23+00:00"
+      "published": "2026-12-09T23:17:22+00:00"
     },
     {
-      "h": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
-      "es": "Tengo 68 años, estoy jubilado y vivo con 98.000 dólares al año. ¿Un acuerdo de suma global de 400.000 dólares me acabaría con los impuestos?",
-      "d": "\"No he convertido mi IRA tradicional en una Roth IRA, a pesar de que tenía ahorros que podrían haberme ayudado a pagar el impuesto\".",
-      "u": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
-      "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-31998422",
-      "published": "2026-12-09T16:30:00+00:00"
+      "h": "Can $34,000 buy you a decent job in China? This family thought so",
+      "es": "Can $34,000 buy you a decent job in China? This family thought so",
+      "d": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
+      "u": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+      "s": "BBC Business",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg",
+      "published": "2026-12-09T23:05:22+00:00"
     }
   ],
   "sources": [
