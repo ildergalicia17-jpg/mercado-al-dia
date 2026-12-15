@@ -1,275 +1,275 @@
 {
-  "updated": "2026-12-14T21:25:25.640667+00:00",
+  "updated": "2026-12-15T15:35:47.643122+00:00",
   "news": [
     {
-      "h": "Judge dismisses criminal leak case against James Comey",
-      "es": "Judge dismisses criminal leak case against James Comey",
-      "d": "Former FBI Director James Comey has been repeatedly targeted for criminal prosecution by the DOJ during the second administration of President Donald Trump.",
-      "u": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-14T21:23:00+00:00"
-    },
-    {
-      "h": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
-      "es": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
-      "d": "Bipartisan group of four senators calls for an end to certain export licenses that let Nvidia sell AI chips and server systems",
-      "u": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories",
+      "h": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts",
+      "es": "Las acciones de Broadcom son la principal elección de chips de este analista, ya que Anthropic y OpenAI gastan enormes cantidades",
+      "d": "Los inversores están preocupados por el gasto futuro en IA, pero un analista cree que Broadcom se sustentará en dos clientes importantes",
+      "u": "https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories",
       "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-17205070",
-      "published": "2026-12-14T21:23:00+00:00"
+      "img": "https://images.mktw.net/im-35353496",
+      "published": "2026-12-15T15:28:00+00:00"
     },
     {
-      "h": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
-      "es": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
-      "d": "Stellantis plans to idle North American assembly plants for varying periods of time as the company attempts to lower inventories and reduce costs.",
-      "u": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+      "h": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+      "es": "Las acciones de Tesla suben a medida que el fabricante de vehículos eléctricos de Musk obtiene la aprobación de la UE para el sistema de conducción asistida",
+      "d": "Tesla dijo que los países de la Unión Europea habían votado a favor de su conducción asistida.",
+      "u": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
       "s": "CNBC",
       "img": "",
-      "published": "2026-12-14T21:18:33+00:00"
+      "published": "2026-12-15T15:24:59+00:00"
     },
     {
-      "h": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
-      "es": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
-      "d": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
-      "u": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-      "s": "CNBC Markets",
-      "img": "",
-      "published": "2026-12-14T21:18:10+00:00"
+      "h": "Factbox-Global finance industry grapples with surge in cyberattacks",
+      "es": "Cuadro informativo: la industria financiera mundial se enfrenta al aumento de los ciberataques",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/factboxglobal-finance-industry-grapples-with-surge-in-cyberattacks-5085751",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/trkd-images/LYNXNPEMBD1SS_L.jpg",
+      "published": "2026-12-15T15:24:28+00:00"
     },
     {
-      "h": "Principal says customers can view accounts after outage, but full functionality not yet restored",
-      "es": "Principal says customers can view accounts after outage, but full functionality not yet restored",
-      "d": "Principal Financial Group on Monday said customers can now log in and view their accounts after an outage lasting more than one week.",
-      "u": "https://www.cnbc.com/2026/12/14/principal-financial-401k-outage.html",
+      "h": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
+      "es": "Pfizer emite un pronóstico suave para 2027, esperando un impacto de $ 5 mil millones por la expiración de patentes",
+      "d": "La compañía citó específicamente unos ingresos interanuales de 5.000 millones de dólares el próximo año debido a la pérdida de exclusividad de ciertos productos más antiguos.",
+      "u": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
       "s": "CNBC",
       "img": "",
-      "published": "2026-12-14T21:13:44+00:00"
+      "published": "2026-12-15T15:23:46+00:00"
     },
     {
-      "h": "Oracle forecasts third-quarter revenue above estimates on AI cloud demand",
-      "es": "Oracle forecasts third-quarter revenue above estimates on AI cloud demand",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/oracle-forecasts-thirdquarter-revenue-above-estimates-on-ai-cloud-demand-5085878",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/trkd-images/LYNXNPEMBD20C_L.jpg",
-      "published": "2026-12-14T21:13:12+00:00"
-    },
-    {
-      "h": "Apple indefinitely delays launch of some AI-powered smartwatch features, Bloomberg News reports",
-      "es": "Apple indefinitely delays launch of some AI-powered smartwatch features, Bloomberg News reports",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/apple-indefinitely-delays-launch-of-some-aipowered-smartwatch-features-bloomberg-news-reports-5085877",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/trkd-images/LYNXNPEMBD20G_L.jpg",
-      "published": "2026-12-14T21:13:01+00:00"
-    },
-    {
-      "h": "The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks",
-      "es": "The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks",
-      "d": "Shares of Bristol-Myers Squibb closed 8.4% lower on Monday.",
-      "u": "https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories",
+      "h": "Why Oracle’s earnings beat could bring good news for the AI trade",
+      "es": "Por qué el aumento de las ganancias de Oracle podría traer buenas noticias para el sector de la IA",
+      "d": "Los resultados del segundo trimestre de Oracle mostraron a los inversores que la empresa está avanzando rápidamente en la construcción y puesta en línea de centros de datos.",
+      "u": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
       "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-90514584",
-      "published": "2026-12-14T21:13:00+00:00"
+      "img": "https://images.mktw.net/im-08642920",
+      "published": "2026-12-15T15:23:00+00:00"
     },
     {
-      "h": "Trump says he will sign trade deal with India after months of negotiations",
-      "es": "Trump says he will sign trade deal with India after months of negotiations",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/india-us-likely-to-sign-trade-deal-on-monday-afternoon-ani-reports-5085641",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/trkd-images/LYNXNPEMBD1HV_L.jpg",
-      "published": "2026-12-14T21:12:46+00:00"
+      "h": "Mis-sold car finance scheme scrapped - what happens now?",
+      "es": "Desechado el plan de financiación de coches mal vendidos: ¿qué pasa ahora?",
+      "d": "Los conductores a quienes se les vendió mal la financiación de sus automóviles podrían enfrentarse a más retrasos y agitaciones para obtener una compensación después de que el organismo de control financiero del Reino Unido abandonara un plan diseñado para facilitar el proceso.",
+      "u": "https://www.bbc.co.uk/news/videos/c94gn1206y08o?at_medium=RSS&at_campaign=rss",
+      "s": "BBC Business",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dde/live/4bb46620-f897-11f1-a11e-7d1d67700488.jpg",
+      "published": "2026-12-15T15:22:51+00:00"
     },
     {
-      "h": "Wall Street ends in a sea of red as morning rebound attempt loses steam",
-      "es": "Wall Street ends in a sea of red as morning rebound attempt loses steam",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-as-wall-st-nurses-weekly-losses-on-ai-rate-jitters-5084169",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/LYNXMPEM521KY_1200_L.jpg",
-      "published": "2026-12-14T21:12:14+00:00"
-    },
-    {
-      "h": "Roblox expands ad push with new mobile pre-roll commercials",
-      "es": "Roblox expands ad push with new mobile pre-roll commercials",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/roblox-expands-ad-push-with-new-mobile-preroll-commercials-5085846",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/Roblox_800x533_L_1644999130.jpg",
-      "published": "2026-12-14T21:04:00+00:00"
-    },
-    {
-      "h": "Chipotle to remove nonstick cooking surface after online backlash",
-      "es": "Chipotle to remove nonstick cooking surface after online backlash",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/chipotle-to-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-reports-5085818",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/trkd-images/LYNXNPEMBD1YS_L.jpg",
-      "published": "2026-12-14T21:01:35+00:00"
-    },
-    {
-      "h": "Congress approves legislation to lift US ban on supersonic airplanes",
-      "es": "Congress approves legislation to lift US ban on supersonic airplanes",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/congress-approves-legislation-to-lift-us-ban-on-supersonic-airplanes-5085842",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/trkd-images/LYNXNPEMBD1ZR_L.jpg",
-      "published": "2026-12-14T21:01:19+00:00"
-    },
-    {
-      "h": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-      "es": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-      "d": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
-      "u": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+      "h": "Nvidia reportedly gives Amazon extra time to pay billions for chips — testing the AI boom",
+      "es": "Según se informa, Nvidia le da a Amazon tiempo adicional para pagar miles de millones por chips, poniendo a prueba el auge de la IA",
+      "d": "El gigante de los chips dio a Amazon 364 días para pagar las entregas de sus unidades de procesamiento gráfico, según un informe publicado.",
+      "u": "https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813?mod=mw_rss_topstories",
       "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-83587290",
-      "published": "2026-12-14T21:01:00+00:00"
+      "img": "https://images.mktw.net/im-09631159",
+      "published": "2026-12-15T15:22:00+00:00"
     },
     {
-      "h": "Magnificent 7 scorecard: Alphabet leads, Tesla and Apple lag on valuation",
-      "es": "Magnificent 7 scorecard: Alphabet leads, Tesla and Apple lag on valuation",
+      "h": "Wall Street fades opening momentum as Oracle boost offset by mixed PPI, AI jitters",
+      "es": "Wall Street pierde impulso de apertura a medida que el impulso de Oracle se ve compensado por el nerviosismo mixto del PPI y la IA",
       "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/magnificent-7-scorecard-alphabet-leads-tesla-and-apple-lag-on-valuation-93CH-5085825",
+      "u": "https://www.investing.com/news/stock-market-news/us-stock-futures-advance-after-tech-losses-dent-wall-st-oracle-rises-5086091",
       "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/moved_LYNXMPEM5G1T4_L.jpg",
-      "published": "2026-12-14T20:50:11+00:00"
+      "img": "https://content-media.investing.com/news/LYNXMPEM4R1OV_1200_L.jpg",
+      "published": "2026-12-15T15:17:58+00:00"
     },
     {
-      "h": "Teck, Freeport and Southern Copper compared as copper nears 52-week lows",
-      "es": "Teck, Freeport and Southern Copper compared as copper nears 52-week lows",
+      "h": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
+      "es": "Conozca a los cazadores de gangas de los supermercados que preparan una cena de Navidad por menos de £ 20",
+      "d": "Mientras los compradores intentan reducir el costo de una cena de Navidad, algunos recurren a artículos con etiquetas amarillas con descuento.",
+      "u": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
+      "s": "BBC Business",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2835/live/d29c48c0-f891-11f1-a177-cdd300155b36.png",
+      "published": "2026-12-15T15:14:24+00:00"
+    },
+    {
+      "h": "A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’",
+      "es": "Una nueva propuesta de Seguridad Social aumentaría los impuestos, pero también los beneficios para los “más vulnerables”",
+      "d": "La propuesta del senador Jeff Merkley podría extender la solvencia del programa otros 50 años, según un análisis",
+      "u": "https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-27791473",
+      "published": "2026-12-15T15:14:00+00:00"
+    },
+    {
+      "h": "Why is Arm stock rallying today?",
+      "es": "¿Por qué las acciones de Arm están subiendo hoy?",
       "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/teck-freeport-and-southern-copper-compared-as-copper-nears-52week-lows-93CH-5085824",
+      "u": "https://www.investing.com/news/stock-market-news/why-is-arm-stock-rallying-today-93CH-5087829",
       "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/LYNXMPEM50182_1200_L.jpg",
-      "published": "2026-12-14T20:50:08+00:00"
+      "img": "https://content-media.investing.com/news/LYNXNPEC0Q1B5_M.jpg",
+      "published": "2026-12-15T15:13:15+00:00"
     },
     {
-      "h": "CBOE vs CME pairs trade: valuation comparison and relative-value case",
-      "es": "CBOE vs CME pairs trade: valuation comparison and relative-value case",
+      "h": "Morocco stocks lower at close of trade; Moroccan All Shares down 0.88%",
+      "es": "Las bolsas de Marruecos cierran a la baja; Todas las acciones marroquíes bajan un 0,88%",
       "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/cboe-vs-cme-pairs-trade-valuation-comparison-and-relativevalue-case-93CH-5085823",
+      "u": "https://www.investing.com/news/stock-market-news/morocco-stocks-lower-at-close-of-trade-moroccan-all-shares-down-088-5087824",
       "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/CboeGlobalMarkets_800x533_L_1675583597.jpg",
-      "published": "2026-12-14T20:49:22+00:00"
+      "img": "https://content-media.investing.com/news/LYNXMPEM18123_1200_L.jpg",
+      "published": "2026-12-15T15:10:03+00:00"
     },
     {
-      "h": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-      "es": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-      "d": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-      "u": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+      "h": "How ‘Magic: The Gathering’ went from a niche card game to a $600 million franchise",
+      "es": "Cómo 'Magic: The Gathering' pasó de ser un juego de cartas especializado a una franquicia de 600 millones de dólares",
+      "d": "Las ventas de “Magic: The Gathering” siguen creciendo, ayudadas por la nostalgia y las rarezas. Pero a algunos propietarios de tiendas de juegos les preocupa que los buenos tiempos no duren.",
+      "u": "https://www.marketwatch.com/story/how-magic-the-gathering-went-from-a-niche-card-game-to-a-600-million-franchise-81e8b603?mod=mw_rss_topstories",
       "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-75736016",
-      "published": "2026-12-14T20:30:00+00:00"
+      "img": "https://images.mktw.net/im-66476211",
+      "published": "2026-12-15T15:10:00+00:00"
     },
     {
-      "h": "Retirement-services company Athene is latest victim of sweeping cyberattacks compromising personal data",
-      "es": "Retirement-services company Athene is latest victim of sweeping cyberattacks compromising personal data",
-      "d": "Targets have ranged from state unemployment systems to NASA",
-      "u": "https://www.marketwatch.com/story/retirement-services-company-athene-is-latest-victim-of-sweeping-cyberattacks-compromising-personal-data-99e1c6d1?mod=mw_rss_topstories",
+      "h": "GM promotes Sterling Anderson to president, Mark Reuss to vice chair",
+      "es": "GM asciende a Sterling Anderson a presidente y Mark Reuss a vicepresidente",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/gm-promotes-sterling-anderson-to-president-mark-reuss-to-vice-chair-5087822",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/moved_LYNXMPEHA919L_L.jpg",
+      "published": "2026-12-15T15:09:53+00:00"
+    },
+    {
+      "h": "Why is Applied Optoelectronics stock sliding today?",
+      "es": "¿Por qué están cayendo las acciones de Applied Optoelectronics hoy?",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/why-is-applied-optoelectronics-stock-sliding-today-93CH-5087823",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/fa8a2f803ea2ddf92359d55091dcde0a_M.jpg",
+      "published": "2026-12-15T15:09:53+00:00"
+    },
+    {
+      "h": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "es": "El multimillonario Warren Buffett deja millones a sus empleados de toda la vida",
+      "d": "La esposa del legendario filántropo recibe 100 millones de dólares y cada uno de sus tres hijos heredará 20 millones de dólares, menos del 1% de su riqueza estimada.",
+      "u": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+      "s": "BBC Business",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1bd/live/c2a01060-f809-11f1-906d-7944bd3fb881.jpg",
+      "published": "2026-12-15T15:06:25+00:00"
+    },
+    {
+      "h": "Shipping and Logistics for 2027, Ranked by UBS",
+      "es": "Envío y logística para 2027, clasificados por UBS",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/shipping-and-logistics-for-2027-ranked-by-ubs-5087814",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/moved_LYNXNPEL510XW_L.jpg",
+      "published": "2026-12-15T15:04:53+00:00"
+    },
+    {
+      "h": "Why is Meta Platforms stock climbing today?",
+      "es": "¿Por qué están subiendo las acciones de Meta Platforms hoy?",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/why-is-meta-platforms-stock-climbing-today-93CH-5087812",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/LYNXNPEC4Q0CT_M.jpg",
+      "published": "2026-12-15T15:04:30+00:00"
+    },
+    {
+      "h": "Clean energy stocks setup for 2027: First Solar vs Nextpower vs Enphase",
+      "es": "Configuración de las reservas de energía limpia para 2027: First Solar vs Nextpower vs Enphase",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/clean-energy-stocks-setup-for-2027-first-solar-vs-nextpower-vs-enphase-93CH-5087807",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/LYNXMPED4S0J0_M.jpg",
+      "published": "2026-12-15T15:03:25+00:00"
+    },
+    {
+      "h": "Why is Western Digital stock climbing today?",
+      "es": "¿Por qué están subiendo las acciones de Western Digital hoy?",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/why-is-western-digital-stock-climbing-today-93CH-5087806",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/LYNXMPEB0R00Z_M.jpg",
+      "published": "2026-12-15T15:02:19+00:00"
+    },
+    {
+      "h": "They landed jobs in one of the worst markets for new grads in years. Here’s how they did it.",
+      "es": "Consiguieron empleos en uno de los peores mercados para nuevos graduados en años. Así es como lo hicieron.",
+      "d": "La tecnología ha facilitado la postulación a cientos de empleos. Pero es un error abordar el proceso como un juego de números, dicen los empleados recientes. Esto es lo que hicieron en su lugar.",
+      "u": "https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d?mod=mw_rss_topstories",
       "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-63732754",
-      "published": "2026-12-14T20:25:00+00:00"
+      "img": "https://images.mktw.net/im-48523948",
+      "published": "2026-12-15T14:54:00+00:00"
     },
     {
-      "h": "Here’s how we will know if U.S. inflation is starting to slow",
-      "es": "Here’s how we will know if U.S. inflation is starting to slow",
-      "d": "If inflation in the U.S. starts to cool off, the first signs should appear in the wholesale prices that businesses pays for supplies. Just don’t expect much evidence of that before the end of the year.",
-      "u": "https://www.marketwatch.com/story/heres-how-we-will-know-if-know-u-s-inflation-is-starting-to-slow-d36c927b?mod=mw_rss_topstories",
+      "h": "AI boom adds to stubborn U.S. inflation, wholesale-price report shows",
+      "es": "El auge de la IA se suma a la persistente inflación de EE. UU., según muestra un informe de precios mayoristas",
+      "d": "Los costos mayoristas cayeron en noviembre gracias al petróleo más barato, pero las presiones de precios en las entrañas de la economía señalaron la persistencia de una inflación elevada, especialmente en equipos vinculados a la inteligencia artificial.",
+      "u": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories",
       "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-70751424",
-      "published": "2026-12-14T20:24:00+00:00"
+      "img": "https://images.mktw.net/im-43973483",
+      "published": "2026-12-15T14:48:00+00:00"
     },
     {
-      "h": "My late mother promised me her jewelry 10 years ago — now my sister wants ‘proof.’ What can I do?",
-      "es": "My late mother promised me her jewelry 10 years ago — now my sister wants ‘proof.’ What can I do?",
-      "d": "‘I left the jewelry box at my father’s house for personal reasons’",
-      "u": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-      "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-45827509",
-      "published": "2026-12-14T20:15:00+00:00"
-    },
-    {
-      "h": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
-      "es": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
-      "d": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "u": "https://www.cnbc.com/investingclub/2026/12/14/google-dives-deeper-into-ai-agents-while-disney-welcomes-tiktok-videos.html",
+      "h": "The economy isn't doing Main Street many favors",
+      "es": "La economía no le está haciendo muchos favores a Main Street",
+      "d": "Las ganancias corporativas están en auge y la economía está creciendo, pero los trabajadores comunes y las pequeñas empresas no sienten que estén cosechando los beneficios.",
+      "u": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
       "s": "CNBC",
       "img": "",
-      "published": "2026-12-14T20:12:53+00:00"
+      "published": "2026-12-15T14:45:59+00:00"
     },
     {
-      "h": "OpenAI rolls out AI that lets users control a computer by talking to it",
-      "es": "OpenAI rolls out AI that lets users control a computer by talking to it",
-      "d": "OpenAI introduced a new interface called Skydive that lets users control a computer by speaking to it.",
-      "u": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
+      "h": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+      "es": "Altman y Brockman de OpenAI intentan dar forma al impulso de regulación de la IA de DC",
+      "d": "El director ejecutivo de OpenAI, Sam Altman, y el presidente, Greg Brockman, compartirán su visión sobre los estándares de seguridad y presentarán una posible nueva agencia federal centrada en la IA.",
+      "u": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
       "s": "CNBC",
       "img": "",
-      "published": "2026-12-14T20:12:47+00:00"
+      "published": "2026-12-15T14:43:24+00:00"
     },
     {
-      "h": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-      "es": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-      "d": "“He was with a man in a black suit, asking her to sign a document.”",
-      "u": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+      "h": "My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.",
+      "es": "Mi mejor amiga dejó de pagar sus 61.000 dólares en préstamos estudiantiles durante años. Esto es lo que los expertos dicen que debería hacer.",
+      "d": "Sabemos que da miedo, pero los cambios recientes en los préstamos federales significan que ahora es el momento de verificar su plan de pago, sin importar cuánto tiempo haya pasado.",
+      "u": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
       "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-10602864",
-      "published": "2026-12-14T20:00:00+00:00"
+      "img": "https://images.mktw.net/im-89098429",
+      "published": "2026-12-15T14:38:00+00:00"
     },
     {
-      "h": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-      "es": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-      "d": "“She makes $40,000 a year, and I make close to $150,000.”",
-      "u": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+      "h": "Property Play: Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
+      "es": "Property Play: una startup recauda 41 millones de dólares para instalar minicentros de datos dentro de edificios de oficinas, hoteles y almacenes existentes",
+      "d": "Perimeter Compute anunció 41 millones de dólares en financiación inicial para expandirse. Básicamente, la empresa convierte oficinas, hoteles y almacenes en mini centros de datos.",
+      "u": "https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-15T14:34:41+00:00"
+    },
+    {
+      "h": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
+      "es": "Pfizer gastó 80 mil millones de dólares para encontrar su próximo éxito de taquilla. Sus perspectivas para 2027 muestran por qué.",
+      "d": "La compañía farmacéutica espera ventas inferiores a las esperadas el próximo año mientras lidia con la pérdida de protección de patente de las terapias más vendidas.",
+      "u": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
       "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-71332581",
-      "published": "2026-12-14T20:00:00+00:00"
+      "img": "https://images.mktw.net/im-66520235",
+      "published": "2026-12-15T14:33:00+00:00"
     },
     {
-      "h": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
-      "es": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
-      "d": "Overlooked shares of Ingersoll Rand could provide steady returns to an otherwise volatile market",
-      "u": "https://www.cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-14T19:47:54+00:00"
+      "h": "Car finance compensation scheme axed - how does it affect you?",
+      "es": "Se elimina el plan de compensación por financiación de automóviles: ¿cómo le afecta a usted?",
+      "d": "Millones de personas podrían tener derecho a una compensación como resultado de los acuerdos de comisiones entre prestamistas y comerciantes.",
+      "u": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
+      "s": "BBC Business",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0492/live/d6c616f0-f87e-11f1-a11e-7d1d67700488.jpg",
+      "published": "2026-12-15T14:30:22+00:00"
     },
     {
-      "h": "Apple delays AI listening features for Apple Watch to 'address feedback'",
-      "es": "Apple delays AI listening features for Apple Watch to 'address feedback'",
-      "d": "The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
-      "u": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
+      "h": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
+      "es": "Exxon dijo a los senadores que un impuesto a las ganancias extraordinarias del petróleo aumentaría los costos del combustible",
+      "d": "CNBC revisó las respuestas de seis compañías petroleras a una investigación del Senado sobre las ganancias de la guerra de Irán. Exxon advirtió que un impuesto excesivo a las ganancias inesperadas elevaría los costos del combustible.",
+      "u": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html",
       "s": "CNBC",
       "img": "",
-      "published": "2026-12-14T19:46:06+00:00"
+      "published": "2026-12-15T14:28:59+00:00"
     },
     {
-      "h": "Invest in gold?: The price outlook for 2027 as the market, U.S. dollar and rates weigh on metals",
-      "es": "Invest in gold?: The price outlook for 2027 as the market, U.S. dollar and rates weigh on metals",
-      "d": "A strong dollar and higher interest rates can weigh on gold prices. Here’s what investors should consider before adding gold to their portfolios.",
-      "u": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
+      "h": "We're buying more of a newer position as the market enters oversold territory",
+      "es": "Estamos comprando más posiciones nuevas a medida que el mercado entra en territorio de sobreventa.",
+      "d": "Nuestra disciplina dicta que cuando el oscilador del S&P supera el umbral del -4%, buscamos algunas oportunidades de compra.",
+      "u": "https://www.cnbc.com/investingclub/2026/12/15/were-buying-more-of-a-newer-position-as-the-market-enters-oversold-territory.html",
       "s": "CNBC",
       "img": "",
-      "published": "2026-12-14T19:43:22+00:00"
-    },
-    {
-      "h": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-      "es": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-      "d": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
-      "u": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-14T19:41:38+00:00"
-    },
-    {
-      "h": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
-      "es": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
-      "d": "Companies including Darden Restaurants and Stanley Black & Decker have filed blackout notices for the Principal Financial Group outage. Here's what to know.",
-      "u": "https://www.cnbc.com/2026/12/14/principal-outage-401k.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-14T19:40:23+00:00"
+      "published": "2026-12-15T14:27:57+00:00"
     }
   ],
   "sources": [
