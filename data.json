@@ -1,12 +1,11 @@
 {
- "updated": "2026-12-17T02:38:27.046210+00:00",
+ "updated": "2026-12-18T01:37:19.939278+00:00",
  "indices": [
   {
    "n": "S&P 500",
-   "p": 6974.080078125,
-   "c": 1.1695159998657,
+   "p": 7196.60009765625,
+   "c": 3.1906719888291635,
    "h": [
-    7500.58,
     7472.79,
     7365.46,
     7358.22,
@@ -131,15 +130,15 @@
     7066.17,
     6984.58,
     6893.46,
-    6974.08
+    6974.08,
+    7196.6
    ]
   },
   {
    "n": "Nasdaq",
-   "p": 23448.498046875,
-   "c": 1.4804033509341785,
+   "p": 24420.17578125,
+   "c": 4.143871809497401,
    "h": [
-    26517.93,
     26166.6,
     25587.04,
     25476.64,
@@ -264,15 +263,15 @@
     23587.96,
     23308.75,
     23106.43,
-    23448.5
+    23448.5,
+    24420.18
    ]
   },
   {
    "n": "Dow Jones",
-   "p": 47916.421875,
-   "c": 0.42526770497646194,
+   "p": 48973.7890625,
+   "c": 2.2066906211368753,
    "h": [
-    51564.7,
     51712.71,
     51666.84,
     51848.9,
@@ -397,15 +396,15 @@
     48993.88,
     48499.55,
     47713.51,
-    47916.42
+    47916.42,
+    48973.79
    ]
   },
   {
    "n": "Russell 2000",
-   "p": 2606.77099609375,
-   "c": 0.8207517497192951,
+   "p": 2667.86279296875,
+   "c": 2.343619612768366,
    "h": [
-    2979.77,
     3004.4,
     2975.48,
     2986.63,
@@ -530,7 +529,8 @@
     2646.16,
     2620.58,
     2585.55,
-    2606.77
+    2606.77,
+    2667.86
    ]
   }
  ],
@@ -961,8 +961,8 @@
    "p": 266.0,
    "c": 1.3063154892424267,
    "px": 266.0,
-   "tp": 392.3422,
-   "up": 47.49706766917292,
+   "tp": 391.43307,
+   "up": 47.15528947368421,
    "mom": -23.35669018765911,
    "rec": "Compra fuerte",
    "score": 72,
@@ -1944,11 +1944,11 @@
     "p": 59.599998474121094,
     "c": 1.7585774025330903,
     "px": 59.599998474121094,
-    "tp": 83.69545,
-    "up": 40.428610977802926,
+    "tp": 83.24091,
+    "up": 39.665959951566144,
     "mom": -20.86044296077654,
     "rec": "Compra",
-    "score": 68,
+    "score": 67,
     "h": [
      77.38,
      72.88,
@@ -2784,44 +2784,44 @@
  },
  "news": [
   {
-   "h": "Wall Street's December nightmare: What investors should do next",
-   "u": "https://finance.yahoo.com/video/wall-streets-december-nightmare-what-investors-should-do-next-152325158.html",
-   "s": "Yahoo Finance Video"
-  },
-  {
-   "h": "Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout: Chart of the Day",
-   "u": "https://finance.yahoo.com/markets/article/nvidia-micron-lead-stocks-bid-to-claw-back-4-trillion-december-wipeout-chart-of-the-day-130225048.html",
-   "s": "Yahoo Finance"
-  },
-  {
-   "h": "Dow erases 2026 gains: Can a Santa Claus rally save the year?",
-   "u": "https://finance.yahoo.com/video/dow-erases-2026-gains-can-a-santa-claus-rally-save-the-year-135940037.html",
-   "s": "Yahoo Finance Video"
-  },
-  {
-   "h": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
-   "u": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&yptr=yahoo",
+   "h": "Dow Jones Futures: Nasdaq, Nvidia Fly As Palantir Leads New Buys; Micron Falls Late On Earnings",
+   "u": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-nvidia-palantir-micron-earnings/?src=A00220&yptr=yahoo",
    "s": "Investor's Business Daily"
   },
   {
-   "h": "The Nasdaq Is in a Correction. 3 Consumer Stocks to Buy and Hold Through the Volatility.",
-   "u": "https://www.fool.com/investing/2026/12/16/the-nasdaq-is-in-a-correction-3-consumer-stocks-to-buy-and-hold-through-the-volatility/",
+   "h": "Cheap Stocks, Nervous Market, Big Opportunity: Where to Put $10,000 Before 2027",
+   "u": "https://www.fool.com/investing/2026/12/17/cheap-stocks-nervous-market-big-opportunity-where-to-put-10000-before-2027/",
    "s": "Motley Fool"
   },
   {
-   "h": "4 Financial Stocks to Buy That Are Up More Than 10% Since the Stock Market Peaked in October",
-   "u": "https://www.fool.com/investing/2026/12/16/4-financial-stocks-to-buy-that-are-up-more-than-10-since-the-stock-market-peaked-in-october/",
+   "h": "U.S. stock futures fall; Micron slides past upbeat earnings",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-micron-011252482.html",
+   "s": "Investing.com"
+  },
+  {
+   "h": "Review & Preview: Tech Rebound",
+   "u": "https://www.barrons.com/articles/stocks-today-ai-bounce-indexes-higher-e02ccc5a?siteid=yhoof2&yptr=yahoo",
+   "s": "Barrons.com"
+  },
+  {
+   "h": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus",
+   "u": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-ease-after-micron-earnings-fail-to-impress-following-strong-ai-bounce-nvda-mu-mrna-goog-in-focus/cNdd5hjRa26",
+   "s": "Stocktwits"
+  },
+  {
+   "h": "Why Wolfspeed Stock Is Up Today",
+   "u": "https://www.fool.com/investing/2026/12/17/why-wolfspeed-stock-just-jumped/",
    "s": "Motley Fool"
   },
   {
-   "h": "Democrats Will Officially Retake the House and Senate in Less Than 3 Weeks. Here's What History Says the Stock Market Will Do in 2027.",
-   "u": "https://www.fool.com/investing/2026/12/16/democrats-will-officially-retake-the-house-and-senate-in-less-than-3-weeks-here-s-what-history-says-the-stock-market-will-do-in-2027/",
+   "h": "Stock Market Today, Dec. 17: Apple Rises Amid Micron Deal as Tech Stocks Rebound",
+   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-apple-rises-amid-micron-deal-as-tech-stocks-rebound/",
    "s": "Motley Fool"
   },
   {
-   "h": "‘The Second Fat Pitch Is Here,’ Morgan Stanley’s Mike Wilson Just Said, and the Stock Market Just Threw Him a Curve. Here’s What Buying the Last 21 Broken Lows Did to a 61-Year-Old’s $600,000",
-   "u": "https://247wallst.com/investing/2026/12/16/the-second-fat-pitch-is-here-morgan-stanleys-mike-wilson-just-said-and-the-stock-market-just-threw-him-a-curve-heres-what-buying-the-last-21-broken-lows-did-to-a-61-year-olds-600000/",
-   "s": "24/7 Wall St."
+   "h": "Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over?",
+   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/",
+   "s": "Motley Fool"
   }
  ]
 }
