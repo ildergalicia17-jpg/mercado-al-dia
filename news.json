@@ -1,6 +1,177 @@
 {
-  "updated": "2026-12-18T18:50:58.531236+00:00",
+  "updated": "2026-12-18T22:34:26.417497+00:00",
   "news": [
+    {
+      "h": "GM agrees to buy Brazil factory, invest 1.4 billion reais",
+      "es": "GM acuerda comprar fábrica en Brasil e invertir 1.400 millones de reales",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/gm-agrees-to-buy-brazil-factory-invest-14-billion-reais-5095827",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/trkd-images/LYNXNPEMBH23G_L.jpg",
+      "published": "2026-12-18T22:30:44+00:00"
+    },
+    {
+      "h": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+      "es": "Las probabilidades del mercado de predicción de que Lutnick abandone el Departamento de Comercio caen después de la audiencia en el Senado",
+      "d": "Los legisladores interrogaron al secretario de Comercio, Howard Lutnick, sobre los controles de exportación de chips de Estados Unidos. El presidente Donald Trump dijo que Lutnick se defendió bien.",
+      "u": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-18T22:22:48+00:00"
+    },
+    {
+      "h": "Stellantis plans U.S. price hikes in January amid rising chip costs - Bloomberg",
+      "es": "Stellantis planea aumentos de precios en EE. UU. en enero en medio del aumento de los costos de los chips - Bloomberg",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/stellantis-plans-us-price-hikes-in-january-amid-rising-chip-costs--bloomberg-5095790",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/moved_LYNXMPEK3T06L_L.jpg",
+      "published": "2026-12-18T22:18:40+00:00"
+    },
+    {
+      "h": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+      "es": "Anthropic se dispara un 12 % para cerrar por encima de los 2 billones de dólares de capitalización de mercado por primera vez",
+      "d": "Anthropic llevó a cabo una oferta pública inicial récord en noviembre, pero las operaciones tuvieron un comienzo difícil después de su debut en Nasdaq.",
+      "u": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-18T22:13:40+00:00"
+    },
+    {
+      "h": "Kroger to hire former Walmart executive as chief merchant officer, WSJ reports",
+      "es": "Kroger contratará a un ex ejecutivo de Walmart como director comercial, informa WSJ",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/kroger-to-hire-former-walmart-executive-as-chief-merchant-officer-wsj-reports-5095767",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/moved_LYNXNPEL250L0_L.jpg",
+      "published": "2026-12-18T22:06:40+00:00"
+    },
+    {
+      "h": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+      "es": "Por qué las acciones de ciberseguridad son un “negocio contra la IA” diseñado para ganar en casi cualquier escenario, según BofA",
+      "d": "\"La demanda se mantiene ya sea que el gasto en IA se acelere, se aplane o se desacelere, porque los modelos capaces permanecen en manos de los atacantes\", dice un analista.",
+      "u": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-771629",
+      "published": "2026-12-18T22:01:00+00:00"
+    },
+    {
+      "h": "Diagonal Therapeutics files for Nasdaq IPO under symbol DIAG",
+      "es": "Diagonal Therapeutics presenta su salida a bolsa en Nasdaq con el símbolo DIAG",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/diagonal-therapeutics-files-for-nasdaq-ipo-under-symbol-diag-5095743",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/LYNXMPEM5713J_1200_L.jpg",
+      "published": "2026-12-18T22:00:28+00:00"
+    },
+    {
+      "h": "LifeMD stock rises after adding Novo’s Glemway to its platform",
+      "es": "Las acciones de LifeMD suben tras añadir Glemway de Novo a su plataforma",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/lifemd-stock-rises-after-adding-novos-glemway-to-its-platform-5095735",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/LYNXMPEM3D1C7_1200_L.jpg",
+      "published": "2026-12-18T21:56:05+00:00"
+    },
+    {
+      "h": "Stocks close higher for third day but Micron weighs on chip rally",
+      "es": "Las acciones cierran al alza por tercer día, pero Micron pesa sobre el repunte de los chips",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/trkd-images/LYNXNPEMBH1X2_L.jpg",
+      "published": "2026-12-18T21:48:43+00:00"
+    },
+    {
+      "h": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+      "es": "Cómo las acciones de Nvidia pasaron de ser la operación de IA más candente del mercado a ser una de las más rezagadas",
+      "d": "El desempeño de las acciones de Nvidia ocupa el penúltimo lugar en un importante índice de chips del año.",
+      "u": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-54768770",
+      "published": "2026-12-18T21:47:00+00:00"
+    },
+    {
+      "h": "U.S. cannabis stocks plunge 20% after judge rejects non-medical rescheduling",
+      "es": "Las existencias de cannabis en EE. UU. caen un 20% después de que un juez rechazara una reprogramación no médica",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/us-cannabis-stocks-plunge-20-after-judge-rejects-nonmedical-rescheduling-5095703",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/Cannabis_800x533_L_1596453183.jpg",
+      "published": "2026-12-18T21:41:17+00:00"
+    },
+    {
+      "h": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
+      "es": "Las existencias de marihuana caen después de que un juez recomienda no reprogramar la marihuana recreativa",
+      "d": "Un ETF de cannabis terminó con una caída del 25% el viernes tras la recomendación del juez de la DEA.",
+      "u": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-45894442",
+      "published": "2026-12-18T21:37:00+00:00"
+    },
+    {
+      "h": "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 1.23%",
+      "es": "Las bolsas de Estados Unidos cierran al alza; El Promedio Industrial Dow Jones sube un 1,23%",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-123-5095679",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/LYNXMPEM4S11N_1200_L.jpg",
+      "published": "2026-12-18T21:30:59+00:00"
+    },
+    {
+      "h": "Gas bills to rise by £237 a year from January",
+      "es": "Las facturas de gas aumentarán £237 al año a partir de enero",
+      "d": "Se espera que las tarifas energéticas de la Isla de Man aumenten un 26,5% en el nuevo año.",
+      "u": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
+      "s": "BBC Business",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/308c/live/c9609a80-fb21-11f1-bded-df1e127ae3b6.jpg",
+      "published": "2026-12-18T21:26:25+00:00"
+    },
+    {
+      "h": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
+      "es": "La caída de las acciones de Perella Weinberg expone el creciente riesgo de que Wall Street se deje llevar por la lluvia",
+      "d": "Has oído hablar de una corrida bancaria. Pero una de las mayores amenazas para las empresas de Wall Street en 2026 ha sido una corrida contra el hacedor de lluvia.",
+      "u": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-57267185",
+      "published": "2026-12-18T20:47:00+00:00"
+    },
+    {
+      "h": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+      "es": "Microsoft acelera la preparación de la criptografía poscuántica hasta 2027 tras la advertencia de la NSA",
+      "d": "La Agencia de Seguridad Nacional destacó los descubrimientos de IA e instó a los proveedores a acelerar la adopción de sistemas de cifrado reforzados cuánticamente.",
+      "u": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-18T19:58:58+00:00"
+    },
+    {
+      "h": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "es": "El presidente de la Fed de Nueva York, Williams, dice que la inflación impulsada por la IA probablemente requerirá tasas de interés más altas",
+      "d": "Williams dijo a CNBC en una entrevista en vivo que la IA está creando una demanda en la economía que está haciendo subir los precios.",
+      "u": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-18T19:54:20+00:00"
+    },
+    {
+      "h": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
+      "es": "Otra oferta pública inicial de gran éxito ingresa rápidamente al Nasdaq 100; además, Micron asciende en la cadena alimentaria de la IA",
+      "d": "Todos los días de la semana, el Investing Club publica el Homestretch; una actualización útil por la tarde justo a tiempo para la última hora de negociación.",
+      "u": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-18T19:31:31+00:00"
+    },
+    {
+      "h": "Amazon signs deal with rival Zipline to boost drone deliveries",
+      "es": "Amazon firma un acuerdo con su rival Zipline para impulsar las entregas con drones",
+      "d": "Zipline realizará entregas de Amazon ultrarrápidas y el mismo día en áreas seleccionadas a partir del próximo año.",
+      "u": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-18T19:25:48+00:00"
+    },
     {
       "h": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
       "es": "Comercio incluye en la lista negra a Megaspeed Indonesia y docenas de entidades más después de la audiencia del Senado de Lutnick",
@@ -99,177 +270,6 @@
       "s": "Investing.com",
       "img": "https://content-media.investing.com/trkd-images/LYNXNPEMBF129_L.jpg",
       "published": "2026-12-18T18:12:46+00:00"
-    },
-    {
-      "h": "US labor board overturns ban on mandatory anti-union meetings in UPS case",
-      "es": "La junta laboral estadounidense anula la prohibición de celebrar reuniones antisindicales obligatorias en el caso de UPS",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/us-labor-board-overturns-ban-on-mandatory-antiunion-meetings-in-ups-case-5095440",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/trkd-images/LYNXNPEMBH1QZ_L.jpg",
-      "published": "2026-12-18T18:07:00+00:00"
-    },
-    {
-      "h": "Nike to freeze hiring, cut back on travel, Bloomberg News reports",
-      "es": "Nike congelará la contratación y reducirá los viajes, informa Bloomberg News",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/nike-plans-to-freeze-hiring-cut-back-on-travel-bloomberg-news-reports-5095425",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/trkd-images/LYNXNPEMBH1PK_L.jpg",
-      "published": "2026-12-18T18:06:22+00:00"
-    },
-    {
-      "h": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "es": "Me jubilé a los 45 años con 5 millones de dólares y sin deudas. ¿Por qué sólo puedo justificar el despilfarro en viajes en clase ejecutiva?",
-      "d": "\"No puedo entender el gasto\".",
-      "u": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-38260927",
-      "published": "2026-12-18T18:00:00+00:00"
-    },
-    {
-      "h": "Why the classic 60/40 portfolio is still doing its job, even when the market gets messy",
-      "es": "Por qué la cartera clásica 60/40 sigue funcionando, incluso cuando el mercado se complica",
-      "d": "Los bonos han brillado desde que el mercado de valores cayó desde su máximo de principios de octubre.",
-      "u": "https://www.marketwatch.com/story/why-the-classic-60-40-portfolio-is-still-doing-its-job-even-when-the-market-gets-messy-56fd1517?mod=mw_rss_topstories",
-      "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-60527014",
-      "published": "2026-12-18T17:51:00+00:00"
-    },
-    {
-      "h": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
-      "es": "Los críticos criticaron 'Avengers: Doomsday'. La verdadera prueba llega después del fin de semana de estreno",
-      "d": "\"Avengers: Doomsday\" de Disney y Marvel ha sido criticada, pero eso no afectará un fin de semana de estreno récord, dicen analistas de taquilla.",
-      "u": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-18T17:50:23+00:00"
-    },
-    {
-      "h": "Luigi Mangione deserves life in prison, Brian Thompson’s wife tells court",
-      "es": "Luigi Mangione merece cadena perpetua, dice la esposa de Brian Thompson al tribunal",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case-5094741",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/trkd-images/LYNXNPEMBH119_L.jpg",
-      "published": "2026-12-18T17:48:46+00:00"
-    },
-    {
-      "h": "Here’s the setup for tech stocks to rally through the end of the year",
-      "es": "Aquí está la configuración para que las acciones tecnológicas repunten hasta fin de año",
-      "d": "También en lecturas de fin de semana: reglas de IRA, caída de bitcoin y oro, y consejos del Moneyist.",
-      "u": "https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories",
-      "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-12789021",
-      "published": "2026-12-18T17:44:00+00:00"
-    },
-    {
-      "h": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-      "es": "La demanda busca deshacer el cambio de nombre de Trump del lago Ontario a 'Lago América'",
-      "d": "La orden de cambiar el nombre del lago Ontario se produjo en medio de un recrudecimiento de las tensiones con Canadá, con el que Trump ha librado una guerra comercial durante su segundo mandato.",
-      "u": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-18T17:37:18+00:00"
-    },
-    {
-      "h": "European stocks rise amid U.S. approval of Novo obesity shot, ECB decision",
-      "es": "Las bolsas europeas suben tras la aprobación en EE.UU. de la vacuna Novo contra la obesidad y la decisión del BCE",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/european-stocks-stable-amid-us-approval-of-novo-obesity-shot-ecb-decision-5094588",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/moved_LYNXMPEM6L1PR_1200_L.jpg",
-      "published": "2026-12-18T17:26:27+00:00"
-    },
-    {
-      "h": "Fiera Capital surges 30% as founder gives up control, ends dual-class shares",
-      "es": "Fiera Capital sube un 30% cuando el fundador cede el control y pone fin a las acciones de clase dual",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/fiera-capital-surges-30-as-founder-gives-up-control-ends-dualclass-shares-5095428",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/moved_LYNXNPEMBE13S_L.jpg",
-      "published": "2026-12-18T17:22:14+00:00"
-    },
-    {
-      "h": "FTSE 100 today: Stocks climb as retail sales beat, European markets rise",
-      "es": "FTSE 100 hoy: Las acciones suben a medida que superan las ventas minoristas, los mercados europeos suben",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-open-higher-as-boe-holds-rates-retail-sales-beat-5094453",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/LYNXNPEB790CI_M.jpg",
-      "published": "2026-12-18T17:19:20+00:00"
-    },
-    {
-      "h": "Nike to freeze hiring and cut travel as sales decline persists, Bloomberg reports",
-      "es": "Nike congelará la contratación y reducirá los viajes mientras persista la caída de las ventas, informa Bloomberg",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/nike-to-freeze-hiring-and-cut-travel-as-sales-decline-persists-bloomberg-reports-5095423",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/LYNXMPEB4S15M_M.jpg",
-      "published": "2026-12-18T17:16:19+00:00"
-    },
-    {
-      "h": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-      "es": "“Mi esposa piensa que sería una tontería darle dinero”: Mi hermano necesita 2.000 dólares para comprar regalos de Navidad a sus hijos. ¿Digo que sí?",
-      "d": "\"Me ha prometido devolverme el dinero completo a finales de marzo\".",
-      "u": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-      "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-73075737",
-      "published": "2026-12-18T17:15:00+00:00"
-    },
-    {
-      "h": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-      "es": "La Reserva Federal está reconsiderando cómo señala las tasas de interés. ¿Qué podría reemplazar el “diagrama de puntos”?",
-      "d": "El famoso \"diagrama de puntos\" del banco central enfrenta un futuro incierto.",
-      "u": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-18T17:11:02+00:00"
-    },
-    {
-      "h": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-      "es": "Micron ofrece garantías de fin de año sobre el desarrollo de la IA. Pero el escepticismo persiste",
-      "d": "Micron predijo que los ingresos año tras año casi se triplicarán en el trimestre actual y sugirió que no hay ninguna desaceleración a la vista.",
-      "u": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-18T17:02:45+00:00"
-    },
-    {
-      "h": "We're buying again in a market still oversold even after Thursday's incredible rally",
-      "es": "Estamos comprando de nuevo en un mercado que aún está sobrevendido incluso después del increíble repunte del jueves.",
-      "d": "Empezamos a poner dinero a trabajar cuando el mercado entró en sobreventa el martes.",
-      "u": "https://www.cnbc.com/investingclub/2026/12/18/were-buying-again-in-a-market-still-oversold-after-thursdays-big-rally.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-18T16:59:15+00:00"
-    },
-    {
-      "h": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-      "es": "El petróleo Brent se mantiene cerca de los 90 dólares mientras los ataques a petroleros iraníes se extienden más allá del Estrecho de Ormuz",
-      "d": "Los precios del petróleo estuvieron mixtos el viernes, pero se mantuvieron en camino de ganancias semanales de más del 5%, ya que un aumento en los ataques a petroleros renovó las preocupaciones sobre las interrupciones en el suministro.",
-      "u": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-18T16:57:46+00:00"
-    },
-    {
-      "h": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "es": "“Esto me mantiene despierto por la noche”: ¿Podrían agentes de inteligencia artificial deshonestos vaciar mi cuenta bancaria y los ahorros de toda mi vida?",
-      "d": "\"Me refiero a que los bancos y otras instituciones sufran ataques cibernéticos, no a que yo sea estafado personalmente\".",
-      "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-45418197",
-      "published": "2026-12-18T16:56:00+00:00"
-    },
-    {
-      "h": "Google launches Gemini Helium AI model that can cut coding costs",
-      "es": "Google lanza el modelo Gemini Helium AI que puede reducir los costos de codificación",
-      "d": "Gemini Helium de Google puede reducir el costo de algunas tareas de codificación hasta en un 30%, afirmó la compañía.",
-      "u": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-18T16:35:38+00:00"
     }
   ],
   "sources": [
