@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-19T01:39:47.469553+00:00",
+  "updated": "2026-12-19T06:59:09.619558+00:00",
   "news": [
+    {
+      "h": "What's your total Christmas present spend?",
+      "es": "¿Cuál es su gasto total en regalos de Navidad?",
+      "d": "Muchos de nosotros estamos ocupados comprando regalos de Navidad, pero ¿sabes cuánto gastan otras personas?",
+      "u": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss",
+      "s": "BBC Business",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b84c/live/1564c240-fa18-11f1-b462-6bbda1ac84cb.jpg",
+      "published": "2026-12-19T06:39:30+00:00"
+    },
+    {
+      "h": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+      "es": "Los países están compitiendo para construir pequeños reactores nucleares. No están de acuerdo sobre quién debe pagar",
+      "d": "La energía nuclear vuelve a estar de moda y los gobiernos están recurriendo a pequeños reactores modulares más baratos y rápidos.",
+      "u": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-19T06:00:01+00:00"
+    },
+    {
+      "h": "Anthropic expands Claude safeguards on AI research",
+      "es": "Anthropic amplía las salvaguardias de Claude en la investigación de IA",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/trkd-images/LYNXNPEMBI024_L.jpg",
+      "published": "2026-12-19T05:24:20+00:00"
+    },
+    {
+      "h": "Rising Cybersecurity spending: How much does Indian IT benefit?",
+      "es": "Aumento del gasto en ciberseguridad: ¿en qué se beneficia la TI india?",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/rising-cybersecurity-spending-how-much-does-indian-it-benefit-5096091",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/moved_LYNXMPEMB80TO_L.jpg",
+      "published": "2026-12-19T02:24:59+00:00"
+    },
     {
       "h": "Once shunned, Chinese brands become prized tenants at Shanghai’s luxury malls",
       "es": "Una vez rechazadas, las marcas chinas se convierten en inquilinos preciados de los centros comerciales de lujo de Shanghai",
@@ -234,42 +270,6 @@
       "s": "CNBC",
       "img": "",
       "published": "2026-12-18T21:47:27+00:00"
-    },
-    {
-      "h": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
-      "es": "Cómo las acciones de Nvidia pasaron de ser la operación de IA más candente del mercado a ser una de las más rezagadas",
-      "d": "El desempeño de las acciones de Nvidia ocupa el penúltimo lugar en un importante índice de chips del año.",
-      "u": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
-      "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-54768770",
-      "published": "2026-12-18T21:47:00+00:00"
-    },
-    {
-      "h": "U.S. cannabis stocks plunge 20% after judge rejects non-medical rescheduling",
-      "es": "Las existencias de cannabis en EE. UU. caen un 20% después de que un juez rechazara una reprogramación no médica",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/us-cannabis-stocks-plunge-20-after-judge-rejects-nonmedical-rescheduling-5095703",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/Cannabis_800x533_L_1596453183.jpg",
-      "published": "2026-12-18T21:41:17+00:00"
-    },
-    {
-      "h": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
-      "es": "Las existencias de marihuana caen después de que un juez recomienda no reprogramar la marihuana recreativa",
-      "d": "Un ETF de cannabis terminó con una caída del 25% el viernes tras la recomendación del juez de la DEA.",
-      "u": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
-      "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-45894442",
-      "published": "2026-12-18T21:37:00+00:00"
-    },
-    {
-      "h": "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 1.23%",
-      "es": "Las bolsas de Estados Unidos cierran al alza; El Promedio Industrial Dow Jones sube un 1,23%",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-123-5095679",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/LYNXMPEM4S11N_1200_L.jpg",
-      "published": "2026-12-18T21:30:59+00:00"
     }
   ],
   "sources": [
