@@ -1,97 +1,97 @@
 {
   "provider": "CoinGecko",
   "currency": "USD",
-  "updated": "2026-12-19T06:59:35.467314+00:00",
+  "updated": "2026-12-19T13:06:19.009855+00:00",
   "coins": [
     {
       "name": "Bitcoin",
       "symbol": "BTC",
-      "price": 47021.0,
-      "change24h": 5.01558,
-      "high24h": 47179.0,
-      "low24h": 43849.0,
-      "volume24h": 29225150263.0
+      "price": 47218.0,
+      "change24h": 6.69864,
+      "high24h": 47397.0,
+      "low24h": 43978.0,
+      "volume24h": 28166137264.0
     },
     {
       "name": "Ethereum",
       "symbol": "ETH",
-      "price": 1565.22,
-      "change24h": 9.69044,
-      "high24h": 1571.56,
-      "low24h": 1420.4,
-      "volume24h": 12469936888.0
+      "price": 1562.11,
+      "change24h": 9.11045,
+      "high24h": 1586.39,
+      "low24h": 1424.1,
+      "volume24h": 12338085207.0
     },
     {
       "name": "BNB",
       "symbol": "BNB",
-      "price": 454.03,
-      "change24h": 5.39023,
-      "high24h": 454.0,
-      "low24h": 428.21,
-      "volume24h": 480215301.0
+      "price": 455.09,
+      "change24h": 5.16826,
+      "high24h": 457.05,
+      "low24h": 428.82,
+      "volume24h": 481650742.0
     },
     {
       "name": "Solana",
       "symbol": "SOL",
-      "price": 60.11,
-      "change24h": 7.97644,
-      "high24h": 60.29,
-      "low24h": 54.67,
-      "volume24h": 3488798126.0
+      "price": 60.27,
+      "change24h": 9.39671,
+      "high24h": 60.56,
+      "low24h": 54.74,
+      "volume24h": 3567301290.0
     },
     {
       "name": "XRP",
       "symbol": "XRP",
-      "price": 0.793357,
-      "change24h": 4.09951,
-      "high24h": 0.794591,
+      "price": 0.796937,
+      "change24h": 5.47608,
+      "high24h": 0.801879,
       "low24h": 0.747659,
-      "volume24h": 1664241918.0
+      "volume24h": 1688340395.0
     },
     {
       "name": "Cardano",
       "symbol": "ADA",
-      "price": 0.135474,
-      "change24h": 6.46875,
-      "high24h": 0.135638,
+      "price": 0.134516,
+      "change24h": 7.00485,
+      "high24h": 0.135995,
       "low24h": 0.125018,
-      "volume24h": 225627785.0
+      "volume24h": 247701671.0
     },
     {
       "name": "Dogecoin",
       "symbol": "DOGE",
-      "price": 0.050004,
-      "change24h": 9.13999,
-      "high24h": 0.04990688,
-      "low24h": 0.04530827,
-      "volume24h": 457208755.0
+      "price": 0.050055,
+      "change24h": 9.41136,
+      "high24h": 0.050558,
+      "low24h": 0.04532534,
+      "volume24h": 438796085.0
     },
     {
       "name": "Chainlink",
       "symbol": "LINK",
-      "price": 7.97,
-      "change24h": 4.96089,
+      "price": 7.99,
+      "change24h": 6.05339,
       "high24h": 8.08,
-      "low24h": 7.48,
-      "volume24h": 205773379.0
+      "low24h": 7.5,
+      "volume24h": 198117681.0
     },
     {
       "name": "Avalanche",
       "symbol": "AVAX",
       "price": 6.15,
-      "change24h": 4.2848,
-      "high24h": 6.18,
+      "change24h": 5.05445,
+      "high24h": 6.21,
       "low24h": 5.82,
-      "volume24h": 141580941.0
+      "volume24h": 132012991.0
     },
     {
       "name": "TRON",
       "symbol": "TRX",
-      "price": 0.282371,
-      "change24h": 0.87135,
-      "high24h": 0.282268,
-      "low24h": 0.27988,
-      "volume24h": 224306906.0
+      "price": 0.283314,
+      "change24h": 0.86526,
+      "high24h": 0.283415,
+      "low24h": 0.280342,
+      "volume24h": 216405750.0
     }
   ]
 }
