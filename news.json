@@ -1,275 +1,275 @@
 {
-  "updated": "2026-12-20T22:10:13.801161+00:00",
+  "updated": "2026-12-22T11:36:58.094104+00:00",
   "news": [
     {
-      "h": "SpaceX postpones Starship test flight over launchpad glitch",
-      "es": "SpaceX pospone el vuelo de prueba de Starship por falla en la plataforma de lanzamiento",
+      "h": "Why is FMC stock sliding today?",
+      "es": "¿Por qué las acciones de FMC están cayendo hoy?",
       "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/spacex-postpones-starship-test-flight-over-launchpad-issue-5097251",
+      "u": "https://www.investing.com/news/stock-market-news/why-is-fmc-stock-sliding-today-93CH-5099965",
       "s": "Investing.com",
-      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMBJ0FA_L.jpg",
-      "published": "2026-12-20T21:42:19+00:00"
+      "img": "https://content-media.investing.com/news/LYNXNPEBAG0BO_M.jpg",
+      "published": "2026-12-22T11:24:35+00:00"
     },
     {
-      "h": "SpaceX aborts test flight of Starship, largest rocket ever flown",
-      "es": "SpaceX aborta el vuelo de prueba de Starship, el cohete más grande jamás volado",
-      "d": "SpaceX abortó el intento de lanzamiento después de encontrar una fuga en el sistema propulsor del lado terrestre del cohete, dijo un representante de la compañía.",
-      "u": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+      "h": "Analysis-Chastened by the US midterms, data center industry tries to win over wary Americans",
+      "es": "Análisis: Castigada por las elecciones intermedias de EE. UU., la industria de los centros de datos intenta ganarse a los cautelosos estadounidenses",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/analysischastened-by-the-us-midterms-data-center-industry-tries-to-win-over-wary-americans-5099958",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMBL0UN_L.jpg",
+      "published": "2026-12-22T11:18:52+00:00"
+    },
+    {
+      "h": "Explainer-How a new US bill aims to limit chip access for China’s AI giants",
+      "es": "Explicador: cómo un nuevo proyecto de ley estadounidense pretende limitar el acceso a chips para los gigantes de la IA de China",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/explainerhow-a-new-us-bill-aims-to-limit-chip-access-for-chinas-ai-giants-5097739",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMBK0QE_L.jpg",
+      "published": "2026-12-22T11:12:52+00:00"
+    },
+    {
+      "h": "Factbox-AI giants seek to shape US rules ahead of Democratic takeover of Congress",
+      "es": "Cuadro informativo: los gigantes de la IA buscan dar forma a las reglas de EE. UU. antes de la toma demócrata del Congreso",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/factboxai-giants-seek-to-shape-us-rules-ahead-of-democratic-takeover-of-congress-5099917",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMBL0U3_L.jpg",
+      "published": "2026-12-22T11:12:37+00:00"
+    },
+    {
+      "h": "Chip stocks fall after House passes bill tightening AI export controls",
+      "es": "Las existencias de chips caen después de que la Cámara aprueba un proyecto de ley que endurece los controles de exportación de IA",
+      "d": "ASML advirtió que la legislación estadounidense podría limitar su capacidad para dar servicio a herramientas de fabricación de chips en China, empeorar la escasez de chips y estimular alternativas chinas.",
+      "u": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
       "s": "CNBC",
       "img": "",
-      "published": "2026-12-20T21:30:01+00:00"
+      "published": "2026-12-22T11:09:38+00:00"
     },
     {
-      "h": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
-      "es": "Las bolsas de Rusia cierran a la baja; Índice MOEX Rusia sin cambios",
+      "h": "FMC stock drops as company suspends quarterly dividend",
+      "es": "Las acciones de FMC caen mientras la compañía suspende el dividendo trimestral",
       "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5097254",
+      "u": "https://www.investing.com/news/stock-market-news/fmc-stock-drops-as-company-suspends-quarterly-dividend-93CH-5099928",
       "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/LYNXNPEC1112Z_M.jpg",
-      "published": "2026-12-20T21:20:03+00:00"
+      "img": "https://content-media.investing.com/news/LYNXNPEC180BO_M.jpg",
+      "published": "2026-12-22T11:07:16+00:00"
     },
     {
-      "h": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-      "es": "El Senado aprueba proyectos de ley de control de exportaciones de chips de IA en medio del escándalo de Nvidia y los envía a la Cámara",
-      "d": "El proyecto de ley incluye textos de la muy seguida Ley de Vigilancia de la IA, la Ley de Seguridad de Chips y la Ley MATCH.",
-      "u": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-20T20:06:14+00:00"
-    },
-    {
-      "h": "US Senate passes export-control legislation amid Nvidia concerns",
-      "es": "El Senado de EE. UU. aprueba una legislación de control de exportaciones en medio de preocupaciones sobre Nvidia",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMBJ0EF_L.jpg",
-      "published": "2026-12-20T20:00:26+00:00"
-    },
-    {
-      "h": "Anthropic to block Claude from being used to pretrain new AI models",
-      "es": "Antrópico para impedir que Claude se utilice para entrenar previamente nuevos modelos de IA",
-      "d": "Anthropic también ha estado estrechamente asociado con el movimiento de seguridad de la IA desde su fundación.",
-      "u": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-20T19:30:58+00:00"
-    },
-    {
-      "h": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
-      "es": "Alphabet paga 362 millones de dólares en impuestos de la UE fuera de Irlanda a pesar de 100 mil millones de dólares en ventas europeas",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales-5097104",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMBJ08H_L.jpg",
-      "published": "2026-12-20T19:06:20+00:00"
-    },
-    {
-      "h": "Nvidia to help develop research centre with Israel’s Sheba medical center",
-      "es": "Nvidia ayudará a desarrollar un centro de investigación con el centro médico Sheba de Israel",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center-5097202",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMBJ0D5_L.jpg",
-      "published": "2026-12-20T18:36:25+00:00"
-    },
-    {
-      "h": "3 big things we're watching in the holiday-shortened trading week ahead",
-      "es": "Tres cosas importantes que estamos observando en la próxima semana de negociación acortada por las festividades",
-      "d": "El indicador de inflación preferido por la Reserva Federal está por publicarse. Además, recibiremos actualizaciones sobre los mercados inmobiliario y laboral.",
-      "u": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-20T18:18:35+00:00"
-    },
-    {
-      "h": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
-      "es": "'Dunesday' batió récords de taquilla nacional pero no estuvo a la altura de las elevadas expectativas de los analistas",
-      "d": "\"Avengers: Doomsday\" de Disney y Marvel y Warner Bros. \"Dune: Part Three\" impulsó la taquilla del fin de semana a un récord estimado de 460,2 millones de dólares.",
-      "u": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-20T18:18:29+00:00"
-    },
-    {
-      "h": "Lula confirms Audo Faleiro as Brazil’s next foreign minister",
-      "es": "Lula confirma a Audo Faleiro como próximo ministro de Asuntos Exteriores de Brasil",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/lula-confirms-audo-faleiro-as-brazils-next-foreign-minister-5097182",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMBJ0BH_L.jpg",
-      "published": "2026-12-20T16:54:20+00:00"
-    },
-    {
-      "h": "I retired at 40 and felt like I lost my identity—the cure was returning to what I loved at 16",
-      "es": "Me jubilé a los 40 y sentí que había perdido mi identidad: la cura era volver a lo que amaba a los 16",
-      "d": "Cuando Bernadette Joy se jubiló a los 40 años, no sabía quién era sin su trabajo. Ella dice que volver a sus pasiones de adolescente la ayudó a encontrar un sentido de propósito.",
-      "u": "https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-20T16:30:02+00:00"
-    },
-    {
-      "h": "US Senate rejects Trump’s FTC pick as departing Republicans join Democrats",
-      "es": "El Senado de Estados Unidos rechaza la elección de Trump para la FTC mientras los republicanos salientes se unen a los demócratas",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/us-senate-defeats-mufarrige-to-serve-on-federal-trade-commission-5096893",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMBJ048_L.jpg",
-      "published": "2026-12-20T16:06:20+00:00"
-    },
-    {
-      "h": "Investing.com’s stocks to watch in the week ahead: December 21–25, 2026",
-      "es": "Acciones de Investing.com a tener en cuenta la próxima semana: del 21 al 25 de diciembre de 2026",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-2125-2026-5097170",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/InvestingcomLogo_800x533_L_1651832340.jpg",
-      "published": "2026-12-20T15:48:08+00:00"
-    },
-    {
-      "h": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
-      "es": "Cómo Micron se transformó en una de las mayores fuentes de ingresos de Estados Unidos: en tres gráficos",
-      "d": "Dentro del S&P 500, sólo Nvidia generará más ganancias operativas que Micron el próximo año.",
-      "u": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+      "h": "Why history suggests the S&P 500 can reach 8,500 by May, according to Tom Lee",
+      "es": "Por qué la historia sugiere que el S&P 500 puede alcanzar los 8.500 puntos en mayo, según Tom Lee",
+      "d": "Es posible que se alcance un máximo histórico en 2027, pero he aquí por qué los inversores no deberían intentar cronometrar el mercado",
+      "u": "https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12?mod=mw_rss_topstories",
       "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-37186273",
-      "published": "2026-12-20T15:01:00+00:00"
+      "img": "https://images.mktw.net/im-98140085",
+      "published": "2026-12-22T11:02:00+00:00"
     },
     {
-      "h": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
-      "es": "¿Podrán las acciones lograr el tipo de milagro navideño que no hemos visto en 18 años?",
-      "d": "Lo único que quieren los inversores para Navidad es alcanzar el punto de equilibrio en diciembre.",
-      "u": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
+      "h": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire.",
+      "es": "Las acciones de Nvidia y ASML caen después de que el Congreso apruebe la Ley Match. Por qué Beijing puede detener el fuego.",
+      "d": "Las existencias de semiconductores están cayendo el martes en las operaciones previas a la comercialización a raíz de que la Cámara siguió al Senado al aprobar leyes de restricción de exportaciones, aunque los analistas dicen que China podría esperar antes de tomar represalias.",
+      "u": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
       "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-07525768",
-      "published": "2026-12-20T14:59:00+00:00"
+      "img": "https://images.mktw.net/im-728692",
+      "published": "2026-12-22T10:57:00+00:00"
     },
     {
-      "h": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it",
-      "es": "El 31 de diciembre es la fecha límite para inscribirse en un mayor descuento por pago automático de préstamos federales para estudiantes. He aquí cómo conseguirlo",
-      "d": "Los prestatarios de préstamos federales para estudiantes tienen hasta el 31 de diciembre para inscribirse en el pago automático y beneficiarse de un descuento temporal de 1 punto porcentual en su tasa de interés.",
-      "u": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-20T14:30:01+00:00"
-    },
-    {
-      "h": "Is Wall Street too bullish for 2027?",
-      "es": "¿Es Wall Street demasiado optimista para 2027?",
+      "h": "Exclusive-Italy widens VAT crackdown to Spotify, TikTok and Google",
+      "es": "Exclusiva-Italia amplía la represión del IVA a Spotify, TikTok y Google",
       "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/is-wall-street-too-bullish-for-2027-5097093",
+      "u": "https://www.investing.com/news/stock-market-news/exclusiveitaly-widens-vat-crackdown-to-spotify-tiktok-and-google-5099841",
       "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/LYNXMPEM5L0YH_1200_L.jpg",
-      "published": "2026-12-20T14:01:42+00:00"
+      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMBL0PP_L.jpg",
+      "published": "2026-12-22T10:54:36+00:00"
     },
     {
-      "h": "Nearly half of U.S. workers couldn’t cover 3 months of bills if they lost their job—but you may have to save less than you think, says expert",
-      "es": "Casi la mitad de los trabajadores estadounidenses no podrían cubrir tres meses de facturas si perdieran su empleo, pero es posible que tengas que ahorrar menos de lo que crees, dice un experto",
-      "d": "Gastos de tres a seis meses parece mucho, pero puede que no sea tanto como cree. Concéntrate en lo que realmente necesitas.",
-      "u": "https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-20T14:00:01+00:00"
-    },
-    {
-      "h": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
-      "es": "Los hutíes respaldados por Irán atacan una compañía de gas de Jeddah, dice la coalición liderada por Arabia Saudita",
-      "d": "La coalición dijo que el dron atacó a la compañía de gas licuado de petróleo Khazeen en la ciudad portuaria de Jeddah, en el oeste de Arabia Saudita.",
-      "u": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-20T13:26:34+00:00"
-    },
-    {
-      "h": "Airlines bet on the rich like never before to fuel profits for years to come",
-      "es": "Las aerolíneas apuestan por los ricos como nunca antes para impulsar las ganancias en los próximos años",
-      "d": "Aerolíneas como United y Delta dicen que los viajes premium son la clave para obtener ganancias estables en el futuro.",
-      "u": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-20T13:08:38+00:00"
-    },
-    {
-      "h": "I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect",
-      "es": "Soy un psicólogo que estudia parejas: las personas en las relaciones más felices hacen 4 cosas durante las vacaciones: las que la mayoría descuida",
-      "d": "\"Las parejas que se mantienen firmes y protegen su tiempo de inactividad son las que siguen disfrutando de la compañía del otro cuando llega el nuevo año\", dice el psicólogo Mark Travers.",
-      "u": "https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-20T13:04:02+00:00"
-    },
-    {
-      "h": "Running shoes are booming. Wall Street isn't sold",
-      "es": "Las zapatillas para correr están en auge. Wall Street no está vendido",
-      "d": "El running ha sido un punto brillante en la industria del calzado, pero las acciones de algunas empresas que vieron un crecimiento en la categoría se han quedado rezagadas este año.",
-      "u": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-20T13:00:01+00:00"
-    },
-    {
-      "h": "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
-      "es": "Tenga cuidado con los juguetes de inteligencia artificial en esta temporada navideña: podrían dificultar la crianza de niños exitosos, dicen expertos en desarrollo infantil",
-      "d": "Mientras los juguetes de IA enfrentan prohibiciones por cuestiones de privacidad y seguridad, los expertos en desarrollo infantil levantan otra señal de alerta: cómo los productos podrían reemplazar la interacción humana.",
-      "u": "https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-20T13:00:01+00:00"
-    },
-    {
-      "h": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
-      "es": "Las acciones acaban de salir del territorio de corrección: ¿por qué en realidad son malas noticias para los alcistas?",
-      "d": "Los analistas contrarios siguen creyendo que la tendencia del mercado es bajista.",
-      "u": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
-      "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-76242235",
-      "published": "2026-12-20T13:00:00+00:00"
-    },
-    {
-      "h": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
-      "es": "La inversión en dividendos superó al S&P 500 este año. Aquí está su lista de compras de ingresos para 2027",
-      "d": "Las acciones que pagan dividendos pueden ofrecer rendimientos sólidos e ingresos de cartera sólidos para amortiguar los golpes del mercado.",
-      "u": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-20T12:45:45+00:00"
-    },
-    {
-      "h": "Saudi Arabia stocks higher at close of trade; Tadawul All Share up 1.29%",
-      "es": "Las bolsas de Arabia Saudí cierran al alza; Tadawul All Share sube un 1,29%",
+      "h": "Citi’s Chew says bearish exposure remains elevated despite short covering",
+      "es": "Chew de Citi dice que la exposición bajista sigue siendo elevada a pesar de la cobertura corta",
       "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-129-5097034",
+      "u": "https://www.investing.com/news/stock-market-news/citis-chew-says-bearish-exposure-remains-elevated-despite-short-covering-5099871",
       "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/LYNXNPED9015J_M.jpg",
-      "published": "2026-12-20T12:45:04+00:00"
+      "img": "https://content-media.investing.com/news/moved_LYNXNPEM9T1B5_L.jpg",
+      "published": "2026-12-22T10:53:32+00:00"
     },
     {
-      "h": "New Berkshire buys push its Delta stake above 10%",
-      "es": "Nuevas compras de Berkshire elevan su participación en Delta por encima del 10%",
-      "d": "Berkshire Hathaway reveló el viernes por la noche que ha añadido más de 5 millones de acciones a su participación en Delta Air Lines desde el final del tercer trimestre el 30 de septiembre.",
-      "u": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-20T12:30:21+00:00"
+      "h": "Citi flags UK retail headwinds for 2027, favours select stocks",
+      "es": "Citi señala los vientos en contra del comercio minorista en el Reino Unido para 2027 y favorece acciones selectas",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/citi-flags-uk-retail-headwinds-for-2027-favours-select-stocks-5099870",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/LYNXNPEC0Q0MJ_M.jpg",
+      "published": "2026-12-22T10:50:26+00:00"
     },
     {
-      "h": "Iran bans sale of GTA 6 over violence and nudity",
-      "es": "Irán prohíbe la venta de GTA 6 por violencia y desnudez",
-      "d": "El regulador del juego del país dice que también presenta \"relaciones no convencionales\" inadecuadas para los niños.",
-      "u": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "h": "Exclusive-WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
+      "es": "Exclusivo: WhatsApp se ve afectado por el escrutinio antimonopolio de India por su bloqueo de agentes de inteligencia artificial rivales",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/exclusivewhatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents-5099690",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMBL0K3_L.jpg",
+      "published": "2026-12-22T10:36:40+00:00"
+    },
+    {
+      "h": "US House approves broad chips export-control legislation, sends bill to Trump",
+      "es": "La Cámara de Representantes de Estados Unidos aprueba una amplia legislación de control de exportaciones de chips y envía un proyecto de ley a Trump",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/us-house-to-vote-on-sweeping-chips-exportcontrol-legislation-5098584",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMBK1B3_L.jpg",
+      "published": "2026-12-22T10:36:26+00:00"
+    },
+    {
+      "h": "UK government borrows less than expected in November",
+      "es": "El gobierno del Reino Unido se endeuda menos de lo esperado en noviembre",
+      "d": "Los datos oficiales muestran que el gobierno tomó prestados £8.700 millones el mes pasado, mientras que el crecimiento económico se ha revisado a la baja.",
+      "u": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
       "s": "BBC Business",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg",
-      "published": "2026-12-20T09:37:08+00:00"
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3d5/live/ffde8720-fdce-11f1-9d23-63936650c656.png",
+      "published": "2026-12-22T10:32:49+00:00"
     },
     {
-      "h": "BBQ was used to heat home, fire service says",
-      "es": "La barbacoa se utilizaba para calentar la casa, según los bomberos",
-      "d": "Los incendios relacionados con calentadores portátiles también están aumentando, según un oficial de Hull.",
-      "u": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss",
+      "h": "Goldman’s economics team got more right than wrong — except the part that mattered most to your wallet",
+      "es": "El equipo económico de Goldman acertó más que mal, excepto en la parte que más le importaba a su billetera",
+      "d": "En un año de sorpresas, los economistas de Goldman Sachs acertaron más que mal al predecir cómo evolucionaría la economía, con un error notable.",
+      "u": "https://www.marketwatch.com/story/goldmans-economics-team-got-more-right-than-wrong-except-the-part-that-mattered-most-to-your-wallet-026dc1c2?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-46257068",
+      "published": "2026-12-22T10:18:00+00:00"
+    },
+    {
+      "h": "My friend of 35 years is obsessed with other people’s mortgages and house values. Is it time to end the friendship?",
+      "es": "Mi amigo de 35 años está obsesionado con las hipotecas y el valor de las casas de otras personas. ¿Es hora de terminar la amistad?",
+      "d": "\"Ambos estamos casados ​​y a lo largo de décadas hemos criado hijos\".",
+      "u": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-00924947",
+      "published": "2026-12-22T10:15:00+00:00"
+    },
+    {
+      "h": "Why Citi says stocks have room to breathe right now, yet are missing a crucial spark",
+      "es": "Por qué Citi dice que las acciones tienen espacio para respirar en este momento, pero les falta una chispa crucial",
+      "d": "Las revisiones de las ganancias se han desacelerado notablemente en el último trimestre de 2026, eliminando parte del impulso detrás de las acciones. Las buenas cifras del cuarto trimestre que se publicarán en enero podrían impulsar nuevas ganancias.",
+      "u": "https://www.marketwatch.com/story/why-citi-says-stocks-have-room-to-breathe-right-now-yet-are-missing-a-crucial-spark-9c095461?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-91623029",
+      "published": "2026-12-22T10:13:00+00:00"
+    },
+    {
+      "h": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+      "es": "HMRC niega 'encubrir' el hack que robó los datos de 8,5 millones de personas",
+      "d": "El diputado reformista del Reino Unido, Robert Jenrick, ha exigido que HMRC explique públicamente \"por qué decidieron ocultarlo al público\".",
+      "u": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
       "s": "BBC Business",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b243/live/18ad6840-fb02-11f1-a65e-c357c97eeb8b.jpg",
-      "published": "2026-12-20T07:40:58+00:00"
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b3c/live/a3590c60-fdeb-11f1-857b-116d6e26972c.jpg",
+      "published": "2026-12-22T10:12:07+00:00"
+    },
+    {
+      "h": "The $537 million personal real-estate portfolio of Mark Zuckerberg and Priscilla Chan",
+      "es": "La cartera inmobiliaria personal de 537 millones de dólares de Mark Zuckerberg y Priscilla Chan",
+      "d": "Mark Zuckerberg y su esposa, Priscilla Chan, se han convertido oficialmente en una familia de seis personas, y a su hijo recién nacido no le faltarán lugares extraordinarios para llamar hogar.",
+      "u": "https://www.marketwatch.com/story/the-537-million-personal-real-estate-portfolio-of-mark-zuckerberg-and-priscilla-chan-490bd6ee?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-10944667",
+      "published": "2026-12-22T10:05:00+00:00"
+    },
+    {
+      "h": "‘Million Dollar Listing’ star Josh Flagg’s real estate empire grows with a $17.2 million NYC purchase",
+      "es": "El imperio inmobiliario de la estrella de 'Million Dollar Listing', Josh Flagg, crece con una compra de 17,2 millones de dólares en Nueva York",
+      "d": "Josh Flagg ha ampliado su impresionante cartera de bienes raíces con la compra de tres edificios por valor de 17,2 millones de dólares en el prestigioso Upper East Side de la ciudad de Nueva York.",
+      "u": "https://www.marketwatch.com/story/million-dollar-listing-star-josh-flaggs-real-estate-empire-grows-with-a-17-2-million-nyc-purchase-82f36c33?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-62874165",
+      "published": "2026-12-22T09:58:00+00:00"
+    },
+    {
+      "h": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
+      "es": "Dentro del modelo de “defensa total” de los países nórdicos, como el resto del mundo se da cuenta",
+      "d": "Los ciberataques y los sabotajes empujan a los aliados de la OTAN a estudiar el modelo nórdico de “defensa total”, basado en la cooperación, la resiliencia y la preparación a largo plazo.",
+      "u": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-22T09:23:27+00:00"
+    },
+    {
+      "h": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+      "es": "El rendimiento a 10 años se mantiene por encima del 5% mientras los inversores esperan un indicador clave de inflación",
+      "d": "Los rendimientos de los bonos del Tesoro estadounidense apenas variaron el martes, mientras los inversores aguardaban un indicador clave de inflación en medio de una semana de negociación acortada por las festividades.",
+      "u": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-22T08:42:47+00:00"
+    },
+    {
+      "h": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+      "es": "SAP busca ponerse al día en IA con el acuerdo con Pigment. La fuente sitúa el precio en 3.000 millones de dólares",
+      "d": "Después de gastar decenas de miles de millones de dólares para construir una cartera de nube, SAP ahora está abriendo su billetera en un intento de desempeñar un papel más importante en la IA.",
+      "u": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-22T08:03:00+00:00"
+    },
+    {
+      "h": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+      "es": "'Incluso me subí a su furgoneta': cómo detecté las señales de una estafa antes de entregar el dinero en efectivo",
+      "d": "Em Chikan, oyente de Scam Secrets de BBC Radio 4, cuenta cómo puso en práctica los consejos que escuchó en el podcast.",
+      "u": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
+      "s": "BBC Business",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b4b/live/1accb570-fdd9-11f1-b2ba-512104b4ad08.png",
+      "published": "2026-12-22T07:28:17+00:00"
+    },
+    {
+      "h": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "es": "El Congreso de EE. UU. aprueba restricciones a la exportación de chips de IA tras el escándalo de Nvidia",
+      "d": "China y la Comisión Europea criticaron el proyecto de ley, y el Ministerio de Comercio de Beijing advirtió que tomaría contramedidas si Estados Unidos sigue adelante.",
+      "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "s": "BBC Business",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+      "published": "2026-12-22T06:54:51+00:00"
+    },
+    {
+      "h": "Families to miss out on free Christmas holiday clubs",
+      "es": "Las familias se perderán los clubes navideños gratuitos",
+      "d": "Los niños también tendrán su primera Navidad desde la pandemia de Covid-19 sin vales de comida escolar gratuita durante las vacaciones.",
+      "u": "https://www.bbc.co.uk/news/articles/cr3wg95qg53eo?at_medium=RSS&at_campaign=rss",
+      "s": "BBC Business",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f8c9/live/573a5340-fdee-11f1-aeca-836e7cd560a6.jpg",
+      "published": "2026-12-22T06:16:27+00:00"
+    },
+    {
+      "h": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+      "es": "El precio del riesgo: perspectivas de las aseguradoras para 2027 en medio de huracanes, guerra y El Niño",
+      "d": "Las tasas de seguros comerciales podrían seguir bajo presión en gran parte de Asia en 2027, incluso si persisten los riesgos geopolíticos y de desastre, dijeron los expertos a CNBC.",
+      "u": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-22T05:53:00+00:00"
+    },
+    {
+      "h": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "es": "Mi hermano está arruinado. Mis padres le están vendiendo su casa de 850.000 dólares con descuento. ¿Soy egoísta al oponerme?",
+      "d": "\"Mi padre tiene diabetes, mi madre tiene artritis y ninguno de los dos tiene seguro de atención a largo plazo\".",
+      "u": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-87755380",
+      "published": "2026-12-22T05:35:00+00:00"
+    },
+    {
+      "h": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+      "es": "Trump dice que los demócratas dieron a Irán un \"certificado de esperanza\" después de la votación del proyecto de ley de defensa del Senado",
+      "d": "Al Senado le faltaron cuatro votos para aprobar el proyecto de ley de defensa anual, mientras los demócratas buscaban límites a la autoridad de Trump para lanzar más ataques contra Irán.",
+      "u": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-22T04:04:18+00:00"
+    },
+    {
+      "h": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+      "es": "Cuentas Trump: SpaceX de Elon Musk regala millones de acciones a niños",
+      "d": "Con la donación del director ejecutivo Elon Musk y su compañía de cohetes, se han depositado unos 13.000 millones de dólares en cuentas especiales para niños menores de 18 años.",
+      "u": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+      "s": "BBC Business",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b66/live/6d386180-fddc-11f1-b462-6bbda1ac84cb.jpg",
+      "published": "2026-12-22T03:30:59+00:00"
     }
   ],
   "sources": [
