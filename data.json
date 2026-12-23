@@ -1,12 +1,11 @@
 {
- "updated": "2026-12-22T03:25:29.294917+00:00",
+ "updated": "2026-12-23T02:40:55.748715+00:00",
  "indices": [
   {
    "n": "S&P 500",
-   "p": 7349.16015625,
-   "c": 0.6550871911447986,
+   "p": 7318.06982421875,
+   "c": -0.4230460538379943,
    "h": [
-    7358.22,
     7357.49,
     7354.02,
     7440.43,
@@ -131,15 +130,15 @@
     6974.08,
     7196.6,
     7301.33,
-    7349.16
+    7349.16,
+    7318.07
    ]
   },
   {
    "n": "Nasdaq",
-   "p": 25017.283203125,
-   "c": 0.5187342635984082,
+   "p": 24745.98046875,
+   "c": -1.0844457740809887,
    "h": [
-    25476.64,
     25358.6,
     25297.62,
     25820.14,
@@ -264,15 +263,15 @@
     23448.5,
     24420.18,
     24888.18,
-    25017.28
+    25017.28,
+    24745.98
    ]
   },
   {
    "n": "Dow Jones",
-   "p": 49799.828125,
-   "c": 0.4542630448648888,
+   "p": 49781.23046875,
+   "c": -0.03734482015342877,
    "h": [
-    51848.9,
     51920.62,
     51876.11,
     52182.74,
@@ -397,15 +396,15 @@
     47916.42,
     48973.79,
     49574.63,
-    49799.83
+    49799.83,
+    49781.23
    ]
   },
   {
    "n": "Russell 2000",
-   "p": 2695.65869140625,
-   "c": 0.3158999906238469,
+   "p": 2676.866455078125,
+   "c": -0.6971746304801463,
    "h": [
-    2986.63,
     3007.86,
     3010.08,
     3010.42,
@@ -530,7 +529,8 @@
     2606.77,
     2667.86,
     2687.17,
-    2695.66
+    2695.66,
+    2676.87
    ]
   }
  ],
@@ -2086,8 +2086,8 @@
     "p": 504.94000244140625,
     "c": -1.5404461431184124,
     "px": 504.94000244140625,
-    "tp": 643.1306,
-    "up": 27.36772624280832,
+    "tp": 643.3347,
+    "up": 27.40814688664981,
     "mom": -19.050293115905436,
     "rec": "Compra fuerte",
     "score": 58,
@@ -2366,11 +2366,11 @@
     "p": 92.77999877929688,
     "c": -0.6425342597652817,
     "px": 92.77999877929688,
-    "tp": 101.08,
-    "up": 8.945894944929877,
+    "tp": 101.04,
+    "up": 8.902782204548032,
     "mom": 5.287655228785759,
     "rec": "Compra",
-    "score": 44,
+    "score": 43,
     "h": [
      79.68,
      79.5,
@@ -2506,8 +2506,8 @@
     "p": 391.5400085449219,
     "c": -0.4550830316658039,
     "px": 391.5400085449219,
-    "tp": 406.90814,
-    "up": 3.925047535292925,
+    "tp": 407.37326,
+    "up": 4.0438399932408275,
     "mom": 3.335976471905333,
     "rec": "Compra",
     "score": 33,
@@ -2784,44 +2784,44 @@
  },
  "news": [
   {
-   "h": "Stock market today: Dow, S&P 500, Nasdaq rise for 4th straight day to kick off shortened Christmas week",
-   "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html",
+   "h": "Consumer confidence has biggest monthly drop since April 2020",
+   "u": "https://finance.yahoo.com/video/consumer-confidence-has-biggest-monthly-drop-since-april-2020-214103545.html",
+   "s": "Yahoo Finance Video"
+  },
+  {
+   "h": "Citi is bullish on the S&P 500 for 2027. The damage beneath the surface says be careful.",
+   "u": "https://finance.yahoo.com/markets/article/citi-is-bullish-on-the-sp-500-for-2027-the-damage-beneath-the-surface-says-be-careful-164403214.html",
    "s": "Yahoo Finance"
   },
   {
-   "h": "History Says This Simple Investing Strategy Is the Best Way to Survive a Bear Market or Recession",
-   "u": "https://www.fool.com/investing/2026/12/21/history-says-this-simple-investing-strategy-best-way-survive-bear-market-recession/",
+   "h": "Consumer confidence plunges in largest monthly drop since 2020",
+   "u": "https://finance.yahoo.com/economy/article/consumer-confidence-plunges-in-largest-monthly-drop-since-2020-162217743.html",
+   "s": "Yahoo Finance"
+  },
+  {
+   "h": "Could 2026 be the year for a Santa Claus Rally?",
+   "u": "https://finance.yahoo.com/video/could-2026-be-the-year-for-a-santa-claus-rally-144506824.html",
+   "s": "Yahoo Finance Video"
+  },
+  {
+   "h": "My 10 Top Stocks to Buy in 2027",
+   "u": "https://www.fool.com/investing/2026/12/22/my-10-top-stocks-to-buy-in-2027/",
    "s": "Motley Fool"
   },
   {
-   "h": "Buffett Named Vanguard for His 90/10 Plan. 2 iShares ETFs Do It for $180 a Year on $500,000",
-   "u": "https://247wallst.com/investing/etf/2026/12/21/buffett-named-vanguard-for-his-90-10-plan-2-ishares-etfs-do-it-for-180-a-year-on-500000/",
-   "s": "24/7 Wall St."
-  },
-  {
-   "h": "Here's What I'm Doing to Prepare for the Next Bear Market",
-   "u": "https://www.fool.com/investing/2026/12/21/here-s-what-i-m-doing-to-prepare-for-the-next-bear-market/",
-   "s": "Motley Fool"
-  },
-  {
-   "h": "Why Roblox Stock Crushed the Market on Monday",
-   "u": "https://www.fool.com/investing/2026/12/21/why-roblox-stock-crushed-the-market-on-monday/",
-   "s": "Motley Fool"
-  },
-  {
-   "h": "U.S. stock futures steady after Wall St rises for 4th consecutive session",
-   "u": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-003856886.html",
-   "s": "Investing.com"
-  },
-  {
-   "h": "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally — NVDA, ANT, DKNG, AMZN, UBER In Focus",
-   "u": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-jumps-for-fourth-session-amid-a-resurgence-in-ai-rally-nvda-ant-dkng-amzn-uber-in-focus/cNdWDooRaEV",
+   "h": "Tom Lee Sees S&P 500 Surging 15% To Record Highs By May 2027 — Says Investors Waiting For Another Buy Signal Is A ‘Huge Mistake’",
+   "u": "https://stocktwits.com/news-articles/markets/equity/tom-lee-sp500-surging-record-highs-may-2027-waiting-another-buy-signal-huge-mistake/cNdKEyyRaIS",
    "s": "Stocktwits"
   },
   {
-   "h": "A 44-Year-Old Bought $10,000 of Gold the Day It Became as Easy to Buy as a Stock in 2004. Now 66, She Has About $76,400 and Saw It Rise in 2008 as Stocks Sank",
-   "u": "https://247wallst.com/personal-finance/2026/12/21/a-44-year-old-bought-10000-of-gold-the-day-it-became-as-easy-to-buy-as-a-stock-in-2004-now-66-she-has-about-76400-and-saw-it-rise-in-2008-as-stocks-sank/",
-   "s": "24/7 Wall St."
+   "h": "Does HPE Stock's Wild Ride Change Anything?",
+   "u": "https://www.trefis.com/stock/hpe/articles/637504/does-hpe-stock-s-wild-ride-change-anything/2026-12-22",
+   "s": "Trefis"
+  },
+  {
+   "h": "Can You Justify Buying RBC Bearings Stock Today?",
+   "u": "https://www.trefis.com/stock/rbc/articles/637547/can-you-justify-buying-rbc-bearings-stock-today/2026-12-22",
+   "s": "Trefis"
   }
  ]
 }
