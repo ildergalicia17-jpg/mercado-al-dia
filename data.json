@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:41:23.768295+00:00",
+ "updated": "2026-12-26T02:28:54.026325+00:00",
  "indices": [
   {
    "n": "S&P 500",
@@ -402,8 +402,8 @@
   },
   {
    "n": "Russell 2000",
-   "p": 2701.396728515625,
-   "c": 0.46923508361707,
+   "p": 2701.39990234375,
+   "c": 0.4693531233261661,
    "h": [
     3010.42,
     3024.37,
@@ -2648,7 +2648,7 @@
     "px": 1051.81005859375,
     "tp": 1119.4722,
     "up": 6.4329239726717224,
-    "mom": 17.359248425991815,
+    "mom": 17.359256418395486,
     "rec": "Compra",
     "score": 46,
     "h": [
@@ -2784,43 +2784,43 @@
  },
  "news": [
   {
-   "h": "With a year-end rally in sight, what's in store for markets this January?",
-   "u": "https://finance.yahoo.com/video/with-a-year-end-rally-in-sight-whats-in-store-for-markets-this-january-181947763.html",
-   "s": "Yahoo Finance Video"
-  },
-  {
-   "h": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
-   "u": "https://finance.yahoo.com/markets/article/modernas-700-moonshot-and-nvidias-12-trillion-free-fall-are-making-2026-the-stock-markets-wildest-ride-in-years-130000242.html",
-   "s": "Yahoo Finance"
-  },
-  {
-   "h": "Netflix Stock Fell 33% in 2026. Is It Finally a Buy?",
-   "u": "https://www.fool.com/investing/2026/12/24/netflix-stock-fell-33-in-2026-is-it-finally-a-buy/",
+   "h": "This Equal-Weight S&P 500 ETF Received $16.5 Billion of New Investor Money in 2026. Should You Buy It in 2027?",
+   "u": "https://www.fool.com/investing/2026/12/25/this-equal-weight-s-and-p-500-etf-received-usd16-5-billion-of-new-investor-money-in-2026-should-you-buy-it-in-2027/",
    "s": "Motley Fool"
   },
   {
-   "h": "Fidelity Survey Shows Americans Are Bullish on the Stock Market for 2027",
-   "u": "https://www.fool.com/investing/2026/12/24/fidelity-survey-shows-americans-are-bullish-on-the-stock-market-for-2027/",
+   "h": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
+   "u": "https://www.fool.com/investing/2026/12/25/if-invest-usd300-month-in-vanguard-morningstar-growth-etf-in-january-2027-what-history-says-have-25-years/",
    "s": "Motley Fool"
   },
   {
-   "h": "Lazard's 2027 Outlook Sees Lower Expectations for AI Boom, Higher Interest Rates",
-   "u": "https://www.fool.com/investing/2026/12/24/lazard-s-2027-outlook-sees-lower-expectations-for-ai-boom-higher-interest-rates/",
-   "s": "Motley Fool"
+   "h": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It’s Dragging the Whole Market Down",
+   "u": "https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/",
+   "s": "24/7 Wall St."
   },
   {
-   "h": "The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As Fed Rate-Hike Bets Hold Firm",
-   "u": "https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-sticky-inflation-keeps-treasuries-boxed-in-this-week-as-fed-rate-hike-bets-hold-firm/cNdN1JlRaJv",
-   "s": "Stocktwits"
+   "h": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
+   "u": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/",
+   "s": "24/7 Wall St."
   },
   {
-   "h": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus",
-   "u": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
-   "s": "Stocktwits"
+   "h": "A 74-Year-Old Widow in Fresno, California Put $250,000 in an S&P 500 Index Fund, Moved Across Town and Never Touched It. The State Sold Her Shares, and the $146,000 They Have Gained Since Is Gone",
+   "u": "https://247wallst.com/investing/2026/12/25/a-74-year-old-widow-in-fresno-california-put-250000-in-an-sp-500-index-fund-moved-across-town-and-never-touched-it-the-state-sold-her-shares-and-the-146000-they-have-gained-since-is-gone/",
+   "s": "24/7 Wall St."
   },
   {
-   "h": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
-   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/",
+   "h": "Nobody Brags About Owning a Trash Company, but Waste Management Turned $1,000 Into More Than $3,500 in a Decade",
+   "u": "https://247wallst.com/investing/2026/12/25/nobody-brags-about-owning-a-trash-company-but-waste-management-turned-1000-into-more-than-3500-in-a-decade/",
+   "s": "24/7 Wall St."
+  },
+  {
+   "h": "Three of 2025’s Best S&P 500 Stocks Doubled Again in 2026",
+   "u": "https://247wallst.com/investing/2026/12/25/three-of-2025s-best-sp-500-stocks-doubled-again-in-2026/",
+   "s": "24/7 Wall St."
+  },
+  {
+   "h": "Warren Buffett Said This Is the Best Investment for Most People, and It Could Turn $500 per Month Into $1.7 Million",
+   "u": "https://www.fool.com/investing/2026/12/25/warren-buffett-said-this-is-the-best-investment-for-most-people-and-it-could-turn-usd500-per-month-into-usd1-7-million/",
    "s": "Motley Fool"
   }
  ]
