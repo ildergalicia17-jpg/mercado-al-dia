@@ -1,6 +1,267 @@
 {
-  "updated": "2026-12-31T10:34:17.124672+00:00",
+  "updated": "2026-12-31T18:08:11.258236+00:00",
   "news": [
+    {
+      "h": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+      "es": "Previsión del mercado inmobiliario para 2027: tipos hipotecarios, precios de la vivienda y el comodín de la IA",
+      "d": "Los expertos pronostican tendencias en el mercado inmobiliario para 2027, incluida cómo el auge de la inteligencia artificial podría remodelar todos los aspectos del sector inmobiliario residencial.",
+      "u": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-31T18:06:35+00:00"
+    },
+    {
+      "h": "Copper prices surge as Trump puts 15% tariff on refined product",
+      "es": "Los precios del cobre aumentan cuando Trump impone un arancel del 15% a los productos refinados",
+      "d": "Los futuros del cobre se recuperaron después de que Trump impusiera un arancel estadounidense del 15% a las importaciones de cobre refinado a partir del 1 de enero. El arancel aumentará al 30% en 2028.",
+      "u": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-31T18:04:43+00:00"
+    },
+    {
+      "h": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
+      "es": "El acceso a Internet es una “herramienta esencial para la vida”, pero el costo es mantener a las personas mayores desconectadas y ponerlas en riesgo.",
+      "d": "Uno de cada tres adultos mayores carece de acceso a Internet, ya que la asequibilidad se convierte en el mayor obstáculo para conectarse, en un momento en que más servicios, desde la Seguridad Social hasta la banca y la atención médica, se prestan en línea.",
+      "u": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-97531327",
+      "published": "2026-12-31T18:01:00+00:00"
+    },
+    {
+      "h": "Hackers breached Datadog system and accessed partner data, The Information reports",
+      "es": "Los piratas informáticos violaron el sistema Datadog y accedieron a los datos de los socios, informa The Information",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/hackers-breached-datadog-system-and-accessed-partner-data-the-information-reports-5108996",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMBU0U5_L.jpg",
+      "published": "2026-12-31T18:00:21+00:00"
+    },
+    {
+      "h": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "es": "La carta moneyista más popular del año provino de un trabajador de Walmart de unos 70 años.",
+      "d": "Otras cartas populares se referían al futuro de la Seguridad Social y a una disputa matrimonial por un viaje de 8.000 dólares a Italia.",
+      "u": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-88436405",
+      "published": "2026-12-31T18:00:00+00:00"
+    },
+    {
+      "h": "Want to work less but not ready to retire? Here’s how to make the shift.",
+      "es": "¿Quiere trabajar menos pero no está listo para jubilarse? Aquí se explica cómo hacer el cambio.",
+      "d": "El autor de “The Shift Playbook” y otros que han hecho el cambio comparten sus consejos sobre este gran paso.",
+      "u": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-78457548",
+      "published": "2026-12-31T17:57:00+00:00"
+    },
+    {
+      "h": "Some loyal Gucci customers shun brand as company stands by CEO",
+      "es": "Algunos clientes leales de Gucci evitan la marca mientras la empresa apoya al CEO",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/some-loyal-gucci-customers-shun-brand-as-company-stands-by-ceo-5108918",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMBU0SA_L.jpg",
+      "published": "2026-12-31T17:54:19+00:00"
+    },
+    {
+      "h": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+      "es": "Después de semanas de especulaciones, la NSA identifica algoritmos criptográficos vulnerables",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/after-weeks-of-speculation-nsa-identifies-vulnerablecryptographic-algorithms-5108107",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMBT1BL_L.jpg",
+      "published": "2026-12-31T17:48:22+00:00"
+    },
+    {
+      "h": "BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks",
+      "es": "BMW, Toyota y Mercedes-Benz retirarán más de 900.000 vehículos en China por riesgos de seguridad",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/bmw-toyota-and-mercedesbenz-set-to-recall-over-900000-vehicles-in-china-over-safety-risks-5108587",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMBU0FJ_L.jpg",
+      "published": "2026-12-31T17:42:45+00:00"
+    },
+    {
+      "h": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+      "es": "Hassett dice que los riesgos cibernéticos han disminuido incluso cuando la NSA insta a actualizaciones de seguridad más rápidas",
+      "d": "Tras una advertencia de la NSA sobre la necesidad de que las empresas actualicen sus sistemas de seguridad, el director de NEC dijo que los riesgos de disminuir últimamente.",
+      "u": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-31T17:37:44+00:00"
+    },
+    {
+      "h": "Energy investing outlook for 2027: Four themes to watch",
+      "es": "Perspectivas de inversión en energía para 2027: cuatro temas a tener en cuenta",
+      "d": "¿Pueden las acciones de energía solar, eólica, nuclear y de almacenamiento de baterías atraer compradores de regreso en 2027? Una pantalla de acciones muestra hasta qué punto las acciones seleccionadas se encuentran por debajo de los objetivos de precios medios de los analistas.",
+      "u": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-31T17:02:05+00:00"
+    },
+    {
+      "h": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+      "es": "Mi asesor financiero apunta a un rendimiento de dos dígitos cuando tenga 60 años. ¿Debería sospechar?",
+      "d": "“Cobra entre el 0,75% y el 1% del valor de la cartera de un cliente, dependiendo de su tamaño”.",
+      "u": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-17085806",
+      "published": "2026-12-31T16:56:00+00:00"
+    },
+    {
+      "h": "Three big things that will shape the U.S. economy in 2027",
+      "es": "Tres grandes cosas que darán forma a la economía estadounidense en 2027",
+      "d": "¿Se desacelerará la inflación? ¿Ha terminado el auge de la IA? ¿Qué pasa con el mercado laboral de “bajo nivel de contratación y bajo nivel de contratación”?",
+      "u": "https://www.marketwatch.com/story/three-big-things-that-will-shape-the-u-s-economy-in-2027-3e4d2133?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-61352490",
+      "published": "2026-12-31T16:52:00+00:00"
+    },
+    {
+      "h": "Why wealth advisers scrambled to get clients into a strategy that  books losses on purpose",
+      "es": "Por qué los asesores patrimoniales se apresuraron a conseguir que los clientes adoptaran una estrategia que contabiliza las pérdidas a propósito",
+      "d": "Un nuevo producto financiero de moda potencia la recolección de pérdidas fiscales.",
+      "u": "https://www.marketwatch.com/story/why-wealth-advisers-scrambled-to-get-clients-into-a-strategy-that-books-losses-on-purpose-7709e483?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-78888396",
+      "published": "2026-12-31T16:47:00+00:00"
+    },
+    {
+      "h": "ServiceNow stands out on this list of beaten-down stocks expected to recover in 2027",
+      "es": "ServiceNow destaca en esta lista de acciones golpeadas que se espera que se recuperen en 2027",
+      "d": "Entre los 15 peores resultados del S&P 500 en 2026, los analistas de Wall Street esperan que cuatro retrocedan más del 50% en 2027.",
+      "u": "https://www.marketwatch.com/story/servicenow-stands-out-on-this-list-of-beaten-down-stocks-expected-to-recover-in-2027-000ed415?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-56113489",
+      "published": "2026-12-31T16:43:00+00:00"
+    },
+    {
+      "h": "Wall Street slides on final day of 2026 as oil prices, yields surge",
+      "es": "Wall Street cae en el último día de 2026 a medida que aumentan los precios del petróleo y los rendimientos",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-streets-third-straight-decline-5108392",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/LYNXMPEM381B2_1200_L.jpg",
+      "published": "2026-12-31T16:41:32+00:00"
+    },
+    {
+      "h": "New Medicaid work requirements are about to go into effect. Many states are not ready",
+      "es": "Los nuevos requisitos laborales de Medicaid están a punto de entrar en vigor. Muchos estados no están preparados",
+      "d": "Los nuevos requisitos laborales de Medicaid comienzan el 1 de enero y los estados enfrentan desafíos administrativos que podrían poner en riesgo la cobertura médica de los estadounidenses elegibles.",
+      "u": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-31T16:20:58+00:00"
+    },
+    {
+      "h": "Stocks drop on final day of 2026 — plus, how our portfolio may change in 2027",
+      "es": "Las acciones caen el último día de 2026 y, además, cómo puede cambiar nuestra cartera en 2027",
+      "d": "El Club de Inversiones celebra su \"reunión matutina\" todos los días laborables a las 10:20 a. m., hora del Este.",
+      "u": "https://www.cnbc.com/investingclub/2026/12/31/stocks-drop-on-final-day-of-2026-plus-how-our-portfolio-may-change-in-2027.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-31T16:15:11+00:00"
+    },
+    {
+      "h": "Earlier activism, AI voting to shape 2027 proxy season, Alliance Advisors says",
+      "es": "El activismo anterior y la votación de IA darán forma a la temporada de poderes de 2027, dice Alliance Advisors",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/earlier-activism-ai-voting-to-shape-2027-proxy-season-alliance-advisors-says-5108915",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/LYNXMPEM4P1JL_1200_L.jpg",
+      "published": "2026-12-31T16:00:07+00:00"
+    },
+    {
+      "h": "Israel stocks lower at close of trade; TA 35 down 0.80%",
+      "es": "Las bolsas de valores de Israel cierran a la baja; TA 35 baja un 0,80%",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-080-5108914",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/TelAvivStockExchange_800x533_L_1636543746.jpg",
+      "published": "2026-12-31T16:00:04+00:00"
+    },
+    {
+      "h": "Why is Bullish stock rallying today?",
+      "es": "¿Por qué las acciones alcistas están subiendo hoy?",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/why-is-bullish-stock-rallying-today-93CH-5108913",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/LYNXNPEB8506G_M.jpg",
+      "published": "2026-12-31T15:59:00+00:00"
+    },
+    {
+      "h": "Why is Hyperliquid Strategies stock rallying today?",
+      "es": "¿Por qué las acciones de Hyperliquid Strategies están subiendo hoy?",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/why-is-hyperliquid-strategies-stock-rallying-today-93CH-5108909",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/LYNXNPEC0E0NI_M.jpg",
+      "published": "2026-12-31T15:56:58+00:00"
+    },
+    {
+      "h": "Copper miners rise as Trump announces tariffs on refined copper imports",
+      "es": "Las mineras de cobre suben mientras Trump anuncia aranceles a las importaciones de cobre refinado",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/copper-miners-rise-as-trump-announces-tariffs-on-refined-copper-imports-5108582",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMBU0FG_L.jpg",
+      "published": "2026-12-31T15:54:23+00:00"
+    },
+    {
+      "h": "U.S. layoffs fell in 2026 to a 57-year low by one measure. There’s good news and bad news.",
+      "es": "Los despidos en Estados Unidos cayeron en 2026 a un mínimo de 57 años en una medida. Hay buenas y malas noticias.",
+      "d": "La última vez que las solicitudes de desempleo fueron tan bajas fue en 1969, cuando la población estadounidense era mucho menor.",
+      "u": "https://www.marketwatch.com/story/u-s-layoffs-fell-in-2026-to-a-57-year-low-by-one-measure-theres-good-news-and-bad-news-d9f50c34?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-68418490",
+      "published": "2026-12-31T15:37:00+00:00"
+    },
+    {
+      "h": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
+      "es": "Su jefe puede destinar $5,400 a sus préstamos estudiantiles en 2027. Esto es lo que debe saber",
+      "d": "Su jefe podría destinar hasta $5,400 a sus préstamos estudiantiles en 2027. Y si pidió prestado para la carrera de su hijo, los pagos de su préstamo podrían obtener una contrapartida 401(k).",
+      "u": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-31T15:23:57+00:00"
+    },
+    {
+      "h": "Why has the US banned Chinese cars?",
+      "es": "¿Por qué Estados Unidos ha prohibido los automóviles chinos?",
+      "d": "¿Son los automóviles chinos más avanzados que los fabricados en Estados Unidos o los subsidios estatales los hacen más baratos?",
+      "u": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+      "s": "BBC Business",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
+      "published": "2026-12-31T15:16:36+00:00"
+    },
+    {
+      "h": "Nike: Just buy it — for less, says Mike Khouw",
+      "es": "Nike: Cómpralo por menos, dice Mike Khouw",
+      "d": "Mike Khouw cree que lo peor podría haber pasado para Nike. Así es como lo está jugando.",
+      "u": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-31T13:28:05+00:00"
+    },
+    {
+      "h": "Bombshell court ruling takes down one of crypto’s hottest trades",
+      "es": "Un fallo judicial explosivo acaba con una de las operaciones más candentes de las criptomonedas",
+      "d": "Un juez federal de Nueva York suspendió las aprobaciones de futuros perpetuos sobre acciones únicas en Kalshi, Coinbase Derivatives y Bitnomial mientras continúa una impugnación legal.",
+      "u": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-31T12:27:24+00:00"
+    },
+    {
+      "h": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+      "es": "De Gucci a Lululemon: cómo un error garrafal de un jefe puede perjudicar a una empresa",
+      "d": "Los comentarios imprudentes de los líderes de las empresas pueden provocar una reacción que lleva tiempo revertir.",
+      "u": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+      "s": "BBC Business",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9853/live/28b6cd60-0509-11f2-83aa-1be806eb3ef7.jpg",
+      "published": "2026-12-31T12:06:55+00:00"
+    },
     {
       "h": "Chinese display chip designer Chipone seeks $750 million in Shanghai IPO",
       "es": "El diseñador chino de chips de pantalla Chipone busca 750 millones de dólares en la OPI de Shanghai",
@@ -9,267 +270,6 @@
       "s": "Investing.com",
       "img": "https://content-media.investing.com/trkd-images/LYNXMPEMBU0ES_L.jpg",
       "published": "2026-12-31T10:12:59+00:00"
-    },
-    {
-      "h": "7 celebrities who celebrated their success by buying homes for their parents",
-      "es": "7 famosos que celebraron su éxito comprando casas para sus padres",
-      "d": "Para algunas de las celebridades más importantes del mundo, las compras inmobiliarias más significativas de sus carreras no han sido las mansiones multimillonarias que compraron para sí mismas, sino las propiedades que regalaron a sus padres.",
-      "u": "https://www.marketwatch.com/story/7-celebrities-who-celebrated-their-success-by-buying-homes-for-their-parents-0f94b6fc?mod=mw_rss_topstories",
-      "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-96936717",
-      "published": "2026-12-31T10:02:00+00:00"
-    },
-    {
-      "h": "Copper prices are surging. Here are the winners and losers from Trump’s latest tariff action.",
-      "es": "Los precios del cobre están subiendo. Estos son los ganadores y perdedores de la última medida arancelaria de Trump.",
-      "d": "Las mineras de cobre se recuperaron tras el anuncio de los aranceles, mientras que las industrias sensibles al aumento, incluidas las constructoras de viviendas, cayeron.",
-      "u": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories",
-      "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-78259967",
-      "published": "2026-12-31T09:59:00+00:00"
-    },
-    {
-      "h": "European stocks set for fourth straight annual gain",
-      "es": "Las bolsas europeas registrarán su cuarta ganancia anual consecutiva",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/european-stocks-muted-in-yearend-trade-set-for-yearly-gain-5108502",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMBU0BL_L.jpg",
-      "published": "2026-12-31T09:54:20+00:00"
-    },
-    {
-      "h": "Why is Rubrik stock surging today?",
-      "es": "¿Por qué están subiendo las acciones de Rubrik hoy?",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/why-is-rubrik-stock-surging-today-93CH-5108546",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/LYNXMPEBBR0PM_M.jpg",
-      "published": "2026-12-31T09:53:17+00:00"
-    },
-    {
-      "h": "Why is Cloudflare stock rallying today?",
-      "es": "¿Por qué las acciones de Cloudflare están subiendo hoy?",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/why-is-cloudflare-stock-rallying-today-93CH-5108545",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/LYNXNPEC0D0AP_M.jpg",
-      "published": "2026-12-31T09:52:55+00:00"
-    },
-    {
-      "h": "Why is Palo Alto Networks stock climbing today?",
-      "es": "¿Por qué están subiendo las acciones de Palo Alto Networks hoy?",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/why-is-palo-alto-networks-stock-climbing-today-93CH-5108544",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/moved_LYNXNPEL510X7_L.jpg",
-      "published": "2026-12-31T09:52:19+00:00"
-    },
-    {
-      "h": "Why is Okta stock rallying today?",
-      "es": "¿Por qué las acciones de Okta están subiendo hoy?",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/why-is-okta-stock-rallying-today-93CH-5108542",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/LYNXNPEC0L0PD_M.jpg",
-      "published": "2026-12-31T09:52:02+00:00"
-    },
-    {
-      "h": "Why is CrowdStrike stock rallying today?",
-      "es": "¿Por qué las acciones de CrowdStrike están subiendo hoy?",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/why-is-crowdstrike-stock-rallying-today-93CH-5108541",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/moved_LYNXMPEK740X7_L.jpg",
-      "published": "2026-12-31T09:51:38+00:00"
-    },
-    {
-      "h": "Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm",
-      "es": "Las acciones de ciberseguridad amplían su repunte mientras Google y los incidentes antrópicos encienden la alarma",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-extend-rally-as-google-anthropic-incidents-spark-alarm-5108540",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/moved_LYNXMPEK740X7_L.jpg",
-      "published": "2026-12-31T09:47:58+00:00"
-    },
-    {
-      "h": "Why is Teck Resources stock surging today?",
-      "es": "¿Por qué están subiendo las acciones de Teck Resources hoy?",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/why-is-teck-resources-stock-surging-today-93CH-5108539",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/LYNXMPEC0409P_M.jpg",
-      "published": "2026-12-31T09:36:55+00:00"
-    },
-    {
-      "h": "Turkey says US must lift sanctions, restrictions after removal of S-400 systems",
-      "es": "Turquía dice que Estados Unidos debe levantar sanciones y restricciones tras la retirada de los sistemas S-400",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/turkey-says-us-must-lift-sanctions-restrictions-after-removal-of-s400-systems-5108538",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMBU0CX_L.jpg",
-      "published": "2026-12-31T09:24:24+00:00"
-    },
-    {
-      "h": "Household energy bills forecast to fall in spring - but by just 1%",
-      "es": "Se prevé que las facturas de energía de los hogares caerán en primavera, pero sólo un 1%",
-      "d": "Los costes seguirán siendo elevados tras un fuerte aumento en enero, predice la consultora energética Cornwall Insight.",
-      "u": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-      "s": "BBC Business",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e568/live/f3333160-04ef-11f2-b114-f7f97bf34b2c.jpg",
-      "published": "2026-12-31T09:21:59+00:00"
-    },
-    {
-      "h": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-      "es": "Los precios del petróleo suben tras el informe de que Trump está sopesando nuevos ataques importantes contra Irán y se dirige a la mayor ganancia anual en cinco años.",
-      "d": "Los futuros del crudo Brent y WTI subieron después de que The New York Times informara que el presidente Donald Trump estaba considerando nuevos ataques importantes contra Irán.",
-      "u": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-31T08:40:01+00:00"
-    },
-    {
-      "h": "Bet365 boss gets £276m payout but profits fall",
-      "es": "El jefe de Bet365 recibe un pago de £276 millones pero las ganancias caen",
-      "d": "El pago a Denise Coates, que fundó la empresa en 2000, se produce en un momento en que las ganancias caen aproximadamente un 50%.",
-      "u": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
-      "s": "BBC Business",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82f4/live/80bd9dd0-04ec-11f2-9514-49a7f04c362c.jpg",
-      "published": "2026-12-31T08:11:04+00:00"
-    },
-    {
-      "h": "Trump signs legislation to ban Chinese cars from US market",
-      "es": "Trump firma legislación para prohibir los automóviles chinos en el mercado estadounidense",
-      "d": "La medida, una de las mayores acciones de Washington en la industria automotriz en décadas, surge tras las preocupaciones sobre la seguridad nacional y el empleo.",
-      "u": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "s": "BBC Business",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
-      "published": "2026-12-31T07:20:23+00:00"
-    },
-    {
-      "h": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
-      "es": "Las acciones farmacéuticas en auge se enfrentan a un año de pruebas de GLP-1 más baratos, ensayos contra el cáncer y acantilados de patentes",
-      "d": "Las acciones farmacéuticas entran en 2027 con valoraciones elevadas y precipicios de patentes inminentes, a medida que los medicamentos contra la obesidad más baratos y los nuevos y prometedores tratamientos contra el cáncer ponen a prueba el crecimiento.",
-      "u": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-31T06:00:01+00:00"
-    },
-    {
-      "h": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-      "es": "China ensayó mantener a las fuerzas estadounidenses fuera de un conflicto en Taiwán, dice el Pentágono",
-      "d": "China ensayó formas de mantener a las fuerzas estadounidenses fuera de un conflicto en Taiwán mientras ampliaba sus opciones para atacar, bloquear o apoderarse de la isla, según el Pentágono.",
-      "u": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-31T05:39:43+00:00"
-    },
-    {
-      "h": "Is the stock market open on New Year’s Eve and New Year’s Day?",
-      "es": "¿Está abierto el mercado de valores en Nochevieja y Año Nuevo?",
-      "d": "Wall Street disfruta de otro fin de semana festivo de tres días este año, ya que el día de Año Nuevo cae en viernes.",
-      "u": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
-      "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-59909071",
-      "published": "2026-12-31T05:01:00+00:00"
-    },
-    {
-      "h": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
-      "es": "Las pérdidas por piratería de criptomonedas se triplicaron hasta alcanzar un nivel récord en 2026, con un robo total de 10.000 millones de dólares",
-      "d": "Las pérdidas por hackeos de criptomonedas se triplicaron hasta alcanzar un récord de 9.100 millones de dólares en 2026. Binance representó la mayor parte del total, aunque las pérdidas también aumentaron más allá de los mayores hackeos.",
-      "u": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-31T03:26:20+00:00"
-    },
-    {
-      "h": "China's factory activity contracts for a third straight month",
-      "es": "La actividad fabril de China se contrae por tercer mes consecutivo",
-      "d": "El PMI no manufacturero llegó a 50, en comparación con 49,7 en noviembre, rompiendo dos meses consecutivos de contracción.",
-      "u": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-31T02:42:53+00:00"
-    },
-    {
-      "h": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-      "es": "Mi difunto hermano dejó el 70% de su patrimonio a sus organizaciones benéficas favoritas. ¿Cómo puedo deshacer esto?",
-      "d": "\"Mis dos hermanos han luchado contra enfermedades mentales durante toda su vida\".",
-      "u": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-      "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-25044000",
-      "published": "2026-12-31T02:15:00+00:00"
-    },
-    {
-      "h": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-      "es": "Woolworths dice que el ciberataque le costó al gigante australiano de supermercados 647 millones de dólares",
-      "d": "El minorista cerró su sitio web a principios de este mes después de que los piratas informáticos obtuvieron acceso a sus sistemas.",
-      "u": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-      "s": "BBC Business",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
-      "published": "2026-12-31T01:52:39+00:00"
-    },
-    {
-      "h": "My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?",
-      "es": "Mi marido, de 62 años, quiere jubilarse y visitar Japón. ¿Es egoísta pedirle que espere?",
-      "d": "\"No me gusta la idea de que se jubile mientras yo sigo trabajando\".",
-      "u": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
-      "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-35585606",
-      "published": "2026-12-31T01:45:00+00:00"
-    },
-    {
-      "h": "Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
-      "es": "Los comentarios del CEO de Kering sobre los consumidores “locos” muestran que la industria del lujo está perdiendo el rumbo",
-      "d": "Los comentarios hechos por Luca de Meo, director ejecutivo de Kering, matriz de Gucci, muestran que la industria de artículos de lujo no se preocupa tanto por sus clientes más ricos.",
-      "u": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
-      "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-86912469",
-      "published": "2026-12-31T00:22:00+00:00"
-    },
-    {
-      "h": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-      "es": "Costos crecientes y temor a apagones: dentro de la batalla para mantener encendidas las luces en Gran Bretaña",
-      "d": "Están surgiendo preguntas sobre la seguridad energética de Gran Bretaña y el costo creciente del sistema.",
-      "u": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
-      "s": "BBC Business",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41e2/live/2e0bedd0-fdf3-11f1-83aa-1be806eb3ef7.jpg",
-      "published": "2026-12-31T00:07:05+00:00"
-    },
-    {
-      "h": "This tiny Asian country is set to be the first to fly tourists in air taxis",
-      "es": "Este pequeño país asiático será el primero en transportar turistas en taxis aéreos.",
-      "d": "La compañía china de taxis aéreos Ehang recibió el miércoles un certificado de operador aéreo de Sri Lanka, el primero fuera de China.",
-      "u": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-30T23:13:14+00:00"
-    },
-    {
-      "h": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
-      "es": "Las acciones de ciberseguridad parecen a punto de volver a dispararse en 2027, ya que las recientes infracciones relacionadas con la IA podrían ser la “punta del iceberg”",
-      "d": "Las acciones de Palo Alto y CrowdStrike han experimentado ganancias porcentuales de tres dígitos en 2026, y las acciones de Okta casi se han triplicado, ya que las amenazas cibernéticas se aceleran mucho más rápido de lo esperado.",
-      "u": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
-      "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-58440195",
-      "published": "2026-12-30T22:42:00+00:00"
-    },
-    {
-      "h": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-      "es": "Snap acuerda pagar hasta 500 millones de dólares en un acuerdo con los fiscales generales estatales por el uso infantil de las redes sociales",
-      "d": "Cuatro meses después del acuerdo histórico de Meta con los fiscales generales estatales, Snap resolvió su caso con una coalición de 38 fiscales generales.",
-      "u": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-30T22:21:39+00:00"
-    },
-    {
-      "h": "Short-term Treasury yields inch lower as investors assess Fed minutes",
-      "es": "Los rendimientos de los bonos del Tesoro a corto plazo caen ligeramente a medida que los inversores evalúan las actas de la Fed",
-      "d": "Los inversores sopesaron las actas de la reunión de diciembre de la Reserva Federal.",
-      "u": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-30T21:17:47+00:00"
     }
   ],
   "sources": [
