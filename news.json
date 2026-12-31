@@ -1,6 +1,177 @@
 {
-  "updated": "2026-12-31T18:08:11.258236+00:00",
+  "updated": "2026-12-31T23:35:33.052252+00:00",
   "news": [
+    {
+      "h": "Trump hikes Canada auto tariffs to 35%",
+      "es": "Trump sube los aranceles a los automóviles de Canadá al 35%",
+      "d": "La Casa Blanca dijo que la última medida arancelaria de Trump contra Canadá se tomó en respuesta a las acciones canadienses que socavan la seguridad nacional de Estados Unidos.",
+      "u": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-31T23:22:08+00:00"
+    },
+    {
+      "h": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+      "es": "¿Cómo se compara financieramente con sus pares? Nuestras historias sobre dinero más leídas responden a esa pregunta y nueve más que vale la pena plantearse en 2027.",
+      "d": "Cuatro de las 10 principales historias de finanzas personales de MarketWatch este año trataron sobre la compra, venta o propiedad de una casa. El más popular ofrecía a los lectores una forma de ver cómo se acumula su riqueza.",
+      "u": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-30559177",
+      "published": "2026-12-31T23:07:00+00:00"
+    },
+    {
+      "h": "New York sued over children’s online safety law",
+      "es": "Nueva York demandada por la ley de seguridad infantil en línea",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/new-york-sued-over-childrens-online-safety-law-5109445",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMBU0ZO_L.jpg",
+      "published": "2026-12-31T22:36:21+00:00"
+    },
+    {
+      "h": "Canadian yields jump amid bond sell-off, 2-year yield soars over 70 bps in 2026",
+      "es": "Los rendimientos canadienses aumentan en medio de la venta masiva de bonos, el rendimiento a 2 años se dispara más de 70 puntos básicos en 2026",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/canadian-yields-jump-amid-bond-selloff-2year-yield-soars-over-70-bps-in-2026-5109407",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/LYNXMPEA9U12P_M.jpg",
+      "published": "2026-12-31T22:29:33+00:00"
+    },
+    {
+      "h": "TSX posts third straight year of double-digit percentage gains, beats Wall Street",
+      "es": "TSX registra tercer año consecutivo de ganancias porcentuales de dos dígitos y supera a Wall Street",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/canada-futures-flat-on-new-years-eve-caps-114-annual-gain-5108714",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/LYNXMPECBE0OL_M.jpg",
+      "published": "2026-12-31T21:47:49+00:00"
+    },
+    {
+      "h": "Kalshi held in contempt for violating Washington state gambling law injunction",
+      "es": "Kalshi declarado culpable de desacato por violar la orden judicial de la ley de juegos de azar del estado de Washington",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/kalshi-held-in-contempt-for-violating-washington-state-gambling-law-injunction-5109042",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMBU0WG_L.jpg",
+      "published": "2026-12-31T21:36:19+00:00"
+    },
+    {
+      "h": "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.88%",
+      "es": "Las bolsas de Estados Unidos cierran a la baja; El Promedio Industrial Dow Jones cae un 0,88%",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-088-5109227",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/LYNXMPEM4R1OV_1200_L.jpg",
+      "published": "2026-12-31T21:30:59+00:00"
+    },
+    {
+      "h": "Mexico stocks lower at close of trade; S&P/BMV IPC down 0.13%",
+      "es": "Las bolsas de México cierran a la baja; S&P/BMV IPC cae 0,13%",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-013-5109214",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/Mexican_Stock_Exchange_M_1440056303.jpg",
+      "published": "2026-12-31T21:30:31+00:00"
+    },
+    {
+      "h": "Canada stocks lower at close of trade; S&P/TSX Composite down 0.41%",
+      "es": "Las bolsas de Canadá cierran a la baja; El S&P/TSX Composite cae un 0,41%",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/canada-stocks-lower-at-close-of-trade-sptsx-composite-down-041-5109191",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/moved_LYNXMPEM72155_L.jpg",
+      "published": "2026-12-31T21:30:04+00:00"
+    },
+    {
+      "h": "Colombia stocks lower at close of trade; COLCAP unchanged",
+      "es": "Las bolsas de Colombia cierran a la baja; COLCAP sin cambios",
+      "d": "",
+      "u": "https://www.investing.com/news/stock-market-news/colombia-stocks-lower-at-close-of-trade-colcap-unchanged-5109186",
+      "s": "Investing.com",
+      "img": "https://content-media.investing.com/news/Colombian_Securities_Exchange_M_1440056298.jpg",
+      "published": "2026-12-31T21:25:05+00:00"
+    },
+    {
+      "h": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+      "es": "La FAA llega a un acuerdo para una posible participación en la empresa de inteligencia artificial Air Space Intelligence",
+      "d": "La FAA anunció el jueves que llegó a un acuerdo con una empresa de inteligencia artificial de aviación para mejorar los viajes aéreos y modernizar la infraestructura actual.",
+      "u": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-31T21:18:13+00:00"
+    },
+    {
+      "h": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
+      "es": "El futuro de la Seguridad Social, el patrimonio de Dolly Parton y los universitarios que se mudan a comunidades de jubilados: estas son las historias de jubilación más populares de 2026",
+      "d": "Los lectores querían saber sobre la presentación de impuestos y los problemas que surgen con Medicare Advantage y el Seguro Social.",
+      "u": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-79525034",
+      "published": "2026-12-31T20:59:00+00:00"
+    },
+    {
+      "h": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+      "es": "Las acciones de Nvidia acaban de tener su peor año desde 2022. Por qué los analistas apuestan por un gran regreso en 2027.",
+      "d": "El fabricante de chips se ha visto agobiado por preocupaciones sobre la competencia y un escándalo de seguridad nacional, pero las recientes medidas de Nvidia podrían ser suficientes para cambiar el rumbo.",
+      "u": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-65317343",
+      "published": "2026-12-31T20:35:00+00:00"
+    },
+    {
+      "h": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+      "es": "Los precios del petróleo registran la mayor ganancia anual en cinco años mientras Trump evalúa renovar los ataques a Irán",
+      "d": "Los futuros del crudo Brent y WTI subieron después de que The New York Times informara que el presidente Donald Trump estaba considerando nuevos ataques importantes contra Irán.",
+      "u": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-31T20:07:56+00:00"
+    },
+    {
+      "h": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
+      "es": "Nuestras 3 acciones principales y inferiores este año y lo que los rezagados necesitan para volver a la normalidad",
+      "d": "Todos los días de la semana, el Investing Club publica el Homestretch; una actualización útil por la tarde justo a tiempo para la última hora de negociación.",
+      "u": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-31T19:29:07+00:00"
+    },
+    {
+      "h": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+      "es": "Las tasas hipotecarias se mantuvieron por encima del 7% y limitaron un año difícil para los compradores de viviendas. Puede que 2027 no sea mucho mejor.",
+      "d": "Se suponía que 2026 sería un reinicio para el mercado inmobiliario. No lo fue.",
+      "u": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-00756195",
+      "published": "2026-12-31T19:21:00+00:00"
+    },
+    {
+      "h": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
+      "es": "El mercado de bonos lanza una advertencia del 5% para las acciones y la economía de cara a 2027",
+      "d": "“En algún momento, algo se va a resquebrajar”, ​​dice un economista, y entonces es cuando el mercado de bonos se recuperará.",
+      "u": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-85447883",
+      "published": "2026-12-31T18:43:00+00:00"
+    },
+    {
+      "h": "How the stock market has been transformed heading into 2027",
+      "es": "Cómo se ha transformado el mercado de valores de cara a 2027",
+      "d": "También en Lecturas de fin de semana: Áreas con mercados laborales vibrantes y viviendas menos costosas, y los consejos del Moneyist sobre cómo preocuparse menos cuando esté jubilado.",
+      "u": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-11712378",
+      "published": "2026-12-31T18:16:00+00:00"
+    },
+    {
+      "h": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "es": "Los jubilados temen que sus planes 401(k) se agoten. Entonces, ¿por qué el resto de nosotros tratamos nuestros sueldos como si fueran infinitos?",
+      "d": "\"Es mucho más fácil vivir de un montón de dinero que preguntarse si siquiera ganarás ese montón\".",
+      "u": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "s": "MarketWatch",
+      "img": "https://images.mktw.net/im-88436405",
+      "published": "2026-12-31T18:15:00+00:00"
+    },
     {
       "h": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
       "es": "Previsión del mercado inmobiliario para 2027: tipos hipotecarios, precios de la vivienda y el comodín de la IA",
@@ -74,6 +245,15 @@
       "published": "2026-12-31T17:48:22+00:00"
     },
     {
+      "h": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+      "es": "Los hutíes colocan minas en un cuello de botella de petróleo en el sur del Mar Rojo, dice el ejército saudí",
+      "d": "La coalición liderada por Arabia Saudita que lucha contra los hutíes ha descubierto y eliminado hasta el momento 26 minas navales, dijo un portavoz de la coalición en un comunicado.",
+      "u": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+      "s": "CNBC",
+      "img": "",
+      "published": "2026-12-31T17:45:33+00:00"
+    },
+    {
       "h": "BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks",
       "es": "BMW, Toyota y Mercedes-Benz retirarán más de 900.000 vehículos en China por riesgos de seguridad",
       "d": "",
@@ -90,186 +270,6 @@
       "s": "CNBC",
       "img": "",
       "published": "2026-12-31T17:37:44+00:00"
-    },
-    {
-      "h": "Energy investing outlook for 2027: Four themes to watch",
-      "es": "Perspectivas de inversión en energía para 2027: cuatro temas a tener en cuenta",
-      "d": "¿Pueden las acciones de energía solar, eólica, nuclear y de almacenamiento de baterías atraer compradores de regreso en 2027? Una pantalla de acciones muestra hasta qué punto las acciones seleccionadas se encuentran por debajo de los objetivos de precios medios de los analistas.",
-      "u": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-31T17:02:05+00:00"
-    },
-    {
-      "h": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-      "es": "Mi asesor financiero apunta a un rendimiento de dos dígitos cuando tenga 60 años. ¿Debería sospechar?",
-      "d": "“Cobra entre el 0,75% y el 1% del valor de la cartera de un cliente, dependiendo de su tamaño”.",
-      "u": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-      "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-17085806",
-      "published": "2026-12-31T16:56:00+00:00"
-    },
-    {
-      "h": "Three big things that will shape the U.S. economy in 2027",
-      "es": "Tres grandes cosas que darán forma a la economía estadounidense en 2027",
-      "d": "¿Se desacelerará la inflación? ¿Ha terminado el auge de la IA? ¿Qué pasa con el mercado laboral de “bajo nivel de contratación y bajo nivel de contratación”?",
-      "u": "https://www.marketwatch.com/story/three-big-things-that-will-shape-the-u-s-economy-in-2027-3e4d2133?mod=mw_rss_topstories",
-      "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-61352490",
-      "published": "2026-12-31T16:52:00+00:00"
-    },
-    {
-      "h": "Why wealth advisers scrambled to get clients into a strategy that  books losses on purpose",
-      "es": "Por qué los asesores patrimoniales se apresuraron a conseguir que los clientes adoptaran una estrategia que contabiliza las pérdidas a propósito",
-      "d": "Un nuevo producto financiero de moda potencia la recolección de pérdidas fiscales.",
-      "u": "https://www.marketwatch.com/story/why-wealth-advisers-scrambled-to-get-clients-into-a-strategy-that-books-losses-on-purpose-7709e483?mod=mw_rss_topstories",
-      "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-78888396",
-      "published": "2026-12-31T16:47:00+00:00"
-    },
-    {
-      "h": "ServiceNow stands out on this list of beaten-down stocks expected to recover in 2027",
-      "es": "ServiceNow destaca en esta lista de acciones golpeadas que se espera que se recuperen en 2027",
-      "d": "Entre los 15 peores resultados del S&P 500 en 2026, los analistas de Wall Street esperan que cuatro retrocedan más del 50% en 2027.",
-      "u": "https://www.marketwatch.com/story/servicenow-stands-out-on-this-list-of-beaten-down-stocks-expected-to-recover-in-2027-000ed415?mod=mw_rss_topstories",
-      "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-56113489",
-      "published": "2026-12-31T16:43:00+00:00"
-    },
-    {
-      "h": "Wall Street slides on final day of 2026 as oil prices, yields surge",
-      "es": "Wall Street cae en el último día de 2026 a medida que aumentan los precios del petróleo y los rendimientos",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-streets-third-straight-decline-5108392",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/LYNXMPEM381B2_1200_L.jpg",
-      "published": "2026-12-31T16:41:32+00:00"
-    },
-    {
-      "h": "New Medicaid work requirements are about to go into effect. Many states are not ready",
-      "es": "Los nuevos requisitos laborales de Medicaid están a punto de entrar en vigor. Muchos estados no están preparados",
-      "d": "Los nuevos requisitos laborales de Medicaid comienzan el 1 de enero y los estados enfrentan desafíos administrativos que podrían poner en riesgo la cobertura médica de los estadounidenses elegibles.",
-      "u": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-31T16:20:58+00:00"
-    },
-    {
-      "h": "Stocks drop on final day of 2026 — plus, how our portfolio may change in 2027",
-      "es": "Las acciones caen el último día de 2026 y, además, cómo puede cambiar nuestra cartera en 2027",
-      "d": "El Club de Inversiones celebra su \"reunión matutina\" todos los días laborables a las 10:20 a. m., hora del Este.",
-      "u": "https://www.cnbc.com/investingclub/2026/12/31/stocks-drop-on-final-day-of-2026-plus-how-our-portfolio-may-change-in-2027.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-31T16:15:11+00:00"
-    },
-    {
-      "h": "Earlier activism, AI voting to shape 2027 proxy season, Alliance Advisors says",
-      "es": "El activismo anterior y la votación de IA darán forma a la temporada de poderes de 2027, dice Alliance Advisors",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/earlier-activism-ai-voting-to-shape-2027-proxy-season-alliance-advisors-says-5108915",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/LYNXMPEM4P1JL_1200_L.jpg",
-      "published": "2026-12-31T16:00:07+00:00"
-    },
-    {
-      "h": "Israel stocks lower at close of trade; TA 35 down 0.80%",
-      "es": "Las bolsas de valores de Israel cierran a la baja; TA 35 baja un 0,80%",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-080-5108914",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/TelAvivStockExchange_800x533_L_1636543746.jpg",
-      "published": "2026-12-31T16:00:04+00:00"
-    },
-    {
-      "h": "Why is Bullish stock rallying today?",
-      "es": "¿Por qué las acciones alcistas están subiendo hoy?",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/why-is-bullish-stock-rallying-today-93CH-5108913",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/LYNXNPEB8506G_M.jpg",
-      "published": "2026-12-31T15:59:00+00:00"
-    },
-    {
-      "h": "Why is Hyperliquid Strategies stock rallying today?",
-      "es": "¿Por qué las acciones de Hyperliquid Strategies están subiendo hoy?",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/why-is-hyperliquid-strategies-stock-rallying-today-93CH-5108909",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/news/LYNXNPEC0E0NI_M.jpg",
-      "published": "2026-12-31T15:56:58+00:00"
-    },
-    {
-      "h": "Copper miners rise as Trump announces tariffs on refined copper imports",
-      "es": "Las mineras de cobre suben mientras Trump anuncia aranceles a las importaciones de cobre refinado",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/copper-miners-rise-as-trump-announces-tariffs-on-refined-copper-imports-5108582",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMBU0FG_L.jpg",
-      "published": "2026-12-31T15:54:23+00:00"
-    },
-    {
-      "h": "U.S. layoffs fell in 2026 to a 57-year low by one measure. There’s good news and bad news.",
-      "es": "Los despidos en Estados Unidos cayeron en 2026 a un mínimo de 57 años en una medida. Hay buenas y malas noticias.",
-      "d": "La última vez que las solicitudes de desempleo fueron tan bajas fue en 1969, cuando la población estadounidense era mucho menor.",
-      "u": "https://www.marketwatch.com/story/u-s-layoffs-fell-in-2026-to-a-57-year-low-by-one-measure-theres-good-news-and-bad-news-d9f50c34?mod=mw_rss_topstories",
-      "s": "MarketWatch",
-      "img": "https://images.mktw.net/im-68418490",
-      "published": "2026-12-31T15:37:00+00:00"
-    },
-    {
-      "h": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
-      "es": "Su jefe puede destinar $5,400 a sus préstamos estudiantiles en 2027. Esto es lo que debe saber",
-      "d": "Su jefe podría destinar hasta $5,400 a sus préstamos estudiantiles en 2027. Y si pidió prestado para la carrera de su hijo, los pagos de su préstamo podrían obtener una contrapartida 401(k).",
-      "u": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-31T15:23:57+00:00"
-    },
-    {
-      "h": "Why has the US banned Chinese cars?",
-      "es": "¿Por qué Estados Unidos ha prohibido los automóviles chinos?",
-      "d": "¿Son los automóviles chinos más avanzados que los fabricados en Estados Unidos o los subsidios estatales los hacen más baratos?",
-      "u": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-      "s": "BBC Business",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
-      "published": "2026-12-31T15:16:36+00:00"
-    },
-    {
-      "h": "Nike: Just buy it — for less, says Mike Khouw",
-      "es": "Nike: Cómpralo por menos, dice Mike Khouw",
-      "d": "Mike Khouw cree que lo peor podría haber pasado para Nike. Así es como lo está jugando.",
-      "u": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-31T13:28:05+00:00"
-    },
-    {
-      "h": "Bombshell court ruling takes down one of crypto’s hottest trades",
-      "es": "Un fallo judicial explosivo acaba con una de las operaciones más candentes de las criptomonedas",
-      "d": "Un juez federal de Nueva York suspendió las aprobaciones de futuros perpetuos sobre acciones únicas en Kalshi, Coinbase Derivatives y Bitnomial mientras continúa una impugnación legal.",
-      "u": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
-      "s": "CNBC",
-      "img": "",
-      "published": "2026-12-31T12:27:24+00:00"
-    },
-    {
-      "h": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
-      "es": "De Gucci a Lululemon: cómo un error garrafal de un jefe puede perjudicar a una empresa",
-      "d": "Los comentarios imprudentes de los líderes de las empresas pueden provocar una reacción que lleva tiempo revertir.",
-      "u": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
-      "s": "BBC Business",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9853/live/28b6cd60-0509-11f2-83aa-1be806eb3ef7.jpg",
-      "published": "2026-12-31T12:06:55+00:00"
-    },
-    {
-      "h": "Chinese display chip designer Chipone seeks $750 million in Shanghai IPO",
-      "es": "El diseñador chino de chips de pantalla Chipone busca 750 millones de dólares en la OPI de Shanghai",
-      "d": "",
-      "u": "https://www.investing.com/news/stock-market-news/chinese-display-chip-designer-chipone-seeks-750-million-in-shanghai-ipo-5108559",
-      "s": "Investing.com",
-      "img": "https://content-media.investing.com/trkd-images/LYNXMPEMBU0ES_L.jpg",
-      "published": "2026-12-31T10:12:59+00:00"
     }
   ],
   "sources": [
