@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:59:09.193860+00:00",
+ "updated": "2027-01-02T02:48:06.954318+00:00",
  "indices": [
   {
    "n": "S&P 500",
@@ -136,8 +136,8 @@
   },
   {
    "n": "Nasdaq",
-   "p": 24493.16796875,
-   "c": -0.9569513274238384,
+   "p": 24493.169921875,
+   "c": -0.9569434295702561,
    "h": [
     26121.16,
     25818.69,
@@ -402,8 +402,8 @@
   },
   {
    "n": "Russell 2000",
-   "p": 2621.442138671875,
-   "c": -0.897398044072828,
+   "p": 2621.43994140625,
+   "c": -0.8974811108464209,
    "h": [
     3009.54,
     2982.49,
@@ -2784,44 +2784,44 @@
  },
  "news": [
   {
-   "h": "In 2026, geopolitics took a front seat for investors",
-   "u": "https://finance.yahoo.com/markets/article/in-2026-geopolitics-took-a-front-seat-for-investors-193155610.html",
-   "s": "Yahoo Finance"
+   "h": "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026",
+   "u": "https://www.thestreet.com/investing/stocks/cathie-wood-dumped-nvidia-stock-1-billion-tech-bet-2026",
+   "s": "TheStreet"
   },
   {
-   "h": "Wall Street sees S&P 500 rising in 2027 — but it's split on how high it can go",
-   "u": "https://finance.yahoo.com/markets/article/wall-street-sees-sp-500-rising-in-2027--but-split-on-how-high-it-can-go-154527870.html",
-   "s": "Yahoo Finance"
-  },
-  {
-   "h": "The S&P 500's P/E fell this year, but there's no stock clearance sale",
-   "u": "https://finance.yahoo.com/video/the-sp-500s-pe-fell-this-year-but-theres-no-stock-clearance-sale-150538685.html",
-   "s": "Yahoo Finance Video"
-  },
-  {
-   "h": "Markets wrap up trading year, restaurant bankruptcies surge in 2026",
-   "u": "https://finance.yahoo.com/video/markets-wrap-up-trading-year-restaurant-bankruptcies-surge-in-2026-150521008.html",
-   "s": "Yahoo Finance Video"
-  },
-  {
-   "h": "The stock market's easy-money era is over, and investors need a new game plan for 2027",
-   "u": "https://finance.yahoo.com/markets/article/the-stock-markets-easy-money-era-is-over-and-investors-need-a-new-game-plan-for-2027-135617097.html",
-   "s": "Yahoo Finance"
-  },
-  {
-   "h": "Want $1,000 in Annual Dividend Income? Here's How Much AbbVie Stock You'd Need to Own",
-   "u": "https://www.fool.com/investing/2026/12/31/want-1000-in-annual-dividend-income-heres-how-much-abbvie-stock-youd-need-to-own/",
+   "h": "Should You Sell Your Stocks When the Market Is Shaky? Here's What 100 Years of History Suggest.",
+   "u": "https://www.fool.com/investing/2027/01/01/should-you-sell-your-stocks-when-the-market-is-shaky-here-s-what-100-years-of-history-suggest/",
    "s": "Motley Fool"
   },
   {
-   "h": "Factbox-S&P 500 advances for 2026 despite losses in final four months",
-   "u": "https://finance.yahoo.com/markets/world-indices/articles/factbox-p-500-advances-2026-234209562.html",
-   "s": "Reuters"
+   "h": "AMD Was an $11 Stock 10 Years Ago. Here’s What a $1,000 Investment Became",
+   "u": "https://247wallst.com/investing/2027/01/01/amd-was-an-11-stock-10-years-ago-heres-what-a-1000-investment-became/",
+   "s": "24/7 Wall St."
   },
   {
-   "h": "Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins",
-   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-jetblue-falls-13-as-oil-spike-squeezes-airline-margins/",
+   "h": "Warren Buffett Said You Should Be Ready for the Stock Market to Cut Any Stock You Own in Half. History Says He Was Right.",
+   "u": "https://www.fool.com/investing/2027/01/01/warren-buffett-said-you-should-be-ready-for-the-stock-market-to-cut-any-stock-you-own-in-half-history-says-he-was-right/",
    "s": "Motley Fool"
+  },
+  {
+   "h": "Laugh at the Shoes All You Want. $1,000 in Crocs a Decade Ago Is Now Worth More Than $17,000",
+   "u": "https://247wallst.com/investing/2027/01/01/laugh-at-the-shoes-all-you-want-1000-in-crocs-a-decade-ago-is-now-worth-more-than-17000/",
+   "s": "24/7 Wall St."
+  },
+  {
+   "h": "Every major Wall Street S&P 500 price target for 2027",
+   "u": "https://www.thestreet.com/investing/wall-street-sp-500-price-targets-2027-goldman-sachs-jp-morgan-morgan-stanley-more",
+   "s": "TheStreet"
+  },
+  {
+   "h": "Moderna Is “Going to Be the Most Valuable Drug Company in the World,” per Steve Weiss. Eli Lilly Stands in the Way",
+   "u": "https://www.tikr.com/blog/moderna-is-going-to-be-the-most-valuable-drug-company-in-the-world-per-steve-weiss-eli-lilly-stands-in-the-way?ref=yahoofinance&tlnk=yf-270101-j26829xc",
+   "s": "TIKR"
+  },
+  {
+   "h": "You’re About to Pull Out Your W-2s. $1,000 in H&R Block Five Years Ago Has More Than Doubled",
+   "u": "https://247wallst.com/investing/2027/01/01/youre-about-to-pull-out-your-w-2s-1000-in-hr-block-five-years-ago-has-more-than-doubled/",
+   "s": "24/7 Wall St."
   }
  ]
 }
